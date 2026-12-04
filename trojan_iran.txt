@@ -1,38 +1,38 @@
-trojan://5DBEA857D0AAD6AF2D056DC38500E67E@12.217.32.106:443?sni=a7x2a06a22.boredgamings.xyz&type=tcp#🇺🇸 USA | TROJAN | TCP • TLS 01
-trojan://5DBEA857D0AAD6AF2D056DC38500E67E@12.217.32.106:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=a7x2a06a22.boredgamings.xyz#🇺🇸 USA | TROJAN | TCP • TLS 02
-trojan://d0298536-d670-4045-bbb1-ddd5ea68683e@www.digitalocean.com:443?path=%2Fazadnet-5vk.pages.dev%2F%3Fed%3D2560%26PROT_TYPE%3Dtrojan&sni=azadnet-5vk.pages.dev&type=ws#🏴 DigitalOcean | TLS
-trojan://5DBEA857D0AAD6AF2D056DC38500E67E@12.217.32.106:443?alpn=h2&security=tls&sni=a7x2a06a22.boredgamings.xyz&type=tcp#🇺🇸 USA | TROJAN | TCP • TLS 03
-trojan://Z5lvhmLqSc@173.234.15.84:48994?security=tls&sni=m.microsoft.com&insecure=1&allowInsecure=1&fp=chrome&type=tcp#🇸🇬 Singapore | TROJAN | TCP • TLS 01
-trojan://Z5lvhmLqSc@173.234.15.84:48994?sni=173.234.15.84&allowInsecure=1&type=tcp&fp=chrome#🇸🇬 Singapore | TLS • chrome 01
-trojan://Z5lvhmLqSc@matrix.phonicsindia.mobi:48994?sni=m.microsoft.com&allowInsecure=1&type=tcp&fp=chrome#🇸🇬 Singapore | TLS • chrome 02
-trojan://loFIxnzejQ@ru-1.krugvpn.me:2097?security=tls&alpn=h2&insecure=0&headerType=&type=tcp&allowInsecure=0&sni=n1.krugvpn.me&fp=ios#🇺🇸 USA | TROJAN | TCP • TLS 04
-trojan://loFIxnzejQ@ru-1.krugvpn.me:2095?security=tls&alpn=h2&insecure=0&headerType=&type=tcp&allowInsecure=0&sni=n1.krugvpn.me&fp=edge#🇬🇧 UK | TROJAN | TCP • TLS 01
-trojan://loFIxnzejQ@ru-1.krugvpn.me:2053?security=tls&alpn=h2&insecure=0&headerType=&type=tcp&allowInsecure=0&sni=n1.krugvpn.me&fp=safari#🇳🇱 Netherlands | TROJAN | TCP • TLS 01
-trojan://loFIxnzejQ@ru-1.krugvpn.me:2053?security=tls&alpn=h2&insecure=0&headerType=&type=tcp&allowInsecure=0&sni=n1.krugvpn.me&fp=ios#🇳🇱 Netherlands | TROJAN | TCP • TLS 02
-trojan://F3NzMNuYnG7akU2mSlBY@193.123.160.109:8443?sni=www.microsoft.com&allowInsecure=1&type=tcp&fp=chrome#🇯🇵 Japan | TLS • chrome
-trojan://gfVP588mN_WKDUVTnHq18uO7fCdlDW76Wu0Zbd7vtzs@jpk.wentibuxiaobuda.xyz:9443?allowInsecure=0&sni=jpk.wentibuxiaobuda.xyz#🇯🇵 Japan | TROJAN | TCP • TLS 01
+trojan://5931134d1cde66bf83a54acdfebe7ab2@47.250.84.25:443?allowInsecure=1&sni=moltbot.doctoroyy.net#🇲🇾 Malaysia | TLS
+trojan://5DBEA857D0AAD6AF2D056DC38500E67E@12.217.32.106:443?alpn=h2&fp=chrome&security=tls&sni=a7x2a06a22.boredgamings.xyz&type=tcp#🇺🇸 USA | TROJAN | TCP • TLS 01
 trojan://loFIxnzejQ@ru-1.krugvpn.me:443?security=tls&alpn=h2&insecure=0&headerType=&type=tcp&allowInsecure=0&sni=n1.krugvpn.me&fp=android#🇫🇷 France | TROJAN | TCP • TLS 01
-trojan://loFIxnzejQ@ru-1.krugvpn.me:443?security=tls&alpn=h2&insecure=0&headerType=&type=tcp&allowInsecure=0&sni=n1.krugvpn.me&fp=ios#🇫🇷 France | TROJAN | TCP • TLS 02
-trojan://Ue83bJYxUdBbpcm5wt7R32HR3HaCTWzx@static.24ip.me:443?type=tcp&security=tls&sni=static.24ip.me&fp=firefox&alpn=h2%2Chttp/1.1#🇵🇱 Poland | TROJAN | TCP • TLS
-trojan://loFIxnzejQ@ru-1.krugvpn.me:8443?security=tls&alpn=h2&insecure=0&headerType=&type=tcp&allowInsecure=0&sni=n1.krugvpn.me&fp=chrome#🇷🇺 Russia | TLS • chrome
-trojan://loFIxnzejQ@ru-1.krugvpn.me:2095?security=tls&alpn=h2&insecure=0&headerType=&type=tcp&allowInsecure=0&sni=n1.krugvpn.me&fp=ios#🇬🇧 UK | TROJAN | TCP • TLS 02
-trojan://loFIxnzejQ@ru-1.krugvpn.me:8443?security=tls&alpn=h2&insecure=0&headerType=&type=tcp&allowInsecure=0&sni=n1.krugvpn.me&fp=ios#🇫🇷 France | TROJAN | TCP • TLS 03
-trojan://Z5lvhmLqSc@173.234.15.84:48994?allowInsecure=1&type=tcp#🇸🇬 Singapore | TLS 01
-trojan://5931134d1cde66bf83a54acdfebe7ab2@47.250.84.25:443?allowInsecure=1#🇲🇾 Malaysia | TLS
-trojan://w7sqQabdD2phuV3bTbsdLSwG_nDFAjq2@nl42.x8lab.org:9443?type=tcp&security=tls&sni=patch.8ipgames.net&fp=safari&alpn=h2%2Chttp/1.1#🇳🇱 Netherlands | TROJAN | TCP • TLS 03
-trojan://loFIxnzejQ@ru-1.krugvpn.me:2097?security=tls&alpn=h2&insecure=0&headerType=&type=tcp&allowInsecure=0&sni=n1.krugvpn.me&fp=qq#🇺🇸 USA | TROJAN | TCP • TLS 05
-trojan://fBj_nEmjy8qYNvzzb2LGwY7yyCUjmYdQ@95.85.229.250:2084?type=grpc&security=reality&sni=login.vk.com&pbk=Xx3r5KsSKa1I8O3avmwMbgXOWj_-MqiqzTO_7BzBxyU&sid=58c5b3ee013bdc8f&fp=chrome&serviceName=grpc-health-check#🇦🇪 UAE | TROJAN | gRPC • TLS
-trojan://f5b7d963-ec43-4515-8bd5-33cbcc5582ec@a-cm.jiasu.one:14525?sni=us03.200913.xyz#🇭🇰 Hong Kong | TROJAN | TCP • TLS
-trojan://5DBEA857D0AAD6AF2D056DC38500E67E@12.217.32.106:443?security=tls&sni=a7x2a06a22.boredgamings.xyz&alpn=h2#🇺🇸 USA | TROJAN | TCP • TLS 06
-trojan://Z5lvhmLqSc@173.234.15.84:48994?allowInsecure=1&sni=m.microsoft.com#🇸🇬 Singapore | TLS 02
-trojan://06cf12a7fab279375e55e2f0cfdef381@ja304.magiclampcloud.cn:59443?allowInsecure=1&sni=#🇨🇳 China | TLS
-trojan://5DBEA857D0AAD6AF2D056DC38500E67E@12.217.32.106:443?allowInsecure=0&sni=a7x2a06a22.boredgamings.xyz#🇺🇸 USA | TROJAN | TCP • TLS 07
+trojan://loFIxnzejQ@ru-1.krugvpn.me:8443?security=tls&alpn=h2&insecure=0&headerType=&type=tcp&allowInsecure=0&sni=n1.krugvpn.me&fp=chrome#🇫🇷 France | TROJAN | TCP • TLS 02
+trojan://loFIxnzejQ@ru-1.krugvpn.me:8443?security=tls&alpn=h2&insecure=0&headerType=&fp=ios&type=tcp&allowInsecure=0&sni=n1.krugvpn.me#🇫🇷 France | TROJAN | TCP • TLS 03
+trojan://Z5lvhmLqSc@173.234.15.84:48994?security=tls&insecure=1&allowInsecure=1&fp=chrome&type=tcp#🇸🇬 Singapore | TROJAN | TCP • TLS 01
+trojan://Z5lvhmLqSc@173.234.15.84:48994?security=tls&sni=m.microsoft.com&insecure=1&allowInsecure=1&fp=chrome&type=tcp#🇸🇬 Singapore | TROJAN | TCP • TLS 02
+trojan://5DBEA857D0AAD6AF2D056DC38500E67E@12.217.32.106:443?alpn=h2&security=tls&sni=a7x2a06a22.boredgamings.xyz&type=tcp#🇺🇸 USA | TROJAN | TCP • TLS 02
+trojan://5DBEA857D0AAD6AF2D056DC38500E67E@12.217.32.106:443?security=tls&sni=a7x2a06a22.boredgamings.xyz&type=tcp#🇺🇸 USA | TROJAN | TCP • TLS 03
+trojan://5DBEA857D0AAD6AF2D056DC38500E67E@12.217.32.106:443?sni=a7x2a06a22.boredgamings.xyz&peer=a7x2a06a22.boredgamings.xyz&security=tls#🇺🇸 USA | TROJAN | TCP • TLS 04
+trojan://gfVP588mN_WKDUVTnHq18uO7fCdlDW76Wu0Zbd7vtzs@jpk.wentibuxiaobuda.xyz:9443?allowInsecure=0&sni=jpk.wentibuxiaobuda.xyz#🇯🇵 Japan | TROJAN | TCP • TLS 01
+trojan://5DBEA857D0AAD6AF2D056DC38500E67E@12.217.32.106:443?security=tls&fp=chrome&sni=a7x2a06a22.boredgamings.xyz&alpn=h2#🇺🇸 USA | TROJAN | TCP • TLS 05
+trojan://Z5lvhmLqSc@matrix.phonicsindia.mobi:48994?security=tls&sni=m.microsoft.com&insecure=1&allowInsecure=1&fp=chrome&type=tcp#🇸🇬 Singapore | TROJAN | TCP • TLS 03
+trojan://loFIxnzejQ@ru-1.krugvpn.me:2097?security=tls&alpn=h2&insecure=0&headerType=&type=tcp&allowInsecure=0&sni=n1.krugvpn.me&fp=qq#🇺🇸 USA | TROJAN | TCP • TLS 06
+trojan://loFIxnzejQ@ru-1.krugvpn.me:2097?security=tls&alpn=h2&insecure=0&headerType=&fp=ios&type=tcp&allowInsecure=0&sni=n1.krugvpn.me#🇺🇸 USA | TROJAN | TCP • TLS 07
+trojan://d0298536-d670-4045-bbb1-ddd5ea68683e@www.digitalocean.com:443?path=%2Fazadnet-5vk.pages.dev%2F%3Fed%3D2560%26PROT_TYPE%3Dtrojan&sni=azadnet-5vk.pages.dev&type=ws#🏴 DigitalOcean | TLS
+trojan://loFIxnzejQ@ru-1.krugvpn.me:2053?security=tls&alpn=h2&insecure=0&headerType=&type=tcp&allowInsecure=0&sni=n1.krugvpn.me&fp=safari#🇳🇱 Netherlands | TROJAN | TCP • TLS 01
 trojan://5DBEA857D0AAD6AF2D056DC38500E67E@12.217.32.106:443?security=tls&sni=a7x2a06a22.boredgamings.xyz&type=tcp&headerType=none#🇺🇸 USA | TROJAN | TCP • TLS 08
-trojan://Z5lvhmLqSc@173.234.15.84:48994?sni=m.microsoft.com&allowInsecure=1&type=tcp&fp=chrome#🇸🇬 Singapore | TROJAN | TCP • TLS 02
-trojan://d7563108-615c-4338-a7bd-77f359869a4a@ddrr2.tube-cat.com:59188?allowInsecure=1&sni=r.tw3.cat.bilibili.com#🇹🇼 Taiwan | TROJAN | TCP • TLS 01
+trojan://Z5lvhmLqSc@173.234.15.84:48994?allowInsecure=1&sni=m.microsoft.com#🇸🇬 Singapore | TROJAN | TCP • TLS 04
+trojan://Z5lvhmLqSc@173.234.15.84:48994?allowInsecure=1&type=tcp#🇸🇬 Singapore | TROJAN | TCP • TLS 05
+trojan://5DBEA857D0AAD6AF2D056DC38500E67E@12.217.32.106:443?sni=a7x2a06a22.boredgamings.xyz#🇺🇸 USA | TROJAN | TCP • TLS 09
+trojan://5DBEA857D0AAD6AF2D056DC38500E67E@12.217.32.106:443?security=tls&sni=a7x2a06a22.boredgamings.xyz&alpn=h2#🇺🇸 USA | TROJAN | TCP • TLS 10
+trojan://loFIxnzejQ@ru-1.krugvpn.me:2053?security=tls&alpn=h2&insecure=0&headerType=&fp=ios&type=tcp&allowInsecure=0&sni=n1.krugvpn.me#🇳🇱 Netherlands | TROJAN | TCP • TLS 02
+trojan://5DBEA857D0AAD6AF2D056DC38500E67E@12.217.32.106:443?allowInsecure=0&security=tls&sni=a7x2a06a22.boredgamings.xyz#🇺🇸 USA | TROJAN | TCP • TLS 11
+trojan://loFIxnzejQ@ru-1.krugvpn.me:2095?security=tls&alpn=h2&insecure=0&headerType=&type=tcp&allowInsecure=0&sni=n1.krugvpn.me&fp=edge#🇬🇧 UK | TROJAN | TCP • TLS
+trojan://Z5lvhmLqSc@173.234.15.84:48994?security=tls&allowInsecure=1&sni=m.microsoft.com&type=tcp&fp=&alpn=#🇸🇬 Singapore | TROJAN | TCP • TLS 06
 trojan://d0298536-d670-4045-bbb1-ddd5ea68683e@104.19.173.68:443?cs=TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_RSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256&fm=%7B%0A++%22tcp%22%3A+%5B%0A++++%7B%22type%22%3A+%22fragment%22%2C+%22settings%22%3A+%7B%22packets%22%3A+%22tlshello%22%2C+%22lengths%22%3A+%5B%220%22%2C+%22104%22%2C+%221%22%5D%2C+%22delays%22%3A+%5B%220%22%5D%2C+%22maxSplit%22%3A+%220%22%7D%7D%2C%0A++++%7B%22type%22%3A+%22fragment%22%2C+%22settings%22%3A+%7B%22packets%22%3A+%221-1%22%2C+%22lengths%22%3A+%5B%22114%22%2C+%221%22%5D%2C+%22delays%22%3A+%5B%221%22%5D%2C+%22maxSplit%22%3A+%2211%22%7D%7D%0A++%5D%0A%7D&fp=unsafe&path=%2Fazadnet-5vk.pages.dev%2F%3Fed%3D2560%26PROT_TYPE%3Dtrojan&sni=azadnet-5vk.pages.dev&type=ws#🏴 Dynamic | TLS • unsafe
-trojan://5DBEA857D0AAD6AF2D056DC38500E67E@12.217.32.106:443?type=tcp&headerType=none&security=tls&encryption=none&sni=a7x2a06a22.boredgamings.xyz&alpn=h2#🇺🇸 USA | TROJAN | TCP • TLS 09
+trojan://5DBEA857D0AAD6AF2D056DC38500E67E@12.217.32.106:443?security=tls&alpn=h2&insecure=0&headerType=&type=tcp&allowInsecure=0&sni=a7x2a06a22.boredgamings.xyz#🇺🇸 USA | TROJAN | TCP • TLS 12
+trojan://5DBEA857D0AAD6AF2D056DC38500E67E@12.217.32.106:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=a7x2a06a22.boredgamings.xyz#🇺🇸 USA | TROJAN | TCP • TLS 13
+trojan://Z5lvhmLqSc@matrix.phonicsindia.mobi:48994?sni=m.microsoft.com&allowInsecure=1&type=tcp&fp=chrome#🇸🇬 Singapore | TROJAN | TCP • TLS 07
+trojan://5DBEA857D0AAD6AF2D056DC38500E67E@12.217.32.106:443?allowInsecure=0&sni=a7x2a06a22.boredgamings.xyz#🇺🇸 USA | TROJAN | TCP • TLS 14
+trojan://Z5lvhmLqSc@matrix.phonicsindia.mobi:48994?allowInsecure=1&sni=m.microsoft.com#🇸🇬 Singapore | TROJAN | TCP • TLS 08
 trojan://+vuY9gGdZ%2Fh7Yk4Q@xinbulongdong.com:443?security=tls&sni=xinbulongdong.com&insecure=1#🇯🇵 Japan | TROJAN | TCP • TLS 02
-trojan://5DBEA857D0AAD6AF2D056DC38500E67E@12.217.32.106:443?security=tls&alpn=h2&insecure=0&headerType=&type=tcp&allowInsecure=0&sni=a7x2a06a22.boredgamings.xyz#🇺🇸 USA | TROJAN | TCP • TLS 10
-trojan://d7563108-615c-4338-a7bd-77f359869a4a@ddrr1.tube-cat.com:28478?allowInsecure=1&sni=r.tw2.cat.bilibili.com#🇹🇼 Taiwan | TROJAN | TCP • TLS 02
-trojan://Z5lvhmLqSc@matrix.phonicsindia.mobi:48994?allowInsecure=1&sni=m.microsoft.com#🇸🇬 Singapore | TROJAN | TCP • TLS 03
+trojan://Z5lvhmLqSc@173.234.15.84:48994?sni=m.microsoft.com&allowInsecure=1&type=tcp&fp=chrome#🇸🇬 Singapore | TROJAN | TCP • TLS 09
+trojan://5DBEA857D0AAD6AF2D056DC38500E67E@12.217.32.106:443?sni=a7x2a06a22.boredgamings.xyz&type=tcp#🇺🇸 USA | TROJAN | TCP • TLS 15
+trojan://5DBEA857D0AAD6AF2D056DC38500E67E@12.217.32.106:443?type=tcp&headerType=none&security=tls&encryption=none&sni=a7x2a06a22.boredgamings.xyz&alpn=h2#🇺🇸 USA | TROJAN | TCP • TLS 16
+trojan://Z5lvhmLqSc@173.234.15.84:48994?sni=173.234.15.84&allowInsecure=1&type=tcp&fp=chrome#🇸🇬 Singapore | TROJAN | TCP • TLS 10
+trojan://06cf12a7fab279375e55e2f0cfdef381@ja304.magiclampcloud.cn:59443?allowInsecure=1&sni=#🇨🇳 China | TLS
