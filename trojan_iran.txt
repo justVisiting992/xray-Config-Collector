@@ -1,64 +1,98 @@
-trojan://70756c73-0000-4000-8000-650000000000@199.181.197.99:443?sni=parsa-panel-u48we.wotic15356.workers.dev&type=ws&path=%2Fpulse&fp=chrome#🇺🇸 USA | TROJAN | WS • TLS 01
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t07.emfast.top:8620?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=t07.emfast.top#🇺🇸 USA | TROJAN | TCP • TLS 01
-trojan://d0298536-d670-4045-bbb1-ddd5ea68683e@www.digitalocean.com:443?path=%2Fazadnet-5vk.pages.dev%2F%3Fed%3D2560%26PROT_TYPE%3Dtrojan&sni=azadnet-5vk.pages.dev&type=ws#🏴 DigitalOcean | TLS
-trojan://Z5lvhmLqSc@173.234.15.84:48994?sni=173.234.15.84&allowInsecure=1&type=tcp&fp=chrome#🇸🇬 Singapore | TROJAN | TCP • TLS 01
-trojan://bpb-trojan@172.67.71.122:443?sni=kargar001.pages.dev&type=ws&path=/tr%3Fed%3D2560&fp=chrome&alpn=h3#🇳🇱 Netherlands | TROJAN | WS • TLS 01
-trojan://70756c73-0000-4000-8000-650000000000@199.181.197.99:443?security=tls&sni=parsa-panel-u48we.wotic15356.workers.dev&type=ws&host=parsa-panel-u48we.wotic15356.workers.dev&path=%2Fpulse&fp=safari#🇺🇸 USA | TROJAN | WS • TLS 02
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t06.emfast.top:3756?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=t06.emfast.top#🇺🇸 USA | TROJAN | TCP • TLS 02
-trojan://bpb-trojan@104.26.4.57:443?sni=kargar001.pages.dev&type=ws&path=/tr?ed=2560&fp=chrome&alpn=h3#🇳🇱 Netherlands | TROJAN | WS • TLS 02
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@66.212.28.12:3756?security=tls&sni=t06.emfast.top#🇺🇸 USA | TROJAN | TCP • TLS 03
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t21.emnode.top:8773?type=tcp&security=tls&fp=chrome&sni=t21.emnode.top#🇸🇨 Seychelles | TLS • chrome 01
-trojan://5931134d1cde66bf83a54acdfebe7ab2@47.250.84.25:443?allowInsecure=1&sni=moltbot.doctoroyy.net#🇲🇾 Malaysia | TLS 01
-trojan://Z5lvhmLqSc@173.234.15.84:48994?allowInsecure=1&type=tcp#🇸🇬 Singapore | TROJAN | TCP • TLS 02
-trojan://Z5lvhmLqSc@173.234.15.84:48994?allowInsecure=1&sni=m.microsoft.com#🇸🇬 Singapore | TROJAN | TCP • TLS 03
-trojan://70756c73-0000-4000-8000-650000000000@199.181.197.99:443?security=tls&sni=parsa-panel-u48we.wotic15356.workers.dev&type=ws&host=parsa-panel-u48we.wotic15356.workers.dev&path=%2Fpulse&fp=ios#🇺🇸 USA | TROJAN | WS • TLS 03
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t06.emfast.top:3756?type=tcp&security=tls&sni=t06.emfast.top#🇺🇸 USA | TROJAN | TCP • TLS 04
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t29.emnode.top:3232?type=tcp&security=tls&fp=chrome&sni=t29.emnode.top#🇸🇨 Seychelles | TLS • chrome 02
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@156.226.174.41:3232?security=tls&sni=t29.emnode.top&type=tcp&allowInsecure=1#🇸🇨 Seychelles | TLS 01
-trojan://bpb-trojan@russia.com:443?allowInsecure=0&sni=kargar001.pages.dev&alpn=h3&type=ws&path=/tr?ed=2560#🇩🇪 Germany | TROJAN | WS • TLS 01
-trojan://Z5lvhmLqSc@173.234.15.84:48994?security=tls&insecure=1&allowInsecure=1&fp=chrome&type=tcp#🇸🇬 Singapore | TROJAN | TCP • TLS 04
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t29.emnode.top:3232?allowInsecure=1&sni=t29.emnode.top&type=tcp#🇸🇨 Seychelles | TLS 02
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@156.226.174.41:3232?security=tls&sni=t29.emnode.top#🇸🇨 Seychelles | TLS 03
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@66.212.28.12:3756?sni=t06.emfast.top&type=tcp#🇺🇸 USA | TROJAN | TCP • TLS 05
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t21.emnode.top:8773?type=tcp&security=tls&sni=t21.emnode.top&allowInsecure=1#🇸🇨 Seychelles | TLS 04
-trojan://5931134d1cde66bf83a54acdfebe7ab2@47.250.84.25:443?allowInsecure=1#🇲🇾 Malaysia | TLS 02
-trojan://8fVr86nm9w_ckC3pD6c0oBvjmp8nZnwZ@138.124.245.62:2084?type=grpc&security=reality&sni=login.vk.com&pbk=Xx3r5KsSKa1I8O3avmwMbgXOWj_-MqiqzTO_7BzBxyU&sid=58c5b3ee013bdc8f&fp=chrome&serviceName=grpc-health-check#🇳🇱 Netherlands | TROJAN | gRPC • TLS
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t07.emfast.top:8620?sni=t07.emfast.top&type=tcp#🇺🇸 USA | TROJAN | TCP • TLS 06
-trojan://bpb-trojan@104.26.5.57:443?sni=kargar001.pages.dev&type=ws&path=%2Ftr%3Fed%3D2560&alpn=h3&fp=chrome#🇩🇪 Germany | TROJAN | WS • TLS 02
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t06.emfast.top:3756?type=tcp&security=tls&sni=t06.emfast.top#🇺🇸 USA | TROJAN | TCP • TLS 01
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@193.219.97.183:443?security=tls&sni=uuu-2-8uuu.ccc3cosmo.top&type=ws&path=%2Fimages#🇦🇹 Austria | TLS 01
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t07.emfast.top:8620?allowInsecure=1&sni=t07.emfast.top&type=tcp#🇺🇸 USA | TROJAN | TCP • TLS 02
+trojan://2229a0db-0fc1-4523-bc85-94c1c8dd3b83@218.102.165.5:16706?allowInsecure=1&sni=hk05-z.ylxblkyndjj.sbs&type=tcp#🇭🇰 Hong Kong | TROJAN | TCP • TLS 01
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@77.239.98.161:443?security=tls&sni=0o3vr2n5k2.bpuk2026.top&type=ws&path=%2Fimages#🇩🇪 Germany | TLS 01
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@66.212.28.12:8620?type=tcp&security=tls&fp=chrome&sni=t07.emfast.top#🇺🇸 USA | TROJAN | TCP • TLS 03
+trojan://PgPtCW71WCAvW3HHRUhe6e0bUHm8mw7M@fio.federal-usa.com:7443?sni=fio.federal-usa.com#🇵🇱 Poland | TROJAN | TCP • TLS 01
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t07.emfast.top:8620?security=tls&insecure=0&headerType=none&type=tcp&sni=t07.emfast.top#🇺🇸 USA | TROJAN | TCP • TLS 04
+trojan://86b37665aed94eb0e1673363e9ea4b6b@77.216.141.104:2083?security=tls&sni=v2.bitfabric.cam&alpn=h2%2Chttp%2F1.1&fp=firefox#🇫🇷 France | TROJAN | TCP • TLS 01
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@107.170.49.53:443?security=tls&sni=uuu-2-8uuu.ccc3cosmo.top&type=ws&path=%2Fimages#🇺🇸 USA | TROJAN | WS • TLS 01
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@64.226.100.119:443?security=tls&sni=44-ml-2.ccc4vortex.top&type=ws&path=%2Fimages#🇲🇾 Malaysia | TROJAN | WS • TLS 01
+trojan://PgPtCW71WCAvW3HHRUhe6e0bUHm8mw7M@31.76.116.202:7443?security=tls&sni=fio.federal-usa.com&fp=randomized#🇵🇱 Poland | TROJAN | TCP • TLS 02
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@132.243.28.205:443?security=tls&sni=uuu-2-8uuu.ccc3cosmo.top&type=ws&path=%2Fimages#🇺🇸 USA | TLS 01
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t06.emfast.top:3756?allowInsecure=1&type=tcp#🇺🇸 USA | TROJAN | TCP • TLS 05
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t06.emfast.top:3756?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=t06.emfast.top#🇺🇸 USA | TROJAN | TCP • TLS 06
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@66.212.28.12:3756?allowInsecure=1&type=tcp#🇺🇸 USA | TROJAN | TCP • TLS 07
+trojan://Z5lvhmLqSc@173.234.15.84:48994?allowInsecure=1&type=tcp#🇸🇬 Singapore | TROJAN | TCP • TLS 01
+trojan://5GLNLmNZFM@159.194.246.98:2095?security=tls&sni=159.194.246.98&alpn=h2&fp=ios#🇷🇺 Russia | TLS • ios 01
+trojan://2229a0db-0fc1-4523-bc85-94c1c8dd3b83@218.102.165.5:27969?allowInsecure=1&sni=hk02-z.ylxblkyndjj.sbs&type=tcp#🇭🇰 Hong Kong | TROJAN | TCP • TLS 02
+trojan://Z5lvhmLqSc@173.234.15.84:48994?security=tls&insecure=1&allowInsecure=1&fp=chrome&type=tcp#🇸🇬 Singapore | TROJAN | TCP • TLS 02
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t06.emfast.top:3756?security=tls&insecure=0&headerType=none&type=tcp&sni=t06.emfast.top#🇺🇸 USA | TROJAN | TCP • TLS 08
+trojan://7b3109586b86483e3cfbe7acf298df37@77.216.138.73:2083?security=tls&sni=v.bitfabric.cam&alpn=h2%2Chttp%2F1.1&fp=firefox#🇫🇷 France | TROJAN | TCP • TLS 02
+trojan://5GLNLmNZFM@159.194.246.98:2097?sni=159.194.246.98#🇷🇺 Russia | TLS 01
+trojan://Z5lvhmLqSc@173.234.15.84:48994?sni=173.234.15.84&allowInsecure=1&type=tcp&fp=chrome#🇸🇬 Singapore | TROJAN | TCP • TLS 03
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t07.emfast.top:8620?type=tcp&security=tls&fp=chrome&sni=t07.emfast.top#🇺🇸 USA | TROJAN | TCP • TLS 09
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@179.255.123.150:2053?security=tls&sni=hkk-2-8hhh.ccc3cosmo.top&type=ws&path=%2Fimages#🇭🇰 Hong Kong | TROJAN | WS • TLS 01
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@66.212.28.12:3756?type=tcp&security=tls&fp=chrome&sni=t06.emfast.top#🇺🇸 USA | TROJAN | TCP • TLS 10
+trojan://5GLNLmNZFM@159.194.246.98:2095?sni=159.194.246.98#🇷🇺 Russia | TLS 02
+trojan://5931134d1cde66bf83a54acdfebe7ab2@47.250.84.25:443?allowInsecure=1#🇲🇾 Malaysia | TROJAN | TCP • TLS 01
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=1&sni=hk.catxstar.com#🇩🇪 Germany | TROJAN | TCP • TLS
+trojan://Z5lvhmLqSc@matrix.phonicsindia.mobi:48994?security=tls&sni=m.microsoft.com&insecure=1&allowInsecure=1&fp=chrome&type=tcp#🇸🇬 Singapore | TROJAN | TCP • TLS 04
+trojan://5GLNLmNZFM@159.194.246.98:2083?security=tls&sni=159.194.246.98&alpn=h2&fp=ios#🇷🇺 Russia | TLS • ios 02
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@172.86.126.128:443?security=tls&sni=uuu-2-8uuu.ccc3cosmo.top&type=ws&path=%2Fimages#🇺🇸 USA | TROJAN | WS • TLS 02
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@66.212.28.12:8620?security=tls&sni=t07.emfast.top#🇺🇸 USA | TROJAN | TCP • TLS 11
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t07.emfast.top:8620?type=tcp&security=tls&sni=t07.emfast.top#🇺🇸 USA | TROJAN | TCP • TLS 12
+trojan://PgPtCW71WCAvW3HHRUhe6e0bUHm8mw7M@fio.federal-usa.com:7443?fp=randomized&security=tls&sni=fio.federal-usa.com&type=tcp#🇵🇱 Poland | TROJAN | TCP • TLS 03
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@104.248.153.206:443?security=tls&sni=uuu-2-8uuu.ccc3cosmo.top&type=ws&path=%2Fimages#🇸🇬 Singapore | TLS 01
+trojan://5GLNLmNZFM@159.194.246.98:2083?sni=159.194.246.98#🇷🇺 Russia | TLS 03
 trojan://Z5lvhmLqSc@173.234.15.84:48994?security=tls&sni=m.microsoft.com&insecure=1&allowInsecure=1&fp=chrome&type=tcp#🇸🇬 Singapore | TROJAN | TCP • TLS 05
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t29.emnode.top:3232?type=tcp&security=tls&sni=t29.emnode.top&allowInsecure=1#🇸🇨 Seychelles | TLS 05
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t21.emnode.top:8773?allowInsecure=1&sni=t21.emnode.top&type=tcp#🇸🇨 Seychelles | TLS 06
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t07.emfast.top:8620?type=tcp&security=tls&fp=chrome&sni=t07.emfast.top#🇺🇸 USA | TROJAN | TCP • TLS 07
-trojan://70756c73-0000-4000-8000-650000000000@199.181.197.99:443?security=tls&sni=parsa-panel-u48we.wotic15356.workers.dev&type=ws&host=parsa-panel-u48we.wotic15356.workers.dev&path=%2Fpulse&fp=chrome#🇺🇸 USA | TROJAN | WS • TLS 04
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t06.emfast.top:3756?type=tcp&security=tls&fp=chrome&sni=t06.emfast.top#🇺🇸 USA | TROJAN | TCP • TLS 08
-trojan://bpb-trojan@russia.com:443?security=tls&sni=kargar001.pages.dev&fp=randomized&alpn=h3&type=ws&path=%2Ftr%3Fed%3D2560#🇩🇪 Germany | TROJAN | WS • TLS 03
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t06.emfast.top:3756?type=tcp&security=tls&fp=chrome&sni=t06.emfast.top#🇺🇸 USA | TROJAN | TCP • TLS 13
+trojan://Z5lvhmLqSc@matrix.phonicsindia.mobi:48994?sni=m.microsoft.com&allowInsecure=1&type=tcp&fp=chrome#🇸🇬 Singapore | TROJAN | TCP • TLS 06
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t07.emfast.top:8620?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=t07.emfast.top#🇺🇸 USA | TROJAN | TCP • TLS 14
+trojan://5GLNLmNZFM@159.194.246.98:8443?security=tls&fp=ios&sni=159.194.246.98&alpn=h2#🇷🇺 Russia | TLS • ios 03
+trojan://5931134d1cde66bf83a54acdfebe7ab2@47.250.84.25:443?allowInsecure=1&sni=moltbot.doctoroyy.net#🇲🇾 Malaysia | TLS 01
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@206.189.146.48:443?security=tls&sni=uuu-2-8uuu.ccc3cosmo.top&type=ws&path=%2Fimages#🇸🇬 Singapore | TLS 02
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@66.212.28.12:8620?allowInsecure=1&type=tcp#🇺🇸 USA | TROJAN | TCP • TLS 15
 trojan://01MuG8j_x3TMOZmpJvKij6Vxsd3b2Jz0@3.163.157.14:443?type=ws&headerType=none&security=tls&encryption=none&sni=divzqy20ehetp.cloudfront.net&path=%2Ftrojan&host=divzqy20ehetp.cloudfront.net#🇸🇪 Sweden | TROJAN | WS • TLS
-trojan://Z5lvhmLqSc@matrix.phonicsindia.mobi:48994?security=tls&sni=m.microsoft.com&insecure=1&allowInsecure=1&fp=chrome&type=tcp#🇸🇬 Singapore | TROJAN | TCP • TLS 06
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@156.226.174.41:8773?security=tls&sni=t21.emnode.top&type=tcp&allowInsecure=1#🇸🇨 Seychelles | TLS 07
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t21.emnode.top:8773?sni=t21.emnode.top#🇸🇨 Seychelles | TLS 08
-trojan://bpb-trojan@singapore.com:443?security=tls&sni=kargar001.pages.dev&fp=randomized&alpn=h3&type=ws&path=%2Ftr%3Fed%3D2560#🇬🇧 UK | TROJAN | WS • TLS 01
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@66.212.28.12:8620?security=tls&sni=t07.emfast.top#🇺🇸 USA | TROJAN | TCP • TLS 09
-trojan://gfVP588mN_WKDUVTnHq18uO7fCdlDW76Wu0Zbd7vtzs@jpk.wentibuxiaobuda.xyz:9443?allowInsecure=0&sni=jpk.wentibuxiaobuda.xyz#🇯🇵 Japan | TROJAN | TCP • TLS 01
-trojan://e7TTceggMwUMg%2BaFN%3AF4@188.114.97.0:443?path=%2Ftr%2FK6yFgCX8e93ySqOO4K%3Fed%3D2560&security=tls&alpn=http%2F1.1&insecure=0&host=apkd964o1oghltghht0l0of.pages.dev&fp=android&type=ws&allowInsecure=0&sni=Apkd964o1oghltGhhT0L0oF.PAGEs.DeV#🇺🇸 USA | TROJAN | WS • TLS 05
-trojan://Z5lvhmLqSc@173.234.15.84:48994?allowInsecure=1#🇸🇬 Singapore | TROJAN | TCP • TLS 07
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t06.emfast.top:3756?sni=t06.emfast.top&type=tcp#🇺🇸 USA | TROJAN | TCP • TLS 10
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t07.emfast.top:8620?type=tcp&security=tls&sni=t07.emfast.top#🇺🇸 USA | TROJAN | TCP • TLS 11
-trojan://sshs8_6481354771@86.38.247.109:2087?allowInsecure=1&type=tcp&security=tls&fp=chrome&sni=ul-singapore1.09vpn.com&host=?telegram---planb_net---planb_net---planb_net---planb_net#🇸🇬 Singapore | TROJAN | TCP • TLS 08
-trojan://Z5lvhmLqSc@matrix.phonicsindia.mobi:48994?sni=m.microsoft.com&allowInsecure=1&type=tcp&fp=chrome#🇸🇬 Singapore | TROJAN | TCP • TLS 09
-trojan://gfVP588mN_WKDUVTnHq18uO7fCdlDW76Wu0Zbd7vtzs@jpk.wentibuxiaobuda.xyz:9443?sni=jpk.wentibuxiaobuda.xyz&peer=jpk.wentibuxiaobuda.xyz&security=tls#🇯🇵 Japan | TROJAN | TCP • TLS 02
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t06.emfast.top:3756?security=tls&insecure=0&headerType=none&type=tcp&sni=t06.emfast.top#🇺🇸 USA | TROJAN | TCP • TLS 12
-trojan://sshs8_6481354771@86.38.247.109:2087?security=tls&sni=ul-singapore1.09vpn.com&insecure=1&allowInsecure=1&type=tcp&headerType=none#🇸🇬 Singapore | TROJAN | TCP • TLS 10
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t07.emfast.top:8620?security=tls&insecure=0&headerType=none&type=tcp&sni=t07.emfast.top#🇺🇸 USA | TROJAN | TCP • TLS 13
-trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t07.emfast.top:8620?sni=t07.emfast.top&peer=t07.emfast.top&security=tls#🇺🇸 USA | TROJAN | TCP • TLS 14
-trojan://zhs000666@146.59.105.122:443?allowInsecure=1&fp=chrome&path=%2F&security=tls&sni=666-4sd.pages.dev&type=ws#🇫🇷 France | TLS • chrome
-trojan://gfVP588mN_WKDUVTnHq18uO7fCdlDW76Wu0Zbd7vtzs@jpk.wentibuxiaobuda.xyz:9443?sni=jpk.wentibuxiaobuda.xyz&type=tcp#🇯🇵 Japan | TROJAN | TCP • TLS 03
-trojan://PgPtCW71WCAvW3HHRUhe6e0bUHm8mw7M@31.76.116.200:7443?security=tls&sni=fio.federal-usa.com&fp=randomized#🇵🇱 Poland | TROJAN | TCP • TLS
-trojan://Z5lvhmLqSc@173.234.15.84:48994?sni=m.microsoft.com&allowInsecure=1&type=tcp&fp=chrome#🇸🇬 Singapore | TROJAN | TCP • TLS 11
-trojan://5931134d1cde66bf83a54acdfebe7ab2@47.250.84.25:443?allowInsecure=1&sni=#🇲🇾 Malaysia | TROJAN | TCP • TLS
-trojan://TsX0XJKMa2h%24CbKr0k@188.114.97.9:443?path=%2Ftr%2FmPwnfIHtx0vldKy0A5AGJTZB&security=tls&alpn=http%2F1.1&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=IDB8onmVBntUyt5T7T6cEjFW8VLRB.PAGES.DeV#🇬🇧 UK | TROJAN | WS • TLS 02
-trojan://sshs8_6481354771@86.38.247.109:2087?security=tls&sni=ul-singapore1.09vpn.com&fp=chrome&type=tcp&headerType=none#🇸🇬 Singapore | TROJAN | TCP • TLS 12
-trojan://d0298536-d670-4045-bbb1-ddd5ea68683e@104.19.173.68:443?cs=TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_RSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256&fm=%7B%0A++%22tcp%22%3A+%5B%0A++++%7B%22type%22%3A+%22fragment%22%2C+%22settings%22%3A+%7B%22packets%22%3A+%22tlshello%22%2C+%22lengths%22%3A+%5B%220%22%2C+%22104%22%2C+%221%22%5D%2C+%22delays%22%3A+%5B%220%22%5D%2C+%22maxSplit%22%3A+%220%22%7D%7D%2C%0A++++%7B%22type%22%3A+%22fragment%22%2C+%22settings%22%3A+%7B%22packets%22%3A+%221-1%22%2C+%22lengths%22%3A+%5B%22114%22%2C+%221%22%5D%2C+%22delays%22%3A+%5B%221%22%5D%2C+%22maxSplit%22%3A+%2211%22%7D%7D%0A++%5D%0A%7D&fp=unsafe&path=%2Fazadnet-5vk.pages.dev%2F%3Fed%3D2560%26PROT_TYPE%3Dtrojan&sni=azadnet-5vk.pages.dev&type=ws#🏴 Dynamic | TLS • unsafe
-trojan://Z5lvhmLqSc@matrix.phonicsindia.mobi:48994?allowInsecure=1&sni=m.microsoft.com#🇸🇬 Singapore | TROJAN | TCP • TLS 13
-trojan://+vuY9gGdZ%2Fh7Yk4Q@xinbulongdong.com:443?security=tls&sni=xinbulongdong.com&insecure=1#🇯🇵 Japan | TROJAN | TCP • TLS 04
-trojan://Z5lvhmLqSc@173.234.15.84:48994?security=tls&allowInsecure=1&sni=m.microsoft.com&type=tcp&fp=&alpn=#🇸🇬 Singapore | TROJAN | TCP • TLS 14
-trojan://e4ef5c9e-f4b1-4cc8-9389-1ae324700b25@sopor-gpbs.amirkhanir20.workers.dev:443?path=%2Fstream%2FDEVCOP%2F1ae324700b25%3Fed%3D2048&security=tls&insecure=0&host=sopor-gpbs.amirkhanir20.workers.dev&fp=ios&type=ws&allowInsecure=0&sni=sopor-gpbs.amirkhanir20.workers.dev#☁️ Cloudflare | TLS • ios
+trojan://Z5lvhmLqSc@173.234.15.84:48994?allowInsecure=1&sni=m.microsoft.com#🇸🇬 Singapore | TROJAN | TCP • TLS 07
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@165.22.87.79:443?security=tls&sni=0o3vr2n5k2.bpuk2026.top&type=ws&path=%2Fimages#🇺🇸 USA | TROJAN | WS • TLS 03
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t07.emfast.top:8620?sni=t07.emfast.top&peer=t07.emfast.top&security=tls#🇺🇸 USA | TROJAN | TCP • TLS 16
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@66.212.28.12:3756?security=tls&sni=t06.emfast.top#🇺🇸 USA | TROJAN | TCP • TLS 17
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@5.181.158.96:443?security=tls&sni=uuu-2-8uuu.ccc3cosmo.top&type=ws&path=%2Fimages#🇲🇩 Moldova | TLS 01
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@206.189.151.133:443?security=tls&sni=hkk-2-8hhh.ccc3cosmo.top&type=ws&path=%2Fimages#🇭🇰 Hong Kong | TROJAN | WS • TLS 02
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@46.250.244.12:443?security=tls&sni=44-ml-2.ccc4vortex.top&type=ws&path=%2Fimages#🇲🇾 Malaysia | TROJAN | WS • TLS 02
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@62.171.141.237:2053?security=tls&sni=44-ml-2.ccc4vortex.top&type=ws&path=%2Fimages#🇲🇾 Malaysia | TROJAN | WS • TLS 03
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t07.emfast.top:8620?sni=t07.emfast.top&type=tcp#🇺🇸 USA | TROJAN | TCP • TLS 18
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@66.212.28.12:3756?sni=t06.emfast.top&type=tcp#🇺🇸 USA | TROJAN | TCP • TLS 19
+trojan://Z5lvhmLqSc@matrix.phonicsindia.mobi:48994?allowInsecure=1&sni=m.microsoft.com#🇸🇬 Singapore | TROJAN | TCP • TLS 08
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@eukhost.com:443?allowInsecure=1&sni=0o3vr2n5k2.bpuk2026.top&type=ws&host=0o3vr2n5k2.bpuk2026.top&path=/images#🇺🇸 USA | TROJAN | WS • TLS 04
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@43651efe.cf.877774.xyz:443?allowInsecure=1&sni=hkk-2-8hhh.ccc3cosmo.top&type=ws&host=hkk-2-8hhh.ccc3cosmo.top&path=/images#🇭🇰 Hong Kong | TROJAN | WS • TLS 03
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@159.195.76.131:443?allowInsecure=1&sni=uuu-2-8uuu.ccc3cosmo.top&type=ws&host=uuu-2-8uuu.ccc3cosmo.top&path=/images#🇩🇪 Germany | TLS 02
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@46.250.244.12:443?allowInsecure=1&sni=44-ml-2.ccc4vortex.top&type=ws&host=44-ml-2.ccc4vortex.top&path=/images#🇲🇾 Malaysia | TROJAN | WS • TLS 04
+trojan://06cf12a7fab279375e55e2f0cfdef381@ja304.magiclampcloud.cn:59443?allowInsecure=1&sni=#🇨🇳 China | TLS
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@131.196.254.151:443?allowInsecure=1&sni=uuu-2-8uuu.ccc3cosmo.top&type=ws&host=uuu-2-8uuu.ccc3cosmo.top&path=/images#🇲🇽 Mexico | TLS
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@88.218.92.205:443?allowInsecure=1&sni=0o3vr2n5k2.bpuk2026.top&type=ws&host=0o3vr2n5k2.bpuk2026.top&path=/images#🇺🇸 USA | TROJAN | WS • TLS 05
+trojan://Z5lvhmLqSc@173.234.15.84:48994?security=tls&allowInsecure=1&sni=m.microsoft.com&type=tcp&fp=&alpn=#🇸🇬 Singapore | TROJAN | TCP • TLS 09
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@179.43.156.121:443?allowInsecure=1&sni=44-ml-2.ccc4vortex.top&type=ws&host=44-ml-2.ccc4vortex.top&path=/images#🇲🇾 Malaysia | TROJAN | WS • TLS 05
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@t2w2t2w2.bpca2026.top:443?allowInsecure=1&sni=t2w2t2w2.bpca2026.top&type=ws&host=t2w2t2w2.bpca2026.top&path=/images#🇹🇼 Taiwan | TROJAN | WS • TLS 01
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@91.99.169.165:8443?allowInsecure=1&sni=hkk-2-8hhh.ccc3cosmo.top&type=ws&host=hkk-2-8hhh.ccc3cosmo.top&path=/images#🇭🇰 Hong Kong | TROJAN | WS • TLS 04
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@165.245.181.78:443?allowInsecure=1&sni=hkk-2-8hhh.ccc3cosmo.top&type=ws&host=hkk-2-8hhh.ccc3cosmo.top&path=/images#🇭🇰 Hong Kong | TROJAN | WS • TLS 05
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@132.243.28.205:443?allowInsecure=1&sni=uuu-2-8uuu.ccc3cosmo.top&type=ws&host=uuu-2-8uuu.ccc3cosmo.top&path=/images#🇺🇸 USA | TROJAN | WS • TLS 06
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@193.219.97.183:443?allowInsecure=1&sni=uuu-2-8uuu.ccc3cosmo.top&type=ws&host=uuu-2-8uuu.ccc3cosmo.top&path=/images#🇦🇹 Austria | TLS 02
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@216.238.79.83:8443?allowInsecure=1&sni=uuu-2-8uuu.ccc3cosmo.top&type=ws&host=uuu-2-8uuu.ccc3cosmo.top&path=/images#🇺🇸 USA | TROJAN | WS • TLS 07
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@141.98.41.28:443?allowInsecure=1&sni=hkk-2-8hhh.ccc3cosmo.top&type=ws&host=hkk-2-8hhh.ccc3cosmo.top&path=/images#🇭🇰 Hong Kong | TROJAN | WS • TLS 06
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@23.147.232.7:2096?allowInsecure=1&sni=hkk-2-8hhh.ccc3cosmo.top&type=ws&host=hkk-2-8hhh.ccc3cosmo.top&path=/images#🇭🇰 Hong Kong | TROJAN | WS • TLS 07
+trojan://Z5lvhmLqSc@173.234.15.84:48994?sni=m.microsoft.com&allowInsecure=1&type=tcp&fp=chrome#🇸🇬 Singapore | TROJAN | TCP • TLS 10
+trojan://5931134d1cde66bf83a54acdfebe7ab2@47.250.84.25:443?allowInsecure=1&sni=#🇲🇾 Malaysia | TROJAN | TCP • TLS 02
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@206.189.146.48:443?allowInsecure=1&sni=uuu-2-8uuu.ccc3cosmo.top&type=ws&host=uuu-2-8uuu.ccc3cosmo.top&path=/images#🇸🇬 Singapore | TLS 03
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@64.226.100.119:443?allowInsecure=1&sni=44-ml-2.ccc4vortex.top&type=ws&host=44-ml-2.ccc4vortex.top&path=/images#🇲🇾 Malaysia | TROJAN | WS • TLS 06
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@35.78.169.69:443?allowInsecure=1&sni=uuu-2-8uuu.ccc3cosmo.top&type=ws&host=uuu-2-8uuu.ccc3cosmo.top&path=/images#🇯🇵 Japan | TLS 01
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@104.248.153.206:443?allowInsecure=1&sni=uuu-2-8uuu.ccc3cosmo.top&type=ws&host=uuu-2-8uuu.ccc3cosmo.top&path=/images#🇸🇬 Singapore | TLS 04
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@62.171.141.237:2053?allowInsecure=1&sni=44-ml-2.ccc4vortex.top&type=ws&host=44-ml-2.ccc4vortex.top&path=/images#🇲🇾 Malaysia | TROJAN | WS • TLS 07
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@141.98.41.80:443?allowInsecure=1&sni=uuu-2-8uuu.ccc3cosmo.top&type=ws&host=uuu-2-8uuu.ccc3cosmo.top&path=/images#🇺🇸 USA | TROJAN | WS • TLS 08
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@172.86.126.128:443?allowInsecure=1&sni=uuu-2-8uuu.ccc3cosmo.top&type=ws&host=uuu-2-8uuu.ccc3cosmo.top&path=/images#🇺🇸 USA | TROJAN | WS • TLS 09
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@5.181.158.96:443?allowInsecure=1&sni=uuu-2-8uuu.ccc3cosmo.top&type=ws&host=uuu-2-8uuu.ccc3cosmo.top&path=/images#🇲🇩 Moldova | TLS 02
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@zhilegelian444.bpca2026.top:443?allowInsecure=1&sni=zhilegelian444.bpca2026.top&type=ws&host=zhilegelian444.bpca2026.top&path=/images#🇹🇼 Taiwan | TROJAN | WS • TLS 02
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@23.227.38.99:443?allowInsecure=1&sni=uuu-2-8uuu.ccc3cosmo.top&type=ws&host=uuu-2-8uuu.ccc3cosmo.top&path=/images#🇺🇸 USA | TROJAN | WS • TLS 10
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t06.emfast.top:3756?sni=t06.emfast.top&type=tcp#🇺🇸 USA | TROJAN | TCP • TLS 20
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@85.237.207.141:443?allowInsecure=1&sni=44-ml-2.ccc4vortex.top&type=ws&host=44-ml-2.ccc4vortex.top&path=/images#🇲🇾 Malaysia | TROJAN | WS • TLS 08
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@107.170.49.53:443?allowInsecure=1&sni=uuu-2-8uuu.ccc3cosmo.top&type=ws&host=uuu-2-8uuu.ccc3cosmo.top&path=/images#🇺🇸 USA | TROJAN | WS • TLS 11
+trojan://Z5lvhmLqSc@173.234.15.84:48994?allowInsecure=1#🇸🇬 Singapore | TROJAN | TCP • TLS 11
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@45.192.200.133:443?allowInsecure=1&sni=uuu-2-8uuu.ccc3cosmo.top&type=ws&host=uuu-2-8uuu.ccc3cosmo.top&path=/images#🇯🇵 Japan | TLS 02
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@47.250.81.46:2087?allowInsecure=1&sni=uuu-2-8uuu.ccc3cosmo.top&type=ws&host=uuu-2-8uuu.ccc3cosmo.top&path=/images#🇲🇾 Malaysia | TLS 02
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@141.98.41.29:443?allowInsecure=1&sni=uuu-2-8uuu.ccc3cosmo.top&type=ws&host=uuu-2-8uuu.ccc3cosmo.top&path=/images#🇺🇸 USA | TROJAN | WS • TLS 12
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@165.22.87.79:443?allowInsecure=1&sni=0o3vr2n5k2.bpuk2026.top&type=ws&host=0o3vr2n5k2.bpuk2026.top&path=/images#🇺🇸 USA | TROJAN | WS • TLS 13
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@77.239.98.161:443?allowInsecure=1&sni=0o3vr2n5k2.bpuk2026.top&type=ws&host=0o3vr2n5k2.bpuk2026.top&path=/images#🇺🇸 USA | TROJAN | WS • TLS 14
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@179.255.123.150:2053?allowInsecure=1&sni=hkk-2-8hhh.ccc3cosmo.top&type=ws&host=hkk-2-8hhh.ccc3cosmo.top&path=/images#🇭🇰 Hong Kong | TROJAN | WS • TLS 08
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@206.189.151.133:443?allowInsecure=1&sni=hkk-2-8hhh.ccc3cosmo.top&type=ws&host=hkk-2-8hhh.ccc3cosmo.top&path=/images#🇭🇰 Hong Kong | TROJAN | WS • TLS 09
