@@ -699,29 +699,54 @@ func loadCheckpoints() {
 	}
 }
 
-// mergePythonCheckpoint folds the persianvpnhub checkpoint handed over
-// by collector.py (telegram_checkpoint.txt) into the in-memory
+// parsePythonCheckpoints reads the collector.py sidecar file. The
+// current format is one "channel=id" line per harvested channel; the
+// original format was a single bare ID for persianvpnhub, and is still
+// accepted so a sidecar written by an older collector.py keeps
+// working. Unparseable lines are ignored, and when a channel appears
+// more than once the highest ID wins.
+func parsePythonCheckpoints(data []byte) map[string]int {
+	out := make(map[string]int)
+	for _, line := range strings.Split(string(data), "\n") {
+		line = strings.TrimSpace(line)
+		if line == "" {
+			continue
+		}
+		if name, value, ok := strings.Cut(line, "="); ok {
+			if id, err := strconv.Atoi(strings.TrimSpace(value)); err == nil && id > out[name] {
+				out[name] = id
+			}
+			continue
+		}
+		if id, err := strconv.Atoi(line); err == nil && id > out["persianvpnhub"] {
+			out["persianvpnhub"] = id
+		}
+	}
+	return out
+}
+
+// mergePythonCheckpoint folds the checkpoints handed over by
+// collector.py (telegram_checkpoint.txt) into the in-memory
 // checkpoints. The Python collector no longer advances the Gist
-// checkpoint itself: it only records the highest message ID it dumped,
-// and the value is persisted by saveCheckpoints() at the end of this
-// run — after every output file has been written — so a failed run
-// re-fetches the same messages next time instead of losing them.
-// Only a strictly greater value is merged, so a stale sidecar file can
-// never move the checkpoint backwards or forwards on its own.
+// checkpoint itself: it only records the highest message ID it dumped
+// per channel, and the values are persisted by saveCheckpoints() at
+// the end of this run — after every output file has been written — so
+// a failed run re-fetches the same messages next time instead of
+// losing them. Only a strictly greater value is merged, so a stale
+// sidecar file can never move a checkpoint backwards or forwards on
+// its own.
 func mergePythonCheckpoint() {
 	data, err := os.ReadFile("telegram_checkpoint.txt")
 	if err != nil {
 		return
 	}
-	id, err := strconv.Atoi(strings.TrimSpace(string(data)))
-	if err != nil {
-		return
-	}
 	checkpointsMu.Lock()
 	defer checkpointsMu.Unlock()
-	if id > checkpoints["persianvpnhub"] {
-		checkpoints["persianvpnhub"] = id
-		gologger.Info().Msgf("🐍 Python checkpoint for persianvpnhub merged: %d", id)
+	for channel, id := range parsePythonCheckpoints(data) {
+		if id > checkpoints[channel] {
+			checkpoints[channel] = id
+			gologger.Info().Msgf("🐍 Python checkpoint for %s merged: %d", channel, id)
+		}
 	}
 }
 

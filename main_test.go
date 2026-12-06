@@ -51,3 +51,29 @@ func TestExtractHostVMessUnpadded(t *testing.T) {
 		t.Errorf("extractHost = %q, want example.org", got)
 	}
 }
+
+func TestParsePythonCheckpoints(t *testing.T) {
+	// Current format: one channel=id line per channel.
+	got := parsePythonCheckpoints([]byte("persianvpnhub=12345\nShadowProxy66=678\n"))
+	if got["persianvpnhub"] != 12345 || got["ShadowProxy66"] != 678 {
+		t.Fatalf("channel=id lines parsed wrong: %v", got)
+	}
+
+	// Legacy format: a single bare ID belongs to persianvpnhub.
+	got = parsePythonCheckpoints([]byte("999\n"))
+	if len(got) != 1 || got["persianvpnhub"] != 999 {
+		t.Fatalf("legacy bare ID parsed wrong: %v", got)
+	}
+
+	// Junk lines are ignored, blanks are skipped, and a repeated
+	// channel keeps its highest ID.
+	got = parsePythonCheckpoints([]byte("\nnot a checkpoint\npersianvpnhub=10\npersianvpnhub=25\npersianvpnhub=oops\n"))
+	if len(got) != 1 || got["persianvpnhub"] != 25 {
+		t.Fatalf("junk/duplicate handling wrong: %v", got)
+	}
+
+	// Empty file parses to an empty map.
+	if got = parsePythonCheckpoints(nil); len(got) != 0 {
+		t.Fatalf("empty input parsed wrong: %v", got)
+	}
+}
