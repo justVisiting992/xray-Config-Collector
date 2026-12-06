@@ -260,8 +260,11 @@ func (t transport) streamSettings() (map[string]any, error) {
 		if t.alpn != "" {
 			tls["alpn"] = splitCSV(t.alpn)
 		}
-		if t.allowInsecure {
-			tls["allowInsecure"] = true
+		if t.allowInsecure && t.sni != "" {
+			// xray-core v26 removed allowInsecure; the migration
+			// path is verifying the peer cert against the expected
+			// name instead of skipping verification.
+			tls["verifyPeerCertByName"] = t.sni
 		}
 		ss["security"] = "tls"
 		ss["tlsSettings"] = tls
@@ -636,7 +639,8 @@ func convertHysteria2(link string) (map[string]any, error) {
 	}
 	tls := map[string]any{"serverName": sni}
 	if truthy(q.Get("insecure")) || truthy(q.Get("allowInsecure")) {
-		tls["allowInsecure"] = true
+		// xray-core v26 removed allowInsecure; see streamSettings.
+		tls["verifyPeerCertByName"] = sni
 	}
 	if fp := q.Get("fp"); fp != "" {
 		tls["fingerprint"] = fp
@@ -646,9 +650,10 @@ func convertHysteria2(link string) (map[string]any, error) {
 	} else {
 		tls["alpn"] = []string{"h3"}
 	}
-	// Shape for the pinned xray-core (v1.260113.0): the client settings
-	// carry only address/port; auth and bandwidth live in the stream's
-	// hysteriaSettings, and UDP obfs masks in streamSettings.udpmasks.
+	// Shape for the pinned xray-core (v26.11.9): the client settings
+	// carry version/address/port; auth and bandwidth live in the
+	// stream's hysteriaSettings, and UDP obfs masks in
+	// streamSettings.udpmasks.
 	hs := map[string]any{
 		"version": 2,
 		"auth":    auth,
@@ -674,6 +679,7 @@ func convertHysteria2(link string) (map[string]any, error) {
 	return map[string]any{
 		"protocol": "hysteria",
 		"settings": map[string]any{
+			"version": 2,
 			"address": host,
 			"port":    port,
 		},

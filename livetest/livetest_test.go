@@ -49,7 +49,15 @@ func startSSServer(t *testing.T, port int, password string) *core.Instance {
 				"network":  "tcp,udp",
 			},
 		}},
-		"outbounds": []any{map[string]any{"protocol": "freedom"}},
+		"outbounds": []any{map[string]any{
+			"protocol": "freedom",
+			// xray-core v26 blackholes private targets behind
+			// proxy inbounds by default; the test target is a
+			// loopback httptest server, so allow it explicitly.
+			"settings": map[string]any{
+				"finalRules": []any{map[string]any{"action": "allow"}},
+			},
+		}},
 	}
 	data, err := json.Marshal(cfgJSON)
 	if err != nil {
