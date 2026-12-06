@@ -35,7 +35,7 @@ jobs:
       - name: Set up Go
         uses: actions/setup-go@v5
         with:
-          go-version: '1.21'
+          go-version: '1.27.4'
           cache: false
 
       - name: Initialize Go Dependencies
@@ -55,7 +55,7 @@ jobs:
 
       - name: Live Test and Relabel by Exit IP
         run: |
-          curl -sL https://go.dev/dl/go1.25.5.linux-amd64.tar.gz -o /tmp/go.tgz
+          curl -sL https://go.dev/dl/go1.27.4.linux-amd64.tar.gz -o /tmp/go.tgz
           tar -C /tmp -xzf /tmp/go.tgz
           /tmp/go/bin/go build -C livetest -o /tmp/livetest-bin ./cmd/livetest
           bash livetest/filter-lists.sh /tmp/livetest-bin
