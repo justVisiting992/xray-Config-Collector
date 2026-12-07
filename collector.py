@@ -1,4 +1,5 @@
 import os
+import re
 import json
 import asyncio
 import requests
@@ -74,7 +75,11 @@ async def extract_attachment_text(message, channel):
     if not data:
         return None
     if is_txt:
-        return data.decode('utf-8', errors='replace')
+        text = data.decode('utf-8', errors='replace')
+        found = len(re.findall(
+            r'(?:vless|vmess|trojan|ss|hysteria2|hy2)://', text))
+        print(f"📎 {channel} msg {message.id}: {name} gave {found} configs.")
+        return text
     try:
         links, skipped = npvt_decode.extract_links(data)
     except npvt_decode.PasswordProtected:
