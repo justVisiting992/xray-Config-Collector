@@ -1,398 +1,868 @@
-📂 کانفیگ SS
-📍 لوکیشن: The Netherlands 🇳🇱
-📶 پینگ: 123ms
+📊 **گزارش عملکرد ربات**
 
-#Shadowsocks #VPN
+📅 تاریخ: 1405/09/18
+✅ مجموع کل: 89
 
-🕒 انتشار: 08:46 - 1405/09/16
-💡 منبع: @flyv2ray
+⚙️ تعداد کانفیگ: 81
+🛡 تعداد پروکسی: 8
+📂 تعداد فایل: 0
 
-```ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpRQ1hEeHVEbFRUTUQ3anRnSFVqSW9q@193.29.139.168:8080#%40flyv2ray```
-
-📂 کانفیگ MTPROTO
-📍 لوکیشن: Iran 🇮🇷
-📶 پینگ: 118ms
-
-#Proxy #MTProto
-
-🕒 انتشار: 14:44 - 1405/09/17
-💡 منبع: @mehrosaboran
-
-```https://t.me/proxy?server=85.133.219.11&port=8443&secret=EERighJJvXrFGRMCIMJdCQ```
-
-📂 کانفیگ MTPROTO
-📍 لوکیشن: Iran 🇮🇷
-📶 پینگ: 124ms
-
-#Proxy #MTProto
-
-🕒 انتشار: 14:00 - 1405/09/18
-💡 منبع: @Proxymelimon
-
-```https://t.me/proxy?server=87.248.144.215&port=8880&secret=3RYDAQIAAQAB_AMDhuJMOt0```
-
-📂 کانفیگ MTPROTO
-📍 لوکیشن: Iran 🇮🇷
-📶 پینگ: 125ms
-
-#Proxy #MTProto
-
-🕒 انتشار: 14:00 - 1405/09/18
-💡 منبع: @Proxymelimon
-
-```https://t.me/proxy?server=87.248.144.218&port=8880&secret=3RYDAQIAAQAB_AMDhuJMOt0```
-
-📂 کانفیگ MTPROTO
-📍 لوکیشن: Iran 🇮🇷
-📶 پینگ: 114ms
-
-#Proxy #MTProto
-
-🕒 انتشار: 14:00 - 1405/09/18
-💡 منبع: @Proxymelimon
-
-```https://t.me/proxy?server=87.248.144.222&port=8880&secret=3RYDAQIAAQAB_AMDhuJMOt0```
-
-📂 کانفیگ VLESS
-📍 لوکیشن: روسیه 🇷🇺
-📶 پینگ: 154ms
-
-#VLESS #VPN
-
-🕒 انتشار: 14:32 - 1405/09/18
-💡 منبع: @MTproxy22_v2ray
-
-```vless://c7cfb9df-6669-0001-b067-a6cebd156aa9@81.177.219.9:443?headerType=none&allowInsecure=0&encryption=none&fp=chrome&pcs=e3836e86605bafc05e85d3010baf67347f5b872433af918d1057b512c7bef713&alpn=h2,http/1.1&insecure=0&type=tcp&sni=qospnctxoflmacqsro.fcloudservices.site&security=tls#%F0%9F%8C%9F%20%40MTproxy22_v2ray```
-
-📂 کانفیگ SS
-📍 لوکیشن: انگلیس 🇬🇧
-📶 پینگ: 123ms
-
-#Shadowsocks #VPN
-
-🕒 انتشار: 14:32 - 1405/09/18
-💡 منبع: @MTproxy22_v2ray
-
-```ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.162:443#%F0%9F%8C%9F%20%40MTproxy22_v2ray```
-
-📂 کانفیگ SS
-📍 لوکیشن: انگلیس 🇬🇧
-📶 پینگ: 127ms
-
-#Shadowsocks #VPN
-
-🕒 انتشار: 14:32 - 1405/09/18
-💡 منبع: @MTproxy22_v2ray
-
-```ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.47:8080#%F0%9F%8C%9F%20%40MTproxy22_v2ray```
-
-📂 کانفیگ SS
-📍 لوکیشن: انگلیس 🇬🇧
-📶 پینگ: 124ms
-
-#Shadowsocks #VPN
-
-🕒 انتشار: 14:32 - 1405/09/18
-💡 منبع: @MTproxy22_v2ray
-
-```ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.62:8080#%F0%9F%8C%9F%20%40MTproxy22_v2ray```
-
-📂 کانفیگ SS
-📍 لوکیشن: انگلیس 🇬🇧
-📶 پینگ: 125ms
-
-#Shadowsocks #VPN
-
-🕒 انتشار: 14:32 - 1405/09/18
-💡 منبع: @MTproxy22_v2ray
-
-```ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.186:8080#%F0%9F%8C%9F%20%40MTproxy22_v2ray```
-
-📂 کانفیگ SS
-📍 لوکیشن: انگلیس 🇬🇧
-📶 پینگ: 120ms
-
-#Shadowsocks #VPN
-
-🕒 انتشار: 14:32 - 1405/09/18
-💡 منبع: @MTproxy22_v2ray
-
-```ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.49:8080#%F0%9F%8C%9F%20%40MTproxy22_v2ray```
-
-📂 کانفیگ SS
-📍 لوکیشن: Italy 🇮🇹
-📶 پینگ: 140ms
-
-#Shadowsocks #VPN
-
-🕒 انتشار: 14:32 - 1405/09/18
-💡 منبع: @MTproxy22_v2ray
-
-```ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.63:19999#%F0%9F%8C%9F%20%40MTproxy22_v2ray```
-
-📂 کانفیگ SS
-📍 لوکیشن: Italy 🇮🇹
-📶 پینگ: 133ms
-
-#Shadowsocks #VPN
-
-🕒 انتشار: 14:32 - 1405/09/18
-💡 منبع: @MTproxy22_v2ray
-
-```ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.99:19999#%F0%9F%8C%9F%20%40MTproxy22_v2ray```
-
-📂 کانفیگ SS
-📍 لوکیشن: آلمان 🇩🇪
-📶 پینگ: 125ms
-
-#Shadowsocks #VPN
-
-🕒 انتشار: 14:32 - 1405/09/18
-💡 منبع: @MTproxy22_v2ray
-
-```ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpTV0JKMmVPQ3JMSmtBQUE@136.176.66.193:443#%F0%9F%8C%9F%20%40MTproxy22_v2ray```
-
-📂 کانفیگ VLESS
-📍 لوکیشن: فرانسه 🇫🇷
-📶 پینگ: 124ms
-
-#VLESS #VPN
-
-🕒 انتشار: 16:05 - 1405/09/18
-💡 منبع: @PrivateVPNs
-
-```vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.224.151.43:22222?encryption=none&security=none&type=tcp#(S104)🇨🇵t.me/PrivateVPNs```
-
-📂 کانفیگ VLESS
-📍 لوکیشن: انگلیس 🇬🇧
-📶 پینگ: 278ms
-
-#VLESS #VPN
-
-🕒 انتشار: 17:25 - 1405/09/18
-💡 منبع: @NetFreedom0
-
-```vless://53a44f0c-a480-4042-802c-92e796ed77c9@84.75.64.236:25320/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=mirror-poland.peregrine-sub.net&fp=firefox&security=reality&pbk=B83DAn301ykYkwRRmvkZwB_3YAIuZxlC7LsROat4sk4&sid=f87d50c26ab9ee8e#0112%20%7C%20%F0%9F%87%BA%F0%9F%87%B8%20NetFreedom0%20```
-
-📂 کانفیگ VLESS
-📍 لوکیشن: انگلیس 🇬🇧
-📶 پینگ: 158ms
-
-#VLESS #VPN
-
-🕒 انتشار: 17:25 - 1405/09/18
-💡 منبع: @NetFreedom0
-
-```vless://0c68b325-5c39-4b0d-b528-cdab82fc767e@84.75.64.201:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=6afe6ft.ee1.hopnode.icu&fp=firefox&security=reality&pbk=8qiB_dtt6ydzp1NL6gz5lv5fhqD3ETXara54NDCUsTU&sid=83ccdf1a74af46f1#0013%20%7C%20%F0%9F%87%BA%F0%9F%87%B8%20NetFreedom0%20```
-
-📂 کانفیگ VLESS
-📍 لوکیشن: انگلیس 🇬🇧
-📶 پینگ: 116ms
-
-#VLESS #VPN
-
-🕒 انتشار: 18:34 - 1405/09/18
-💡 منبع: @free1_vpn
-
-```vless://fb57976e-6bdf-4382-a0d7-8da0aa2c2d0f@uk.menzyla.ru:443?security=reality&encryption=none&pbk=HQZtEaAIlF-frbPcDo6tB4nZCbO4qBf2hOI89B65UEM&headerType=none&type=tcp&sni=uk.filezix.com&sid=dfed98d880ed9d00#%40FarazV2ray%20```
-
-📂 کانفیگ VLESS
-📍 لوکیشن: سوئد 🇸🇪
-📶 پینگ: 204ms
-
-#VLESS #VPN
-
-🕒 انتشار: 18:34 - 1405/09/18
-💡 منبع: @free1_vpn
-
-```vless://bf4a73fb-a07f-4e76-9d60-254347aebea1@48.102.143.105:8443?mode=gun&security=reality&encryption=none&pbk=ToEUItAN5Af4NmizWY-S0D94mBxAf60mCxOa2Ogm33I&fp=firefox&type=grpc&serviceName=api&sni=chatgpt.com#%40FarazV2ray%20```
-
-📂 کانفیگ SS
-📍 لوکیشن: انگلیس 🇬🇧
-📶 پینگ: 121ms
-
-#Shadowsocks #VPN
-
-🕒 انتشار: 18:34 - 1405/09/18
-💡 منبع: @free1_vpn
-
-```ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.180:8080#%40FarazV2ray%20```
-
-📂 کانفیگ VLESS
-📍 لوکیشن: Iran 🇮🇷
-📶 پینگ: 233ms
-
-#VLESS #VPN
-
-🕒 انتشار: 18:34 - 1405/09/18
-💡 منبع: @free1_vpn
-
-```vless://3c100886-f0c3-49da-9b0d-626201511d35@sos.zompen.ir:2087?mode=auto&pcs=3e0818a513cbaca9222e4caab62116db19a88139c57fdb34d8d4e9559378efd4&path=%2FBetForward&security=tls&encryption=none&extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&insecure=0&host=sos.zompen.ir&fp=chrome&type=xhttp&allowInsecure=0&sni=sos.zompen.ir#%40FarazV2ray%20```
-
-📂 کانفیگ VLESS
-📍 لوکیشن: آلمان 🇩🇪
-📶 پینگ: 124ms
-
-#VLESS #VPN
-
-🕒 انتشار: 18:51 - 1405/09/18
-💡 منبع: @bored_vpn
-
-```vless://eb5391dc-2b87-4141-9f8a-ce6956d8f979@168.119.97.118:443?security=reality&encryption=none&pbk=PCJTnX1bXxTj1kovn7SkKDWblbYkT4NAxhbHn_0Xw3E&headerType=none&fp=chrome&type=tcp&sni=images.apple.com&sid=ef94fb929a#%40bored_vpn```
-
-📂 کانفیگ VLESS
-📍 لوکیشن: Kazakhstan 🇰🇿
-📶 پینگ: 141ms
-
-#VLESS #VPN
-
-🕒 انتشار: 18:51 - 1405/09/18
-💡 منبع: @bored_vpn
-
-```vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.198:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=edge&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#%40bored_vpn```
-
-📂 کانفیگ VLESS
-📍 لوکیشن: انگلیس 🇬🇧
-📶 پینگ: 109ms
-
-#VLESS #VPN
-
-🕒 انتشار: 19:35 - 1405/09/18
-💡 منبع: @PrivateVPNs
-
-```vless://e4514801-0d5a-42ba-869f-39bd605aef9e@18.170.153.38:22222?encryption=none&security=none&type=tcp#(S101)🇬🇧t.me/PrivateVPNs```
-
-📂 کانفیگ VLESS
-📍 لوکیشن: Lithuania 🇱🇹
-📶 پینگ: 136ms
-
-#VLESS #VPN
-
-🕒 انتشار: 20:04 - 1405/09/18
-💡 منبع: @bored_vpn
-
-```vless://aeb891b8-defc-4148-5355-b078eefc9a58@lt.happy-cozy.com:443?mode=gun&security=reality&encryption=none&pbk=crrfc5CMT2oRHKZ0HIGB8MyOrfN3aFw36eIi6_VIYCs&fp=chrome&type=grpc&serviceName=UserService&sni=ufw.org&sid=595704f74eb6#%40bored_vpn```
-
-📂 کانفیگ VLESS
-📍 لوکیشن: آلمان 🇩🇪
-📶 پینگ: 115ms
-
-#VLESS #VPN
-
-🕒 انتشار: 20:04 - 1405/09/18
-💡 منبع: @bored_vpn
-
-```vless://bb48557d-6406-4b2a-b371-86876221eee6@194.238.79.149:443?security=none&encryption=none&headerType=none&type=tcp#%40bored_vpn```
+#آمار #گزارش
 
 📂 کانفیگ VMess
 📍 لوکیشن: کلودفلر ☁️
-📶 پینگ: 6ms
+📶 پینگ: 9ms
 
 #VMess #VPN
 
-🕒 انتشار: 21:01 - 1405/09/18
-💡 منبع: @Proxymelimon
+🕒 انتشار: 13:00 - 1405/09/18
+💡 منبع: @free1_vpn
 
-```vmess://eyJhZGQiOiJ3d3cud2luZG93c21zaWRvd25sb2Fkcy5jb20iLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6Ind3dy53aW5kb3dzbXNpZG93bmxvYWRzLmNvbSIsImlkIjoiODBiZTJkZWItM2IyNy00Nzc1LTliZDEtN2YyYTJiOWMyNjFiIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL3RydXRoP1RFTEVHUkFNLS1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi0tVEVMRUdSQU0iLCJwY3MiOiIiLCJwb3J0IjoiNDQzIiwicHMiOiLZhtiqINmF2YTbjCA1MCDar9uM2q8gNDkg2KogISDYqtiz2Kog2LHYp9uM2q/Yp9mG8J+YsVRJQ0tWMkJPVEAiLCJzY3kiOiJhdXRvIiwic25pIjoid3d3LndpbmRvd3Ntc2lkb3dubG9hZHMuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9```
+```vmess://eyJhZGQiOiJ3d3cud2luZG93c3NlYXJjaHRvb2xzLmNvbSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiJjaHJvbWUiLCJob3N0IjoiIiwiaWQiOiJiYTExMTZlMi04YzJmLTRlM2QtOGU1MC1jOTU0MzYwY2Y5NzAiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvdHJ1dGgiLCJwb3J0IjoiNDQzIiwicHMiOiJARmFyYXpWMnJheSAiLCJzY3kiOiJhdXRvIiwic25pIjoid3d3LndpbmRvd3NzZWFyY2h0b29scy5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiLS0tIiwidiI6IjIifQ==```
+
+📂 کانفیگ VMess
+📍 لوکیشن: کلودفلر ☁️
+📶 پینگ: 10ms
+
+#VMess #VPN
+
+🕒 انتشار: 13:00 - 1405/09/18
+💡 منبع: @free1_vpn
+
+```vmess://eyJhZGQiOiIxMDQuMTguNDIuMTYzIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJndWFud2FuZy5hd3Nuby5jb20iLCJpZCI6IjZhODlhMjE1LTIyYmYtNGJkNy05NjQyLWI5NWIyZTA5NTgzYSIsImluc2VjdXJlIjoiMCIsIm5ldCI6IndzIiwicGF0aCI6Ii9obHMvY2N0djVwaGQubTN1OCIsInBvcnQiOiI0NDMiLCJwcyI6IkBGYXJhelYycmF5ICIsInNjeSI6ImF1dG8iLCJzbmkiOiJndWFud2FuZy5hd3Nuby5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiIiwidiI6IjIifQ==```
 
 📂 کانفیگ SS
-📍 لوکیشن: انگلیس 🇬🇧
-📶 پینگ: 120ms
+📍 لوکیشن: ژاپن 🇯🇵
+📶 پینگ: 110ms
 
 #Shadowsocks #VPN
 
-🕒 انتشار: 21:37 - 1405/09/18
+🕒 انتشار: 13:00 - 1405/09/18
 💡 منبع: @free1_vpn
 
-```ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.200:8080#%40FarazV2ray%20```
-
-📂 کانفیگ SS
-📍 لوکیشن: انگلیس 🇬🇧
-📶 پینگ: 121ms
-
-#Shadowsocks #VPN
-
-🕒 انتشار: 21:37 - 1405/09/18
-💡 منبع: @free1_vpn
-
-```ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.214:8080#%40FarazV2ray%20```
+```ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.1.127:5555#%40FarazV2ray%20```
 
 📂 کانفیگ VLESS
-📍 لوکیشن: فرانسه 🇫🇷
-📶 پینگ: 126ms
+📍 لوکیشن: آلمان 🇩🇪
+📶 پینگ: 143ms
 
 #VLESS #VPN
 
-🕒 انتشار: 21:37 - 1405/09/18
+🕒 انتشار: 13:00 - 1405/09/18
 💡 منبع: @free1_vpn
 
-```vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@62.210.91.10:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&host=%2F%3FTelegram%E2%80%94V2ray_confiig&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#%40FarazV2ray%20```
+```vless://4b1f802a-1004-4ab1-8f8a-a44c0cb70f87@de1.0a0.uk:443?security=reality&encryption=none&pbk=rrpk5WSvxhvJQeXsGHN74r9umdeyrp76BkkPDjAgBDM&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=d7f53772804d2cd0#%40FarazV2ray%20```
 
 📂 کانفیگ VLESS
-📍 لوکیشن: Seychelles 🇸🇨
-📶 پینگ: 127ms
+📍 لوکیشن: آمریکا 🇺🇸
+📶 پینگ: 135ms
 
 #VLESS #VPN
 
-🕒 انتشار: 21:37 - 1405/09/18
+🕒 انتشار: 13:00 - 1405/09/18
 💡 منبع: @free1_vpn
 
-```vless://6e9bf2c2-2531-4ac1-9cc3-d181b7f57008@196.240.125.29:8443?security=tls&alpn=h2&encryption=none&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=api-v1-6b18d7ee.sirius.com.de#%40FarazV2ray%20```
+```vless://7a46821a-fbd6-36e8-6a92-31b25d114920@demsn.welnax.ir:9443?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=demsn.welnax.ir#%40FarazV2ray%20```
 
 📂 کانفیگ SS
-📍 لوکیشن: انگلیس 🇬🇧
-📶 پینگ: 125ms
+📍 لوکیشن: The Netherlands 🇳🇱
+📶 پینگ: 141ms
 
 #Shadowsocks #VPN
 
 🕒 انتشار: 21:37 - 1405/09/18
 💡 منبع: @free1_vpn
 
-```ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.66:8080#%40FarazV2ray%20```
+```ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@193.29.139.223:8080#%40FarazV2ray%20```
+
+📂 کانفیگ SS
+📍 لوکیشن: انگلیس 🇬🇧
+📶 پینگ: 141ms
+
+#Shadowsocks #VPN
+
+🕒 انتشار: 23:26 - 1405/09/18
+💡 منبع: @beshkan
+
+```ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.191:8080#%20```
 
 📂 کانفیگ VLESS
-📍 لوکیشن: فنلاند 🇫🇮
+📍 لوکیشن: امارات 🇦🇪
 📶 پینگ: 146ms
 
 #VLESS #VPN
 
-🕒 انتشار: 22:10 - 1405/09/18
-💡 منبع: @bored_vpn
+🕒 انتشار: 23:26 - 1405/09/18
+💡 منبع: @beshkan
 
-```vless://06285b43-b428-4512-9e49-715154406d4a@144.31.150.19:443?security=reality&encryption=none&pbk=9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=fi-outgress.cdn.msemse.ru&sid=56cf3d9448b626bf#%40bored_vpn```
+```vless://400a9bd2-6399-46c6-9f53-8cb8ffb2ba81@31.59.169.173:443?encryption=none&security=reality&sni=31-59-169-173.sslip.io&fp=chrome&pbk=QVq6xjHAVdgdRojPFArpW13c1wnAm_GevlFzZPXCuz8&sid=f3893dce87b95694&type=grpc&serviceName=grpc&mode=gun#%20```
 
-📂 کانفیگ VLESS
-📍 لوکیشن: Seychelles 🇸🇨
-📶 پینگ: 119ms
+📂 کانفیگ MTPROTO
+📍 لوکیشن: آلمان 🇩🇪
+📶 پینگ: 142ms
 
-#VLESS #VPN
+#Proxy #MTProto
 
-🕒 انتشار: 22:10 - 1405/09/18
-💡 منبع: @bored_vpn
+🕒 انتشار: 23:27 - 1405/09/18
+💡 منبع: @beshkan
 
-```vless://842932c4-0abc-49b0-8110-9a0f5340f6dd@196.240.125.26:8443?security=tls&alpn=h2&encryption=none&insecure=0&host=%2F%3FTelegram---bored_vpn---bored_vpn---bored_vpn---bored_vpn&headerType=none&fp=edge&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=api-v1-6b186784.sirius.com.de#%40bored_vpn```
+```https://t.me/proxy?server=puot.mozitop.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ```
+
+📂 کانفیگ MTPROTO
+📍 لوکیشن: روسیه 🇷🇺
+📶 پینگ: 170ms
+
+#Proxy #MTProto
+
+🕒 انتشار: 23:27 - 1405/09/18
+💡 منبع: @beshkan
+
+```https://t.me/proxy?server=nyakawai.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275```
+
+📂 کانفیگ MTPROTO
+📍 لوکیشن: آلمان 🇩🇪
+📶 پینگ: 155ms
+
+#Proxy #MTProto
+
+🕒 انتشار: 23:27 - 1405/09/18
+💡 منبع: @beshkan
+
+```https://t.me/proxy?server=91.98.97.225&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ```
+
+📂 کانفیگ MTPROTO
+📍 لوکیشن: آمریکا 🇺🇸
+📶 پینگ: 30ms
+
+#Proxy #MTProto
+
+🕒 انتشار: 23:27 - 1405/09/18
+💡 منبع: @beshkan
+
+```https://t.me/proxy?server=45.56.72.215&port=4366&secret=dd344818749bd7ac519130220c25d09000```
+
+📂 کانفیگ MTPROTO
+📍 لوکیشن: آمریکا 🇺🇸
+📶 پینگ: 39ms
+
+#Proxy #MTProto
+
+🕒 انتشار: 23:27 - 1405/09/18
+💡 منبع: @beshkan
+
+```https://t.me/proxy?server=50.116.37.226&port=4366&secret=dd79e344818749bd7ac519130220c25d09```
+
+📂 کانفیگ MTPROTO
+📍 لوکیشن: آلمان 🇩🇪
+📶 پینگ: 142ms
+
+#Proxy #MTProto
+
+🕒 انتشار: 23:27 - 1405/09/18
+💡 منبع: @beshkan
+
+```https://t.me/proxy?server=behind.iaubpanel.info&port=8443&secret=1603010200010001fc030386e24c3add```
+
+📂 کانفیگ MTPROTO
+📍 لوکیشن: فنلاند 🇫🇮
+📶 پینگ: 160ms
+
+#Proxy #MTProto
+
+🕒 انتشار: 23:27 - 1405/09/18
+💡 منبع: @beshkan
+
+```https://t.me/proxy?server=Speed-speed.co.uk.&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d```
+
+📂 کانفیگ MTPROTO
+📍 لوکیشن: آلمان 🇩🇪
+📶 پینگ: 139ms
+
+#Proxy #MTProto
+
+🕒 انتشار: 23:27 - 1405/09/18
+💡 منبع: @beshkan
+
+```https://t.me/proxy?server=speed.runserver.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ```
 
 📂 کانفیگ VLESS
 📍 لوکیشن: آلمان 🇩🇪
-📶 پینگ: 110ms
+📶 پینگ: 131ms
 
 #VLESS #VPN
 
-🕒 انتشار: 22:18 - 1405/09/18
-💡 منبع: @NamiraConfigs
+🕒 انتشار: 23:27 - 1405/09/18
+💡 منبع: @prrofile_purple
 
-```vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@83.243.86.217:8443?security=reality&flow=xtls-rprx-vision&sni=durov.sky-vault.top&fp=chrome&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&sid=3cbc3d737fb9c4af#%F0%9F%87%AB%F0%9F%87%B7%20%40NamiraConfigs```
+```vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@83.243.86.217:8443?security=reality&encryption=none&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=durov.sky-vault.top&sid=3cbc3d737fb9c4af#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29```
+
+📂 کانفیگ SS
+📍 لوکیشن: Ireland 🇮🇪
+📶 پینگ: 137ms
+
+#Shadowsocks #VPN
+
+🕒 انتشار: 23:27 - 1405/09/18
+💡 منبع: @prrofile_purple
+
+```ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@34.253.222.125:443#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29```
+
+📂 کانفیگ SS
+📍 لوکیشن: Ireland 🇮🇪
+📶 پینگ: 134ms
+
+#Shadowsocks #VPN
+
+🕒 انتشار: 23:27 - 1405/09/18
+💡 منبع: @prrofile_purple
+
+```ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@34.241.13.130:443#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29```
+
+📂 کانفیگ TROJAN
+📍 لوکیشن: آمریکا 🇺🇸
+📶 پینگ: 1ms
+
+#TROJAN #VPN
+
+🕒 انتشار: 23:27 - 1405/09/18
+💡 منبع: @prrofile_purple
+
+```trojan://b4TkTkxFpVHgQa6QCfAkAg@ipfast.kingmna.com:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=%2F&security=tls&insecure=0&host=ml8foff8rqo3.global.ssl.fastly.net&type=xhttp&allowInsecure=0&sni=cdn.akamai.steamstatic.com#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29```
+
+📂 کانفیگ TROJAN
+📍 لوکیشن: آمریکا 🇺🇸
+📶 پینگ: 5ms
+
+#TROJAN #VPN
+
+🕒 انتشار: 23:27 - 1405/09/18
+💡 منبع: @prrofile_purple
+
+```trojan://b4TkTkxFpVHgQa6QCfAkAg@ipfast.kingmna.com:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=%2F&security=tls&insecure=0&host=kqzw8ras2i4h.global.ssl.fastly.net&type=xhttp&allowInsecure=0&sni=cdn.akamai.steamstatic.com#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29```
+
+📂 کانفیگ TROJAN
+📍 لوکیشن: آمریکا 🇺🇸
+📶 پینگ: 1ms
+
+#TROJAN #VPN
+
+🕒 انتشار: 23:27 - 1405/09/18
+💡 منبع: @prrofile_purple
+
+```trojan://b4TkTkxFpVHgQa6QCfAkAg@ipfast.kingmna.com:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=%2F&security=tls&insecure=0&host=fd2angnmhqwl.global.ssl.fastly.net&type=xhttp&allowInsecure=0&sni=cdn.akamai.steamstatic.com#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29```
+
+📂 کانفیگ TROJAN
+📍 لوکیشن: آمریکا 🇺🇸
+📶 پینگ: 5ms
+
+#TROJAN #VPN
+
+🕒 انتشار: 23:27 - 1405/09/18
+💡 منبع: @prrofile_purple
+
+```trojan://b4TkTkxFpVHgQa6QCfAkAg@ipfast.kingmna.com:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=%2F&security=tls&insecure=0&host=sbo9b3eesfff.global.ssl.fastly.net&type=xhttp&allowInsecure=0&sni=cdn.akamai.steamstatic.com#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29```
+
+📂 کانفیگ TROJAN
+📍 لوکیشن: آمریکا 🇺🇸
+📶 پینگ: 2ms
+
+#TROJAN #VPN
+
+🕒 انتشار: 23:27 - 1405/09/18
+💡 منبع: @prrofile_purple
+
+```trojan://b4TkTkxFpVHgQa6QCfAkAg@ipfast.kingmna.com:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=%2F&security=tls&insecure=0&host=g190t12q38ml.global.ssl.fastly.net&type=xhttp&allowInsecure=0&sni=cdn.akamai.steamstatic.com#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29```
+
+📂 کانفیگ VMess
+📍 لوکیشن: سنگاپور 🇸🇬
+📶 پینگ: 177ms
+
+#VMess #VPN
+
+🕒 انتشار: 03:38 - 1405/09/19
+💡 منبع: @makvaslim
+
+```vmess://eyJhZGQiOiIxNDkuODguMTA3LjUxIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicGNzIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6Itin2q/ZhyDZhduM2K7ZiNin24wg2YLYt9i5INmG2LTbjCDYrNmI24zZhiDYtNmIIDogQGZhcnNpcHJveHkiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiIiwidiI6IjIiLCJ2Y24iOiIifQ==```
 
 📂 کانفیگ VLESS
 📍 لوکیشن: آمریکا 🇺🇸
-📶 پینگ: 26ms
+📶 پینگ: 66ms
 
 #VLESS #VPN
 
-🕒 انتشار: 22:28 - 1405/09/18
+🕒 انتشار: 03:38 - 1405/09/19
+💡 منبع: @makvaslim
+
+```vless://cdf951c7-ca8e-413c-a15e-e2ca04e98ad3@5.8.93.203:443?mode=auto&path=%2F&security=reality&encryption=none&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM&host=worldoftanks.eu&fp=chrome&type=xhttp&sni=worldoftanks.eu#%D8%A7%DA%AF%D9%87%20%D9%85%DB%8C%D8%AE%D9%88%D8%A7%DB%8C%20%D9%82%D8%B7%D8%B9%20%D9%86%D8%B4%DB%8C%20%D8%AC%D9%88%DB%8C%D9%86%20%D8%B4%D9%88%20%3A%20%40farsiproxy```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: Kazakhstan 🇰🇿
+📶 پینگ: 160ms
+
+#VLESS #VPN
+
+🕒 انتشار: 03:38 - 1405/09/19
+💡 منبع: @makvaslim
+
+```vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.212:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#%D8%A7%DA%AF%D9%87%20%D9%85%DB%8C%D8%AE%D9%88%D8%A7%DB%8C%20%D9%82%D8%B7%D8%B9%20%D9%86%D8%B4%DB%8C%20%D8%AC%D9%88%DB%8C%D9%86%20%D8%B4%D9%88%20%3A%20%40farsiproxy```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: آمریکا 🇺🇸
+📶 پینگ: 63ms
+
+#VLESS #VPN
+
+🕒 انتشار: 03:38 - 1405/09/19
+💡 منبع: @makvaslim
+
+```vless://0b207948-1a0f-402c-9d9e-01440a3d7119@coughed-gongs.freevideochats.org:443?mode=auto&path=%2F&security=reality&encryption=none&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM&host=worldoftanks.eu&fp=chrome&type=xhttp&sni=worldoftanks.eu#%D8%A7%DA%AF%D9%87%20%D9%85%DB%8C%D8%AE%D9%88%D8%A7%DB%8C%20%D9%82%D8%B7%D8%B9%20%D9%86%D8%B4%DB%8C%20%D8%AC%D9%88%DB%8C%D9%86%20%D8%B4%D9%88%20%3A%20%40farsiproxy```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: Türkiye 🇹🇷
+📶 پینگ: 172ms
+
+#VLESS #VPN
+
+🕒 انتشار: 03:38 - 1405/09/19
+💡 منبع: @makvaslim
+
+```vless://5e0023aa-6ecd-4c29-8d65-f2c8220a9ce0@87.120.106.147:443?mode=auto&path=%2F&security=reality&encryption=none&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM&host=gofuture.games&fp=chrome&type=xhttp&sni=gofuture.games#%D8%A7%DA%AF%D9%87%20%D9%85%DB%8C%D8%AE%D9%88%D8%A7%DB%8C%20%D9%82%D8%B7%D8%B9%20%D9%86%D8%B4%DB%8C%20%D8%AC%D9%88%DB%8C%D9%86%20%D8%B4%D9%88%20%3A%20%40farsiproxy```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: آمریکا 🇺🇸
+📶 پینگ: 65ms
+
+#VLESS #VPN
+
+🕒 انتشار: 03:38 - 1405/09/19
+💡 منبع: @makvaslim
+
+```vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.40.57.135:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%D8%A7%DA%AF%D9%87%20%D9%85%DB%8C%D8%AE%D9%88%D8%A7%DB%8C%20%D9%82%D8%B7%D8%B9%20%D9%86%D8%B4%DB%8C%20%D8%AC%D9%88%DB%8C%D9%86%20%D8%B4%D9%88%20%3A%20%40farsiproxy```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: آمریکا 🇺🇸
+📶 پینگ: 63ms
+
+#VLESS #VPN
+
+🕒 انتشار: 03:38 - 1405/09/19
+💡 منبع: @makvaslim
+
+```vless://8bb4893b-96a6-4ada-a72f-d6ed786aad39@coughed-gongs.freevideochats.org:443?mode=auto&path=%2F&security=reality&encryption=none&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM&host=game.worldoftanks.eu&fp=chrome&type=xhttp&sni=game.worldoftanks.eu#%D8%A7%DA%AF%D9%87%20%D9%85%DB%8C%D8%AE%D9%88%D8%A7%DB%8C%20%D9%82%D8%B7%D8%B9%20%D9%86%D8%B4%DB%8C%20%D8%AC%D9%88%DB%8C%D9%86%20%D8%B4%D9%88%20%3A%20%40farsiproxy```
+
+📂 کانفیگ SS
+📍 لوکیشن: آلمان 🇩🇪
+📶 پینگ: 216ms
+
+#Shadowsocks #VPN
+
+🕒 انتشار: 06:30 - 1405/09/19
+💡 منبع: @bored_vpn
+
+```ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpOY0FYYzBVWkk2eVFKRTFwOFFtT3Y4@57.129.113.16:8388#%40bored_vpn```
+
+📂 کانفیگ SS
+📍 لوکیشن: سنگاپور 🇸🇬
+📶 پینگ: 180ms
+
+#Shadowsocks #VPN
+
+🕒 انتشار: 06:30 - 1405/09/19
+💡 منبع: @bored_vpn
+
+```ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.107.74:19999#%40bored_vpn```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: Seychelles 🇸🇨
+📶 پینگ: 200ms
+
+#VLESS #VPN
+
+🕒 انتشار: 06:30 - 1405/09/19
+💡 منبع: @bored_vpn
+
+```vless://2d6b68d0-8376-4338-8225-db1c8226a6eb@196.242.10.27:443?security=reality&encryption=none&pbk=U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM&headerType=none&type=tcp&sni=8d3887t.nl25.h1clayd.shop&sid=3c32e1d148f1b29c#%40bored_vpn```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: آلمان 🇩🇪
+📶 پینگ: 136ms
+
+#VLESS #VPN
+
+🕒 انتشار: 08:30 - 1405/09/19
+💡 منبع: @MTproxy22_v2ray
+
+```vless://05c1e0ae-20b2-497e-b3fb-4ec61d80c005@london1.herfeishoo20.com:443?path=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&security=none&encryption=none&host=varzesh3.com&type=ws#%F0%9F%8C%9F%20%40MTproxy22_v2ray```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: فرانسه 🇫🇷
+📶 پینگ: 146ms
+
+#VLESS #VPN
+
+🕒 انتشار: 08:30 - 1405/09/19
+💡 منبع: @MTproxy22_v2ray
+
+```vless://1f6c7131-2910-4e5e-9703-e489c4da0031@51.68.34.78:20275?path=/vless-5&security=none&encryption=none&host=51.68.34.78&type=ws#%F0%9F%8C%9F%20%40MTproxy22_v2ray```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: انگلیس 🇬🇧
+📶 پینگ: 168ms
+
+#VLESS #VPN
+
+🕒 انتشار: 08:30 - 1405/09/19
+💡 منبع: @MTproxy22_v2ray
+
+```vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@95e489t.pl17.hopnode.icu:443?security=reality&encryption=none&pbk=tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&sni=95e489t.pl17.hopnode.icu&sid=1463e3da6fb051f8#%F0%9F%8C%9F%20%40MTproxy22_v2ray```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: کلودفلر ☁️
+📶 پینگ: 10ms
+
+#VLESS #VPN
+
+🕒 انتشار: 08:30 - 1405/09/19
+💡 منبع: @MTproxy22_v2ray
+
+```vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@172.67.156.147:443?&security=tls&fp=chrome&sni=jp3.yohototo.top&type=ws&headerType=none&host=jp3.yohototo.top&path=/tyxyws#%F0%9F%8C%9F%20%40MTproxy22_v2ray```
+
+📂 کانفیگ SS
+📍 لوکیشن: انگلیس 🇬🇧
+📶 پینگ: 142ms
+
+#Shadowsocks #VPN
+
+🕒 انتشار: 08:30 - 1405/09/19
+💡 منبع: @MTproxy22_v2ray
+
+```ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.194:8080#%F0%9F%8C%9F%20%40MTproxy22_v2ray```
+
+📂 کانفیگ SS
+📍 لوکیشن: انگلیس 🇬🇧
+📶 پینگ: 145ms
+
+#Shadowsocks #VPN
+
+🕒 انتشار: 08:30 - 1405/09/19
+💡 منبع: @MTproxy22_v2ray
+
+```ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.181:8080#%F0%9F%8C%9F%20%40MTproxy22_v2ray```
+
+📂 کانفیگ SS
+📍 لوکیشن: انگلیس 🇬🇧
+📶 پینگ: 141ms
+
+#Shadowsocks #VPN
+
+🕒 انتشار: 08:30 - 1405/09/19
+💡 منبع: @MTproxy22_v2ray
+
+```ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.178:8080#%F0%9F%8C%9F%20%40MTproxy22_v2ray```
+
+📂 کانفیگ SS
+📍 لوکیشن: Italy 🇮🇹
+📶 پینگ: 150ms
+
+#Shadowsocks #VPN
+
+🕒 انتشار: 08:30 - 1405/09/19
+💡 منبع: @MTproxy22_v2ray
+
+```ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.54:19999#%F0%9F%8C%9F%20%40MTproxy22_v2ray```
+
+📂 کانفیگ SS
+📍 لوکیشن: Italy 🇮🇹
+📶 پینگ: 147ms
+
+#Shadowsocks #VPN
+
+🕒 انتشار: 08:30 - 1405/09/19
+💡 منبع: @MTproxy22_v2ray
+
+```ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.90:19999#%F0%9F%8C%9F%20%40MTproxy22_v2ray```
+
+📂 کانفیگ SS
+📍 لوکیشن: The Netherlands 🇳🇱
+📶 پینگ: 133ms
+
+#Shadowsocks #VPN
+
+🕒 انتشار: 08:30 - 1405/09/19
+💡 منبع: @MTproxy22_v2ray
+
+```ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo2ZGFMcVYzQWpVYjM=@108.181.124.226:443#%F0%9F%8C%9F%20%40MTproxy22_v2ray```
+
+📂 کانفیگ SS
+📍 لوکیشن: انگلیس 🇬🇧
+📶 پینگ: 141ms
+
+#Shadowsocks #VPN
+
+🕒 انتشار: 08:30 - 1405/09/19
+💡 منبع: @MTproxy22_v2ray
+
+```ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.184:8080#%F0%9F%8C%9F%20%40MTproxy22_v2ray```
+
+📂 فایل کانفیگ NapsternetV
+📍 لوکیشن: نامشخص
+
+#NapsternetV #Config #File
+
+🕒 انتشار: 09:13 - 1405/09/19
+💡 منبع: @makvaslim
+
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0=@13.135.169.13:443#ZikkOVpnBot%20%7C%20%D9%86%D8%A7%D9%85%D8%AD%D8%AF%D9%88%D8%AF%20%D9%85%D8%A7%D9%87%DB%8C%20%DB%B2%DB%B0%DB%B0%D8%AA
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0=@108.130.57.172:443#ZikkOVpnBot%20%7C%20%D8%AA%D8%B3%D8%AA%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0=@34.252.184.64:443#ZikkOVpnBot%20%7C%20%DA%A9%D8%A7%D9%86%D9%81%DB%8C%DA%AF%20%D9%85%D8%AE%D8%B5%D9%88%D8%B5%20%D8%AC%D9%85%D9%86%D8%A7%DB%8C%20%D9%88%20%D8%A7%D9%86%D9%88%D8%A7%D8%B9%20%D9%87%D9%88%D8%B4%20%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C
+
+📂 فایل کانفیگ NapsternetV
+📍 لوکیشن: نامشخص
+
+#NapsternetV #Config #File
+
+🕒 انتشار: 09:43 - 1405/09/19
+💡 منبع: @makvaslim
+
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0=@13.135.169.13:443#%F0%9F%AA%BC%20%40configvibes
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0=@108.130.57.172:443#%F0%9F%90%A5%20%40Configvibes
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0=@3.67.113.136:443#%F0%9F%A4%8D%20%40Configvibes
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0=@34.252.184.64:443#%F0%9F%8D%93%20%40Configvibes
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0=@108.130.57.172:443#%F0%9F%8C%B8%20%40Configvibes
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0=@63.176.159.196:443#%F0%9F%91%92%20%40Configvibes
+
+📂 کانفیگ VLESS
+📍 لوکیشن: انگلیس 🇬🇧
+📶 پینگ: 130ms
+
+#VLESS #VPN
+
+🕒 انتشار: 10:05 - 1405/09/19
+💡 منبع: @PrivateVPNs
+
+```vless://e4514801-0d5a-42ba-869f-39bd605aef9e@16.61.75.36:22222?encryption=none&security=none&type=tcp#(S101)🇬🇧t.me/PrivateVPNs```
+
+📂 کانفیگ MTPROTO
+📍 لوکیشن: Iran 🇮🇷
+📶 پینگ: 146ms
+
+#Proxy #MTProto
+
+🕒 انتشار: 10:43 - 1405/09/19
+💡 منبع: گروه MahsaNet
+
+```https://t.me/proxy?server=noron.talebi.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ```
+
+📂 کانفیگ MTPROTO
+📍 لوکیشن: آلمان 🇩🇪
+📶 پینگ: 144ms
+
+#Proxy #MTProto
+
+🕒 انتشار: 10:43 - 1405/09/19
+💡 منبع: گروه MahsaNet
+
+```https://t.me/proxy?server=VIP.goooalir.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09```
+
+📂 کانفیگ MTPROTO
+📍 لوکیشن: آلمان 🇩🇪
+📶 پینگ: 140ms
+
+#Proxy #MTProto
+
+🕒 انتشار: 10:43 - 1405/09/19
+💡 منبع: گروه MahsaNet
+
+```https://t.me/proxy?server=power.naaab.lol&port=8443&secret=dd104462821249bd7ac519130220c25d09```
+
+📂 کانفیگ MTPROTO
+📍 لوکیشن: Romania 🇷🇴
+📶 پینگ: 183ms
+
+#Proxy #MTProto
+
+🕒 انتشار: 10:43 - 1405/09/19
+💡 منبع: گروه MahsaNet
+
+```https://t.me/proxy?server=185.126.237.124&port=4455&secret=dd104462821249bd7ac519130220c25d09```
+
+📂 کانفیگ MTPROTO
+📍 لوکیشن: آلمان 🇩🇪
+📶 پینگ: 149ms
+
+#Proxy #MTProto
+
+🕒 انتشار: 10:43 - 1405/09/19
+💡 منبع: گروه MahsaNet
+
+```https://t.me/proxy?server=winston.naaab.lol&port=8443&secret=dd104462821249bd7ac519130220c25d09```
+
+📂 کانفیگ MTPROTO
+📍 لوکیشن: Iran 🇮🇷
+📶 پینگ: 138ms
+
+#Proxy #MTProto
+
+🕒 انتشار: 10:43 - 1405/09/19
+💡 منبع: گروه MahsaNet
+
+```https://t.me/proxy?server=85.133.219.32&port=8443&secret=EERighJJvXrFGRMCIMJdCQ&name=🇮🇷```
+
+📂 کانفیگ MTPROTO
+📍 لوکیشن: Iran 🇮🇷
+📶 پینگ: 138ms
+
+#Proxy #MTProto
+
+🕒 انتشار: 10:43 - 1405/09/19
+💡 منبع: گروه MahsaNet
+
+```https://t.me/proxy?server=org.mediaad.co.uk&port=8880&secret=eeNEgYdJvXrFGRMCIMJdCQ```
+
+📂 کانفیگ MTPROTO
+📍 لوکیشن: آلمان 🇩🇪
+📶 پینگ: 157ms
+
+#Proxy #MTProto
+
+🕒 انتشار: 10:43 - 1405/09/19
+💡 منبع: گروه MahsaNet
+
+```https://t.me/proxy?server=167.233.183.38&port=8443&secret=104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09104462821249bd7ac519130220c25d09```
+
+📂 فایل کانفیگ NapsternetV
+📍 لوکیشن: نامشخص
+
+#NapsternetV #Config #File
+
+🕒 انتشار: 10:45 - 1405/09/19
+💡 منبع: @makvaslim
+
+trojan://b4TkTkxFpVHgQa6QCfAkAg@ipfast.kingmna.com:443?type=xhttp&security=tls&sni=cdn.akamai.steamstatic.com&host=ml8foff8rqo3.global.ssl.fastly.net&path=%2F&allowInsecure=1#AarazV2ray%205
+trojan://b4TkTkxFpVHgQa6QCfAkAg@ipfast.kingmna.com:443?type=xhttp&security=tls&sni=cdn.akamai.steamstatic.com&host=kqzw8ras2i4h.global.ssl.fastly.net&path=%2F&allowInsecure=1#AarazV2ray%202
+trojan://b4TkTkxFpVHgQa6QCfAkAg@ipfast.kingmna.com:443?type=xhttp&security=tls&sni=cdn.akamai.steamstatic.com&host=fd2angnmhqwl.global.ssl.fastly.net&path=%2F&allowInsecure=1#AarazV2ray%204
+trojan://b4TkTkxFpVHgQa6QCfAkAg@ipfast.kingmna.com:443?type=xhttp&security=tls&sni=cdn.akamai.steamstatic.com&host=sbo9b3eesfff.global.ssl.fastly.net&path=%2F&allowInsecure=1#AarazV2ray%201
+trojan://b4TkTkxFpVHgQa6QCfAkAg@ipfast.kingmna.com:443?type=xhttp&security=tls&sni=cdn.akamai.steamstatic.com&host=g190t12q38ml.global.ssl.fastly.net&path=%2F&allowInsecure=1#AarazV2ray%203
+
+📂 کانفیگ VLESS
+📍 لوکیشن: کانادا 🇨🇦
+📶 پینگ: 67ms
+
+#VLESS #VPN
+
+🕒 انتشار: 10:49 - 1405/09/19
+💡 منبع: @flyv2ray
+
+```vless://34f62515-e6bf-458a-a823-09332361cc5d@155.138.156.13:8443?path=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&encryption=none&insecure=0&host=lfk45ky1.zibayeman.com&fp=chrome&type=ws&allowInsecure=0&sni=lfk45ky1.zibayeman.com#%40flyv2ray```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: انگلیس 🇬🇧
+📶 پینگ: 183ms
+
+#VLESS #VPN
+
+🕒 انتشار: 10:50 - 1405/09/19
+💡 منبع: @flyv2ray
+
+```vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@db66aft.ch1.h1clayd.click:443?security=reality&encryption=none&pbk=a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=firefox&type=tcp&sni=db66aft.ch1.h1clayd.click&sid=8e80a263986b5eac#%40flyv2ray```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: کلودفلر ☁️
+📶 پینگ: 9ms
+
+#VLESS #VPN
+
+🕒 انتشار: 10:50 - 1405/09/19
+💡 منبع: @flyv2ray
+
+```vless://397ed0a1-5afd-472b-b3d8-3112146bceef@upload.plumstatic.com:443?path=%2Fws&security=tls&encryption=none&insecure=0&type=ws&allowInsecure=0&sni=upload.plumstatic.com#%40flyv2ray```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: کلودفلر ☁️
+📶 پینگ: 9ms
+
+#VLESS #VPN
+
+🕒 انتشار: 10:50 - 1405/09/19
+💡 منبع: @flyv2ray
+
+```vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.145.145:2083?path=%2F&security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=edge&type=ws&allowInsecure=0&sni=site.check-looks.space#%40flyv2ray```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: کلودفلر ☁️
+📶 پینگ: 9ms
+
+#VLESS #VPN
+
+🕒 انتشار: 10:50 - 1405/09/19
+💡 منبع: @flyv2ray
+
+```vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@170.114.52.2:443?path=%2F&security=tls&encryption=none&insecure=0&host=matrix.phonicsindia.mobi&fp=chrome&type=ws&allowInsecure=0&sni=matrix.phonicsindia.mobi#%40flyv2ray```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: کلودفلر ☁️
+📶 پینگ: 9ms
+
+#VLESS #VPN
+
+🕒 انتشار: 10:50 - 1405/09/19
+💡 منبع: @flyv2ray
+
+```vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@45.131.4.255:2083?path=%2F&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#%40flyv2ray```
+
+📂 کانفیگ SS
+📍 لوکیشن: آلمان 🇩🇪
+📶 پینگ: 151ms
+
+#Shadowsocks #VPN
+
+🕒 انتشار: 11:00 - 1405/09/19
+💡 منبع: @makvaslim
+
+```ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@3.71.79.55:443#%D8%A7%DA%AF%D9%87%20%D9%85%DB%8C%D8%AE%D9%88%D8%A7%DB%8C%20%D9%82%D8%B7%D8%B9%20%D9%86%D8%B4%DB%8C%20%D8%AC%D9%88%DB%8C%D9%86%20%D8%B4%D9%88%20%3A%20%40farsiproxy```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: Türkiye 🇹🇷
+📶 پینگ: 177ms
+
+#VLESS #VPN
+
+🕒 انتشار: 11:00 - 1405/09/19
+💡 منبع: @makvaslim
+
+```vless://38483e94-d82a-4993-f93e-9b152e4dc285@game.celvixo.ir:2087?encryption=none&host=cp.xelzano.ir&path=%2F&security=none&type=ws#%D8%A7%DA%AF%D9%87%20%D9%85%DB%8C%D8%AE%D9%88%D8%A7%DB%8C%20%D9%82%D8%B7%D8%B9%20%D9%86%D8%B4%DB%8C%20%D8%AC%D9%88%DB%8C%D9%86%20%D8%B4%D9%88%20%3A%20%40farsiproxy```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: آمریکا 🇺🇸
+📶 پینگ: 131ms
+
+#VLESS #VPN
+
+🕒 انتشار: 11:25 - 1405/09/19
 💡 منبع: @NamiraConfigs
 
-```vless://d84598a7-2d4c-48c5-a30d-0a8304777740@sapatapanel-production-9b067995.up.railway.app:443?security=tls&type=ws&path=%2Fws%2Fecde2985-3fcd-470a-b27c-0f6e7a57632b%3Fed%3D2560&host=sapatapanel-production-9b067995.up.railway.app&sni=sapatapanel-production-9b067995.up.railway.app&fp=chrome&alpn=http%2F1.1#%40NamiraConfigs```
+```vless://7335723e-8a3e-450e-a192-8c6164c10b97@187.55.160.179:443?security=tls&sni=alder-fen.cdn.cachefleet.com&fp=qq&type=grpc&mode=gun&serviceName=lqf494l6wg00q71y#%F0%9F%87%AB%F0%9F%87%AE%20%40NamiraConfigs```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: آمریکا 🇺🇸
+📶 پینگ: 59ms
+
+#VLESS #VPN
+
+🕒 انتشار: 11:30 - 1405/09/19
+💡 منبع: @MTproxy22_v2ray
+
+```vless://a12875f4-5f79-463c-8f16-6b4099ccb24c@216.9.226.74:2087?alpn=http/1.1&encryption=none&fp=chrome&host=216.9.226.74&path=/yt-950c3a3b&security=tls&sni=216.9.226.74&type=ws#%F0%9F%8C%9F%20%40MTproxy22_v2ray```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: روسیه 🇷🇺
+📶 پینگ: 130ms
+
+#VLESS #VPN
+
+🕒 انتشار: 11:35 - 1405/09/19
+💡 منبع: @NamiraConfigs
+
+```vless://6bdb99f8-ff57-48de-bc83-f81339e95337@95.129.236.149:443?security=tls&sni=d.nehtar.ru&alpn=http%2F1.1&fp=firefox&type=ws&path=%2Fgateway%2Fv1%2Fws%2Fed538a1fa54bd54fb14352a847675357#%F0%9F%87%B3%F0%9F%87%B1%20%40NamiraConfigs```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: Italy 🇮🇹
+📶 پینگ: 163ms
+
+#VLESS #VPN
+
+🕒 انتشار: 11:40 - 1405/09/19
+💡 منبع: گروه MahsaNet
+
+```vless://106a7dd1-8701-4016-82fb-eb75226390ff@emotionalsupportbrick.space:443?security=reality&encryption=none&pbk=22mH2kO_6Q43slZjf-njD9TMv9xeYMA1P28PzEtqOWo&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=emotionalsupportbrick.space#%40appsooner%20%DA%A9%D8%A7%D9%86%D8%A7%D9%84%20%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%20%F0%9F%95%8A%EF%B8%8F```
+
+📂 کانفیگ TROJAN
+📍 لوکیشن: آلمان 🇩🇪
+📶 پینگ: 132ms
+
+#TROJAN #VPN
+
+🕒 انتشار: 11:40 - 1405/09/19
+💡 منبع: گروه MahsaNet
+
+```trojan://Ixtv9_2nDz2YYxxiM3Q7Xncf1OZRHSDF@46.203.233.127:8446?security=tls&alpn=http%2F1.1&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=filesf1c9.static.tv-av.fun#%40appsooner%20%DA%A9%D8%A7%D9%86%D8%A7%D9%84%20%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%20%F0%9F%95%8A%EF%B8%8F```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: Kazakhstan 🇰🇿
+📶 پینگ: 158ms
+
+#VLESS #VPN
+
+🕒 انتشار: 11:40 - 1405/09/19
+💡 منبع: گروه MahsaNet
+
+```vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@one.alpheratzz.org:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#%40appsooner%20%DA%A9%D8%A7%D9%86%D8%A7%D9%84%20%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%20%F0%9F%95%8A%EF%B8%8F```
+
+📂 کانفیگ TROJAN
+📍 لوکیشن: فنلاند 🇫🇮
+📶 پینگ: 166ms
+
+#TROJAN #VPN
+
+🕒 انتشار: 11:45 - 1405/09/19
+💡 منبع: @NamiraConfigs
+
+```trojan://RYu8qCUwDP80Ts6d36977u6o0ea1qb0U@132.243.223.7:443?mode=gun&security=tls&alpn=h2&fp=firefox&type=grpc&serviceName=ajv&sni=fl.global-cdn.org#%F0%9F%87%AB%F0%9F%87%AE%20%40NamiraConfigs```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: آمریکا 🇺🇸
+📶 پینگ: 151ms
+
+#VLESS #VPN
+
+🕒 انتشار: 11:55 - 1405/09/19
+💡 منبع: @NamiraConfigs
+
+```vless://696a23e6-12b3-43e6-bdfe-e5c0a9d21242@pl02.stillgrid.net:443?flow=xtls-rprx-vision&type=raw&security=reality&sni=pl02.stillgrid.net&pbk=qTqup8CcM30uUD6WZItyftJnC_BF7R8HGGTjlWRXHSo&sid=54e6b22bb76580ce&fp=firefox#%40NamiraConfigs```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: آلمان 🇩🇪
+📶 پینگ: 145ms
+
+#VLESS #VPN
+
+🕒 انتشار: 12:05 - 1405/09/19
+💡 منبع: @NamiraConfigs
+
+```vless://7a87ea64-2889-4a45-a94c-10633df85b5c@sanaeipanel.vudfaro.ir:443?security=reality&pbk=tAf5cO0hH7qjNby2LJ92RNW9lHKqBWptP7k8NAZlcWo&fp=chrome&spx=%2FGW1u3zBe9ApCf78&sni=aparat.com&sid=9678f70a3852#%F0%9F%87%B3%F0%9F%87%B4%20%40NamiraConfigs```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: Poland 🇵🇱
+📶 پینگ: 152ms
+
+#VLESS #VPN
+
+🕒 انتشار: 12:05 - 1405/09/19
+💡 منبع: گروه MahsaNet
+
+```vless://06285b43-b428-4512-9e49-715154406d4a@82.22.41.62:443?security=reality&encryption=none&pbk=HceWPISvmIXkrF7LdkHgBvnTP2wScV7veWbEpODRTQM&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=usher.ttvnw.net&sid=db6c5ea1b87e1f59#Channel%20%3A%20%40Daily_Configs%20```
+
+📂 کانفیگ SS
+📍 لوکیشن: Ireland 🇮🇪
+📶 پینگ: 141ms
+
+#Shadowsocks #VPN
+
+🕒 انتشار: 12:05 - 1405/09/19
+💡 منبع: گروه MahsaNet
+
+```ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@54.75.87.213:443#Channel%20%3A%20%40Daily_Configs%20```
+
+📊 **گزارش عملکرد ربات**
+
+📅 تاریخ: 1405/09/19
+✅ مجموع کل: 76
+
+⚙️ تعداد کانفیگ: 57
+🛡 تعداد پروکسی: 16
+📂 تعداد فایل: 3
+
+#آمار #گزارش
 
 📂 کانفیگ VMess
 📍 لوکیشن: کلودفلر ☁️
@@ -400,10 +870,208 @@
 
 #VMess #VPN
 
-🕒 انتشار: 22:32 - 1405/09/18
-💡 منبع: گروه MahsaNet
+🕒 انتشار: 10:49 - 1405/09/19
+💡 منبع: @flyv2ray
 
-```vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIlx1RDgzRFx1REU4MNqp2KfZhtmB24zaryDZhtiqINmF2YTbjCDYsdin24zar9in2YYhXHVEODNEXHVERTgwIiwNCiAgImFkZCI6ICIxMDQuMjEuMTUuMjUxIiwNCiAgInBvcnQiOiAiNDQzIiwNCiAgImlkIjogImJhMTExNmUyLThjMmYtNGUzZC04ZTUwLWM5NTQzNjBjZjk3MCIsDQogICJhaWQiOiAiMCIsDQogICJzY3kiOiAiYXV0byIsDQogICJuZXQiOiAid3MiLA0KICAidHlwZSI6ICJub25lIiwNCiAgImhvc3QiOiAid3d3LndpbmRvd3NzZWFyY2h0b29scy5jb20iLA0KICAicGF0aCI6ICIvdHJ1dGgiLA0KICAidGxzIjogInRscyIsDQogICJzbmkiOiAid3d3LndpbmRvd3NzZWFyY2h0b29scy5jb20iLA0KICAiYWxwbiI6ICIiLA0KICAiZnAiOiAiY2hyb21lIiwNCiAgImluc2VjdXJlIjogIjAiLA0KICAidmNuIjogIiIsDQogICJwY3MiOiAiIg0KfQ==```
+```vmess://eyJhZGQiOiJ3d3cud2luZG93c3NlYXJjaHRvb2xzLmNvbSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0Ijoid3d3LndpbmRvd3NzZWFyY2h0b29scy5jb20iLCJpZCI6ImJhMTExNmUyLThjMmYtNGUzZC04ZTUwLWM5NTQzNjBjZjk3MCIsImluc2VjdXJlIjoiMCIsIm5ldCI6IndzIiwicGF0aCI6Ii90cnV0aCIsInBjcyI6IiIsInBvcnQiOiI0NDMiLCJwcyI6IkBmbHl2MnJheSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ3d3cud2luZG93c3NlYXJjaHRvb2xzLmNvbSIsInRscyI6InRscyIsInR5cGUiOiItLS0iLCJ2IjoiMiIsInZjbiI6IiJ9```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: The Netherlands 🇳🇱
+📶 پینگ: 108ms
+
+#VLESS #VPN
+
+🕒 انتشار: 10:50 - 1405/09/19
+💡 منبع: @flyv2ray
+
+```vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.34:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#%40flyv2ray```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: فرانسه 🇫🇷
+📶 پینگ: 113ms
+
+#VLESS #VPN
+
+🕒 انتشار: 10:50 - 1405/09/19
+💡 منبع: @flyv2ray
+
+```vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@62.210.91.2:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#%40flyv2ray```
+
+📂 کانفیگ SS
+📍 لوکیشن: انگلیس 🇬🇧
+📶 پینگ: 110ms
+
+#Shadowsocks #VPN
+
+🕒 انتشار: 10:50 - 1405/09/19
+💡 منبع: @flyv2ray
+
+```ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.179:443#%40flyv2ray```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: Iran 🇮🇷
+📶 پینگ: 191ms
+
+#VLESS #VPN
+
+🕒 انتشار: 12:35 - 1405/09/19
+💡 منبع: @free1_vpn
+
+```vless://30097cbb-1ea2-49d5-b2bf-e6dd86d7d89b@a.servernettt.ir:23455?security=reality&encryption=mlkem768x25519plus.native.0rtt.GqINT0Q9axRn4KhcfonH7BCt6elEmffRBeLepir5gU0&pbk=BEAwwBaLOJ-bGZzdt2sMctYsRnyubgEVybO2QXO7c2U&headerType=none&fp=chrome&type=tcp&sni=play.google.com&sid=269553fc43983805#%40FarazV2ray%20```
+
+📂 کانفیگ SS
+📍 لوکیشن: Ireland 🇮🇪
+📶 پینگ: 130ms
+
+#Shadowsocks #VPN
+
+🕒 انتشار: 12:35 - 1405/09/19
+💡 منبع: @free1_vpn
+
+```ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@34.245.102.218:443#%40FarazV2ray%20```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: Unknown 🏁
+📶 پینگ: 15ms
+
+#VLESS #VPN
+
+🕒 انتشار: 12:35 - 1405/09/19
+💡 منبع: @free1_vpn
+
+```vless://953e143f-0c6b-0001-8b49-557259d7acb4@dev.rivenbrook.com:22?security=none&encryption=mlkem768x25519plus.xorpub.0rtt.dwSkNdbXii8htE3T4kDl81g_3ozHUEAbwjXqwhI3V0g&host=chess.com&headerType=http&type=tcp#%40FarazV2ray%20```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: آلمان 🇩🇪
+📶 پینگ: 136ms
+
+#VLESS #VPN
+
+🕒 انتشار: 12:35 - 1405/09/19
+💡 منبع: @free1_vpn
+
+```vless://b97f0812-31dd-4855-9e6d-c27d235e7637@178.214.125.5:443?security=reality&encryption=none&pbk=ZxCwJxbsZWJYYCPzeWj7_fxJMVhwh4XGfpvjmEIQjHY&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=7k2mx9qvwp.mail.ru&sid=6172ba9cffe9c22f#%40FarazV2ray%20```
+
+📂 کانفیگ SS
+📍 لوکیشن: انگلیس 🇬🇧
+📶 پینگ: 123ms
+
+#Shadowsocks #VPN
+
+🕒 انتشار: 12:35 - 1405/09/19
+💡 منبع: @free1_vpn
+
+```ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.165:443#%40FarazV2ray%20```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: آلمان 🇩🇪
+📶 پینگ: 136ms
+
+#VLESS #VPN
+
+🕒 انتشار: 12:35 - 1405/09/19
+💡 منبع: @free1_vpn
+
+```vless://a0299431-182f-40e1-b25e-73be4ecdb233@swe4.mlbaz.ir:8880?security=none&encryption=mlkem768x25519plus.native.0rtt.dRGjEZhhf9nhLeiLv-lJmVCXhJ70hXDQKXG96lIbOj4&host=ajax.googleapis.com&headerType=http&type=tcp#%40FarazV2ray%20```
+
+📂 کانفیگ VMess
+📍 لوکیشن: آمریکا 🇺🇸
+📶 پینگ: 26ms
+
+#VMess #VPN
+
+🕒 انتشار: 12:35 - 1405/09/19
+💡 منبع: @free1_vpn
+
+```vmess://eyJhZGQiOiI2Ny4yMjAuOTUuMyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6IjE4MDAwIiwicHMiOiJARmFyYXpWMnJheSAiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: آلمان 🇩🇪
+📶 پینگ: 130ms
+
+#VLESS #VPN
+
+🕒 انتشار: 12:35 - 1405/09/19
+💡 منبع: @free1_vpn
+
+```vless://845f5627-0cbb-4bd1-b1ce-f50836a18ee9@785834gd.ko.73.mo636.oo34.garluma.ir:3389?security=reality&alpn=h3%2Ch2%2Chttp%2F1.1&encryption=none&pbk=UOa0v_JpSPRPMO6ABMM7tIir-GclotOVfnbI2WqJGVE&headerType=none&fp=chrome&type=tcp&sni=www.hetzner.com&sid=9791feaccc1ca4d8#%40FarazV2ray%20```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: آمریکا 🇺🇸
+📶 پینگ: 110ms
+
+#VLESS #VPN
+
+🕒 انتشار: 12:35 - 1405/09/19
+💡 منبع: @free1_vpn
+
+```vless://b1704bbb-554d-49bc-94c0-79dc786cd817@144.31.174.8:2083?path=%2Fvless-ws&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=firefox&type=ws&allowInsecure=0&sni=onecloudstream.com#%40FarazV2ray%20```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: کلودفلر ☁️
+📶 پینگ: 7ms
+
+#VLESS #VPN
+
+🕒 انتشار: 12:35 - 1405/09/19
+💡 منبع: @free1_vpn
+
+```vless://953e143f-0c6b-00ff-8b49-557259d7acb4@cdn.vsida.ir:25565?security=none&encryption=mlkem768x25519plus.xorpub.0rtt.dwSkNdbXii8htE3T4kDl81g_3ozHUEAbwjXqwhI3V0g&host=chatgpt.com&headerType=http&type=tcp#%40FarazV2ray%20```
+
+📂 کانفیگ SS
+📍 لوکیشن: آمریکا 🇺🇸
+📶 پینگ: 34ms
+
+#Shadowsocks #VPN
+
+🕒 انتشار: 12:35 - 1405/09/19
+💡 منبع: @free1_vpn
+
+```ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.215.132.18:19999#%40FarazV2ray%20```
+
+📂 کانفیگ VMess
+📍 لوکیشن: آمریکا 🇺🇸
+📶 پینگ: 44ms
+
+#VMess #VPN
+
+🕒 انتشار: 12:35 - 1405/09/19
+💡 منبع: @free1_vpn
+
+```vmess://eyJhZGQiOiIzOC45MS4xMDcuNDkiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxODAwMCIsInBzIjoiQEZhcmF6VjJyYXkgIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiIiLCJ2IjoiMiIsInZjbiI6IiJ9```
+
+📂 کانفیگ VMess
+📍 لوکیشن: آمریکا 🇺🇸
+📶 پینگ: 43ms
+
+#VMess #VPN
+
+🕒 انتشار: 12:35 - 1405/09/19
+💡 منبع: @free1_vpn
+
+```vmess://eyJhZGQiOiIzOC45MS4xMDcuNDkiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6Ii8/VEVMRUdSQU0tLUIySHViLUIySHViLUIySHViLUIySHViLUIySHViLUIySHViLUIySHViLUIySHViLUIySHViLUIySHViLS1URUxFR1JBTSIsInBjcyI6IiIsInBvcnQiOiIxODAwMCIsInBzIjoiQEZhcmF6VjJyYXkgIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==```
+
+📂 کانفیگ VMess
+📍 لوکیشن: آمریکا 🇺🇸
+📶 پینگ: 57ms
+
+#VMess #VPN
+
+🕒 انتشار: 12:35 - 1405/09/19
+💡 منبع: @free1_vpn
+
+```vmess://eyJhZGQiOiIxMjkuMTQ2Ljc3LjI0OCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJmODM2YzczNi04N2ZjLTRmZGUtYWFiYy0wMDg1N2VjZGZmM2UiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvY2N0djEzLm0zdTgiLCJwY3MiOiIiLCJwb3J0IjoiMzk0OTUiLCJwcyI6IkBGYXJhelYycmF5ICIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoiLS0tIiwidiI6IjIiLCJ2Y24iOiIifQ==```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: فنلاند 🇫🇮
+📶 پینگ: 132ms
+
+#VLESS #VPN
+
+🕒 انتشار: 13:55 - 1405/09/19
+💡 منبع: @Outline_ir
+
+```vless://06fcc3c9-1853-4eaa-8ba4-de6b9a798939@109.122.195.183:25565?mode=auto&security=reality&encryption=none&pbk=SH1_0D6JE-K7bwRHK8vQGfFWv19R9vTH9IBrFm-VfWo&type=xhttp&sni=www.pinterest.com&sid=fdf99d671c6af0#%40outline_ir```
 
 📂 کانفیگ VMess
 📍 لوکیشن: کلودفلر ☁️
@@ -411,490 +1079,1073 @@
 
 #VMess #VPN
 
-🕒 انتشار: 22:32 - 1405/09/18
-💡 منبع: گروه MahsaNet
+🕒 انتشار: 13:56 - 1405/09/19
+💡 منبع: @Outline_ir
 
-```vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIlx1RDgzRVx1REQxNkBCYWxlTmV0X3JvYm90fNiq2LPYqiDYsdin24zar9in2YYg2KfYsiDYsdio2KfYqlx1RDgzRVx1REQxNiIsDQogICJhZGQiOiAid3d3LmdwdGNsb3VkYWkuY29tIiwNCiAgInBvcnQiOiAiNDQzIiwNCiAgImlkIjogImU3MGE1YjcwLWY2M2MtNDQ1MC1hZjhiLTk0OTkwY2RmODBjMCIsDQogICJhaWQiOiAiMCIsDQogICJzY3kiOiAiYXV0byIsDQogICJuZXQiOiAid3MiLA0KICAidHlwZSI6ICJub25lIiwNCiAgImhvc3QiOiAiIiwNCiAgInBhdGgiOiAiL3RydXRoIiwNCiAgInRscyI6ICJ0bHMiLA0KICAic25pIjogInd3dy5ncHRjbG91ZGFpLmNvbSIsDQogICJhbHBuIjogIiIsDQogICJmcCI6ICIiLA0KICAiaW5zZWN1cmUiOiAiMCIsDQogICJ2Y24iOiAiIiwNCiAgInBjcyI6ICIiDQp9```
+```vmess://eyJhZGQiOiJ3d3cuZ3B0Y2xvdWRhaS5jb20iLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiZTcwYTViNzAtZjYzYy00NDUwLWFmOGItOTQ5OTBjZGY4MGMwIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL3RydXRoIiwicGNzIjoiIiwicG9ydCI6IjQ0MyIsInBzIjoiQG91dGxpbmVfaXIiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoidGxzIiwidHlwZSI6Ii0tLSIsInYiOiIyIiwidmNuIjoiIn0=```
 
-📂 کانفیگ VMess
-📍 لوکیشن: کلودفلر ☁️
-📶 پینگ: 6ms
+📂 کانفیگ SS
+📍 لوکیشن: کانادا 🇨🇦
+📶 پینگ: 34ms
 
-#VMess #VPN
+#Shadowsocks #VPN
 
-🕒 انتشار: 22:32 - 1405/09/18
-💡 منبع: گروه MahsaNet
+🕒 انتشار: 14:14 - 1405/09/19
+💡 منبع: @Outline_ir
 
-```vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIuKaoUBCYWxlTmV0IHzahtmG2YQg2qnYp9mG2YHbjNqvINix2KfbjNqv2KfZhuKaoe+4jyIsDQogICJhZGQiOiAid3d3LmdwdGNsb3VkYWkuY29tIiwNCiAgInBvcnQiOiAiNDQzIiwNCiAgImlkIjogImU3MGE1YjcwLWY2M2MtNDQ1MC1hZjhiLTk0OTkwY2RmODBjMCIsDQogICJhaWQiOiAiMCIsDQogICJzY3kiOiAiYXV0byIsDQogICJuZXQiOiAid3MiLA0KICAidHlwZSI6ICJub25lIiwNCiAgImhvc3QiOiAiIiwNCiAgInBhdGgiOiAiL3RydXRoIiwNCiAgInRscyI6ICJ0bHMiLA0KICAic25pIjogIiIsDQogICJhbHBuIjogIiIsDQogICJmcCI6ICIiLA0KICAiaW5zZWN1cmUiOiAiMCIsDQogICJ2Y24iOiAiIiwNCiAgInBjcyI6ICIiDQp9```
+```ss://YWVzLTI1Ni1nY206Y2RCSURWNDJEQ3duZklO@51.79.85.185:8118#%40ghand_sheken```
 
-📂 کانفیگ VMess
-📍 لوکیشن: کلودفلر ☁️
-📶 پینگ: 6ms
-
-#VMess #VPN
-
-🕒 انتشار: 22:32 - 1405/09/18
-💡 منبع: گروه MahsaNet
-
-```vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIlx1RDgzRVx1REQxNkBCYWxlTmV0X3JvYm90fNiq2LPYqiDYsdin24zar9in2YYg2KfYsiDYsdio2KfYqlx1RDgzRVx1REQxNiIsDQogICJhZGQiOiAid3d3LmdwdGNsb3VkYWkuY29tIiwNCiAgInBvcnQiOiAiNDQzIiwNCiAgImlkIjogImU3MGE1YjcwLWY2M2MtNDQ1MC1hZjhiLTk0OTkwY2RmODBjMCIsDQogICJhaWQiOiAiMCIsDQogICJzY3kiOiAiYXV0byIsDQogICJuZXQiOiAid3MiLA0KICAidHlwZSI6ICJub25lIiwNCiAgImhvc3QiOiAiIiwNCiAgInBhdGgiOiAiL3RydXRoP2VkI1RlbGVncmFtLS0tUExBTkJfTkVULS0tUExBTkJfTkVULS0tUExBTkJfTkVULS0tUExBTkJfTkVUIiwNCiAgInRscyI6ICJ0bHMiLA0KICAic25pIjogIiIsDQogICJhbHBuIjogIiIsDQogICJmcCI6ICIiLA0KICAiaW5zZWN1cmUiOiAiMCIsDQogICJ2Y24iOiAiIiwNCiAgInBjcyI6ICIiDQp9```
-
-📂 کانفیگ VMess
-📍 لوکیشن: کلودفلر ☁️
-📶 پینگ: 15ms
-
-#VMess #VPN
-
-🕒 انتشار: 22:32 - 1405/09/18
-💡 منبع: گروه MahsaNet
-
-```vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIuKaoUBCYWxlTmV0IHzahtmG2YQg2qnYp9mG2YHbjNqvINix2KfbjNqv2KfZhuKaoe+4jyIsDQogICJhZGQiOiAid3d3LndpbmRvd3NzZWFyY2h0b29scy5jb20iLA0KICAicG9ydCI6ICI0NDMiLA0KICAiaWQiOiAiYmExMTE2ZTItOGMyZi00ZTNkLThlNTAtYzk1NDM2MGNmOTcwIiwNCiAgImFpZCI6ICIwIiwNCiAgInNjeSI6ICJhdXRvIiwNCiAgIm5ldCI6ICJ3cyIsDQogICJ0eXBlIjogIm5vbmUiLA0KICAiaG9zdCI6ICJ3d3cud2luZG93c3NlYXJjaHRvb2xzLmNvbSIsDQogICJwYXRoIjogIi90cnV0aCIsDQogICJ0bHMiOiAidGxzIiwNCiAgInNuaSI6ICIiLA0KICAiYWxwbiI6ICIiLA0KICAiZnAiOiAiIiwNCiAgImluc2VjdXJlIjogIjAiLA0KICAidmNuIjogIiIsDQogICJwY3MiOiAiIg0KfQ==```
-
-📂 کانفیگ VMess
-📍 لوکیشن: Austria 🇦🇹
-📶 پینگ: 128ms
-
-#VMess #VPN
-
-🕒 انتشار: 22:32 - 1405/09/18
-💡 منبع: گروه MahsaNet
-
-```vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIlx1RDgzRVx1REQxNkBCYWxlTmV0X3JvYm90fNiq2LPYqiDYsdin24zar9in2YYg2KfYsiDYsdio2KfYqlx1RDgzRVx1REQxNiIsDQogICJhZGQiOiAiMTU0LjQ3LjE5LjIyNSIsDQogICJwb3J0IjogIjEyNzAiLA0KICAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwNCiAgImFpZCI6ICIwIiwNCiAgInNjeSI6ICJhdXRvIiwNCiAgIm5ldCI6ICJ0Y3AiLA0KICAidHlwZSI6ICJub25lIiwNCiAgImhvc3QiOiAieG1maGxweS5jb20iLA0KICAicGF0aCI6ICIiLA0KICAidGxzIjogInRscyIsDQogICJzbmkiOiAieG1maGxweS5jb20iLA0KICAiYWxwbiI6ICIiLA0KICAiZnAiOiAiIiwNCiAgImluc2VjdXJlIjogIjAiLA0KICAidmNuIjogIiIsDQogICJwY3MiOiAiIg0KfQ==```
-
-📂 کانفیگ VLESS
-📍 لوکیشن: Türkiye 🇹🇷
-📶 پینگ: 151ms
-
-#VLESS #VPN
-
-🕒 انتشار: 22:39 - 1405/09/18
-💡 منبع: گروه MahsaNet
-
-```vless://da54aa49-8cc6-4d96-9e27-96353b62c31e@homestead-walloping.sports-streams.org:443?encryption=none&type=xhttp&path=%2F&host=blog.worldoftanks.eu&mode=auto&security=reality&sni=blog.worldoftanks.eu&fp=chrome&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM#Kansas%20City%20via%20Istanbul%20%C2%B7%20Domain```
-
-📂 کانفیگ VLESS
-📍 لوکیشن: آمریکا 🇺🇸
-📶 پینگ: 40ms
-
-#VLESS #VPN
-
-🕒 انتشار: 22:39 - 1405/09/18
-💡 منبع: گروه MahsaNet
-
-```vless://da54aa49-8cc6-4d96-9e27-96353b62c31e@coughed-gongs.freevideochats.org:443?encryption=none&type=xhttp&path=%2F&host=my.worldoftanks.com&mode=auto&security=reality&sni=my.worldoftanks.com&fp=chrome&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM#Kansas%20City%20via%20Virginia%20%C2%B7%20Domain```
-
-📂 کانفیگ VLESS
-📍 لوکیشن: Türkiye 🇹🇷
-📶 پینگ: 151ms
-
-#VLESS #VPN
-
-🕒 انتشار: 22:39 - 1405/09/18
-💡 منبع: گروه MahsaNet
-
-```vless://da54aa49-8cc6-4d96-9e27-96353b62c31e@87.120.106.147:443?encryption=none&type=xhttp&path=%2F&host=blog.worldoftanks.eu&mode=auto&security=reality&sni=blog.worldoftanks.eu&fp=chrome&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM#Kansas%20City%20via%20Istanbul%20%C2%B7%20IPv4```
-
-📂 کانفیگ VLESS
-📍 لوکیشن: آمریکا 🇺🇸
-📶 پینگ: 38ms
-
-#VLESS #VPN
-
-🕒 انتشار: 22:39 - 1405/09/18
-💡 منبع: گروه MahsaNet
-
-```vless://da54aa49-8cc6-4d96-9e27-96353b62c31e@5.8.93.203:443?encryption=none&type=xhttp&path=%2F&host=my.worldoftanks.com&mode=auto&security=reality&sni=my.worldoftanks.com&fp=chrome&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM#Kansas%20City%20via%20Virginia%20%C2%B7%20IPv4```
-
-📂 کانفیگ VLESS
-📍 لوکیشن: Türkiye 🇹🇷
-📶 پینگ: 154ms
-
-#VLESS #VPN
-
-🕒 انتشار: 22:39 - 1405/09/18
-💡 منبع: گروه MahsaNet
-
-```vless://0fa6ded3-4ca7-4649-924e-7b296590c221@homestead-walloping.sports-streams.org:443?encryption=none&type=xhttp&path=%2F&host=lockheart.info&mode=auto&security=reality&sni=lockheart.info&fp=chrome&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM#Kansas%20City%20via%20Istanbul%20%C2%B7%20Domain```
-
-📂 کانفیگ VLESS
+📂 کانفیگ SS
 📍 لوکیشن: آمریکا 🇺🇸
 📶 پینگ: 37ms
 
-#VLESS #VPN
+#Shadowsocks #VPN
 
-🕒 انتشار: 22:39 - 1405/09/18
-💡 منبع: گروه MahsaNet
+🕒 انتشار: 14:17 - 1405/09/19
+💡 منبع: @Outline_ir
 
-```vless://0fa6ded3-4ca7-4649-924e-7b296590c221@coughed-gongs.freevideochats.org:443?encryption=none&type=xhttp&path=%2F&host=worldoftanks.com&mode=auto&security=reality&sni=worldoftanks.com&fp=chrome&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM#Kansas%20City%20via%20Virginia%20%C2%B7%20Domain```
-
-📂 کانفیگ VLESS
-📍 لوکیشن: Türkiye 🇹🇷
-📶 پینگ: 151ms
-
-#VLESS #VPN
-
-🕒 انتشار: 22:39 - 1405/09/18
-💡 منبع: گروه MahsaNet
-
-```vless://0fa6ded3-4ca7-4649-924e-7b296590c221@87.120.106.147:443?encryption=none&type=xhttp&path=%2F&host=lockheart.info&mode=auto&security=reality&sni=lockheart.info&fp=chrome&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM#Kansas%20City%20via%20Istanbul%20%C2%B7%20IPv4```
+```ss://YWVzLTI1Ni1nY206cEtFVzhKUEJ5VFZUTHRN@15.204.247.206:4444#%40ghand_sheken```
 
 📂 کانفیگ VLESS
 📍 لوکیشن: آمریکا 🇺🇸
-📶 پینگ: 42ms
+📶 پینگ: 121ms
 
 #VLESS #VPN
 
-🕒 انتشار: 22:39 - 1405/09/18
-💡 منبع: گروه MahsaNet
+🕒 انتشار: 15:41 - 1405/09/19
+💡 منبع: @mehrosaboran
 
-```vless://0fa6ded3-4ca7-4649-924e-7b296590c221@5.8.93.203:443?encryption=none&type=xhttp&path=%2F&host=worldoftanks.com&mode=auto&security=reality&sni=worldoftanks.com&fp=chrome&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM#Kansas%20City%20via%20Virginia%20%C2%B7%20IPv4```
+```vless://63c5f8b3-3d3d-46a9-ae1f-58635cdaf891@185.121.179.122:443?security=reality&encryption=none&pbk=wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg&host=%2F%3FTelegram---mehrosaboran&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=de.stream-node6.com&sid=98753667b2406829#%40mehrosaboran```
 
 📂 کانفیگ VLESS
-📍 لوکیشن: Poland 🇵🇱
-📶 پینگ: 139ms
+📍 لوکیشن: سوئد 🇸🇪
+📶 پینگ: 136ms
 
 #VLESS #VPN
 
-🕒 انتشار: 22:41 - 1405/09/18
-💡 منبع: گروه MahsaNet
+🕒 انتشار: 15:41 - 1405/09/19
+💡 منبع: @mehrosaboran
 
-```vless://697becba-665a-4d3b-9bc3-984599dd2d5c@pl.alderfield.apruxdomain.xyz:8443?mode=gun&security=reality&encryption=none&pbk=Umqbg3f1qFqMxff2QtGUdZ5EyV_uEJ79hVmgR5v_wzE&fp=firefox&type=grpc&serviceName=api&sni=chatgpt.com#DE%20%F0%9F%87%A9%F0%9F%87%AA%20%7C%20silence_evan%20%7C%20104```
+```vless://aa6585db-b3fc-471b-9bff-3edbf7d24151@136.148.213.56:443?security=reality&encryption=none&pbk=UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8&host=%2F%3FTelegram---mehrosaboran&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=e9cc2et.se-p1.hopnode.icu&sid=a712c20c9ae9fc24#%40mehrosaboran```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: روسیه 🇷🇺
+📶 پینگ: 116ms
+
+#VLESS #VPN
+
+🕒 انتشار: 15:41 - 1405/09/19
+💡 منبع: @mehrosaboran
+
+```vless://6bdb99f8-ff57-48de-bc83-f81339e95337@95.129.236.149:443?path=%2Fgateway%2Fv1%2Fws%2Fed538a1fa54bd54fb14352a847675357%3Fed%23Telegram---mehrosaboran&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=firefox&type=ws&allowInsecure=0&sni=d.nehtar.ru#%40mehrosaboran```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: آمریکا 🇺🇸
+📶 پینگ: 124ms
+
+#VLESS #VPN
+
+🕒 انتشار: 15:41 - 1405/09/19
+💡 منبع: @mehrosaboran
+
+```vless://696a23e6-12b3-43e6-bdfe-e5c0a9d21242@103.17.203.156:443?security=reality&encryption=none&pbk=qTqup8CcM30uUD6WZItyftJnC_BF7R8HGGTjlWRXHSo&host=%2F%3FTelegram---mehrosaboran&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=pl01.stillgrid.net&sid=54e6b22bb76580ce#%40mehrosaboran```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: آلمان 🇩🇪
+📶 پینگ: 122ms
+
+#VLESS #VPN
+
+🕒 انتشار: 15:41 - 1405/09/19
+💡 منبع: @mehrosaboran
+
+```vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@durov.sky-vault.top:8443?security=reality&encryption=none&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=durov.sky-vault.top&sid=3cbc3d737fb9c4af#%40mehrosaboran```
 
 📂 کانفیگ VLESS
 📍 لوکیشن: فنلاند 🇫🇮
-📶 پینگ: 145ms
+📶 پینگ: 132ms
 
 #VLESS #VPN
 
-🕒 انتشار: 22:48 - 1405/09/18
-💡 منبع: @NamiraConfigs
+🕒 انتشار: 15:41 - 1405/09/19
+💡 منبع: @mehrosaboran
 
-```vless://a63c268c-f4e8-4811-bc22-d7b0bd30083d@koe.montago-shop.ir:80?encryption=mlkem768x25519plus.xorpub.0rtt.LsZcpRAWlPNoSYLF2IEn7Tx5uto_LfMrZtYJT5HAmAc&headerType=http&path=%2Fapi%2Fv1%2Fstream&host=graphs.4cdn.de#%40NamiraConfigs```
+```vless://06285b43-b428-4512-9e49-715154406d4a@fi-outgress.cdn.msemse.ru:443?security=reality&encryption=none&pbk=9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=fi-outgress.cdn.msemse.ru&sid=56cf3d9448b626bf#%40mehrosaboran```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: آمریکا 🇺🇸
+📶 پینگ: 109ms
+
+#VLESS #VPN
+
+🕒 انتشار: 15:41 - 1405/09/19
+💡 منبع: @mehrosaboran
+
+```vless://b1704bbb-554d-49bc-94c0-79dc786cd817@144.31.174.8:2083?path=%2Fvless-ws%3Fed%23Telegram---mehrosaboran&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=firefox&type=ws&allowInsecure=0&sni=onecloudstream.com#%40mehrosaboran```
+
+📂 کانفیگ SS
+📍 لوکیشن: انگلیس 🇬🇧
+📶 پینگ: 127ms
+
+#Shadowsocks #VPN
+
+🕒 انتشار: 18:56 - 1405/09/19
+💡 منبع: @free1_vpn
+
+```ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.156:8080#%40FarazV2ray%20```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: آلمان 🇩🇪
+📶 پینگ: 116ms
+
+#VLESS #VPN
+
+🕒 انتشار: 18:56 - 1405/09/19
+💡 منبع: @free1_vpn
+
+```vless://d10ea503-b527-4b00-8636-bdf5d44845af@2.31.216.133:2083?security=reality&encryption=none&pbk=7hRu7YMiWOLpuGFZlfvkxHzjYWlykKdlWeW6R3fo8RY&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=tgju.org&sid=e17a4b39c5853660#%40FarazV2ray%20```
+
+📂 کانفیگ TROJAN
+📍 لوکیشن: فنلاند 🇫🇮
+📶 پینگ: 147ms
+
+#TROJAN #VPN
+
+🕒 انتشار: 18:56 - 1405/09/19
+💡 منبع: @free1_vpn
+
+```trojan://RYu8qCUwDP80Ts6d36977u6o0ea1qb0U@132.243.223.7:443?mode=gun&security=tls&alpn=h2&insecure=0&fp=firefox&type=grpc&serviceName=ajv&allowInsecure=0&sni=fl.global-cdn.org#%40FarazV2ray%20```
+
+📂 کانفیگ VMess
+📍 لوکیشن: آمریکا 🇺🇸
+📶 پینگ: 40ms
+
+#VMess #VPN
+
+🕒 انتشار: 18:56 - 1405/09/19
+💡 منبع: @free1_vpn
+
+```vmess://eyJhZGQiOiI2Ny4yMjAuODUuNDYiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxODAwMCIsInBzIjoiQEZhcmF6VjJyYXkgIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==```
+
+📂 کانفیگ SS
+📍 لوکیشن: انگلیس 🇬🇧
+📶 پینگ: 123ms
+
+#Shadowsocks #VPN
+
+🕒 انتشار: 18:56 - 1405/09/19
+💡 منبع: @free1_vpn
+
+```ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.46:8080#%40FarazV2ray%20```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: انگلیس 🇬🇧
+📶 پینگ: 114ms
+
+#VLESS #VPN
+
+🕒 انتشار: 19:39 - 1405/09/19
+💡 منبع: @PrivateVPNs
+
+```vless://e4514801-0d5a-42ba-869f-39bd605aef9e@18.168.158.184:22222?encryption=none&security=none&type=tcp#(S101)🇬🇧t.me/PrivateVPNs```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: انگلیس 🇬🇧
+📶 پینگ: 116ms
+
+#VLESS #VPN
+
+🕒 انتشار: 20:05 - 1405/09/19
+💡 منبع: @PrivateVPNs
+
+```vless://e4514801-0d5a-42ba-869f-39bd605aef9e@18.168.229.173:22222?encryption=none&security=none&type=tcp#(S102)🇬🇧t.me/PrivateVPNs```
+
+📂 کانفیگ VMess
+📍 لوکیشن: انگلیس 🇬🇧
+📶 پینگ: 109ms
+
+#VMess #VPN
+
+🕒 انتشار: 20:57 - 1405/09/19
+💡 منبع: @beshkan
+
+```vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIiIsDQogICJhZGQiOiAidWswMWEuYW55Y28udmlwIiwNCiAgInBvcnQiOiAiNDQzIiwNCiAgImlkIjogIjkyNDJkZGIzLTRiNWMtNDUxZS04OTBhLTdkNzI5NGEyOGY4ZiIsDQogICJhaWQiOiAiMCIsDQogICJzY3kiOiAiYXV0byIsDQogICJuZXQiOiAid3MiLA0KICAidHlwZSI6ICJub25lIiwNCiAgImhvc3QiOiAid3d3LmJpbmcuY29tIiwNCiAgInBhdGgiOiAiL2NjTFMvZnNsZHNlXzE5Mi5tM3U4IiwNCiAgInRscyI6ICJ0bHMiLA0KICAic25pIjogInVrMDFhLmFueWNvLnZpcCIsDQogICJhbHBuIjogIiINCn0=```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: آلمان 🇩🇪
+📶 پینگ: 109ms
+
+#VLESS #VPN
+
+🕒 انتشار: 20:57 - 1405/09/19
+💡 منبع: @beshkan
+
+```vless://400a9bd2-6399-46c6-9f53-8cb8ffb2ba81@31.58.182.10:443?encryption=none&security=reality&sni=31-58-182-10.sslip.io&fp=chrome&pbk=m0IFq-dqKgxqezj9LVq_lgr3rhL_2BIZHM4C7Jybmwc&sid=011cbb7196964a86&type=grpc&serviceName=grpc&mode=gun#%20```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: آلمان 🇩🇪
+📶 پینگ: 259ms
+
+#VLESS #VPN
+
+🕒 انتشار: 20:57 - 1405/09/19
+💡 منبع: @beshkan
+
+```vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@153.56.230.6:443?encryption=none&security=reality&sni=0592efg.us8.h1clayd.click&fp=edge&pbk=cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk&sid=bd8f712209a9c283&type=grpc&serviceName=99f2107b03f8&mode=gun#%20```
+
+📂 کانفیگ TROJAN
+📍 لوکیشن: آمریکا 🇺🇸
+📶 پینگ: 52ms
+
+#TROJAN #VPN
+
+🕒 انتشار: 20:57 - 1405/09/19
+💡 منبع: @beshkan
+
+```trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&sni=hk.catxstar.com&fp=chrome&type=tcp&headerType=none#%20```
+
+📂 کانفیگ VMess
+📍 لوکیشن: آمریکا 🇺🇸
+📶 پینگ: 26ms
+
+#VMess #VPN
+
+🕒 انتشار: 20:57 - 1405/09/19
+💡 منبع: @beshkan
+
+```vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIiIsDQogICJhZGQiOiAiMTcyLjI0NS4xMDYuMjM2IiwNCiAgInBvcnQiOiAiNTIwODAiLA0KICAiaWQiOiAiMDY5YjU5MGQtODk1Yi00NzA3LWJmNzEtN2MyMDRjM2Y2ZTc3IiwNCiAgImFpZCI6ICIwIiwNCiAgInNjeSI6ICJhdXRvIiwNCiAgIm5ldCI6ICJ0Y3AiLA0KICAidHlwZSI6ICJodHRwIiwNCiAgImhvc3QiOiAiZG93bi1jZG4uZGluZ3RhbGsuY29tIiwNCiAgInBhdGgiOiAiL3giLA0KICAidGxzIjogIiIsDQogICJzbmkiOiAiIiwNCiAgImFscG4iOiAiIiwNCiAgImZwIjogIiINCn0=```
+
+📂 کانفیگ MTPROTO
+📍 لوکیشن: آمریکا 🇺🇸
+📶 پینگ: 123ms
+
+#Proxy #MTProto
+
+🕒 انتشار: 20:58 - 1405/09/19
+💡 منبع: @beshkan
+
+```https://t.me/proxy?server=orchidpixel.paperteapot.com&port=8443&secret=eed22d2bd417f77da839bd92a4a00f0cab6f7263686964706978656c2e7061706572746561706f742e636f6d```
+
+📂 کانفیگ MTPROTO
+📍 لوکیشن: فنلاند 🇫🇮
+📶 پینگ: 133ms
+
+#Proxy #MTProto
+
+🕒 انتشار: 20:58 - 1405/09/19
+💡 منبع: @beshkan
+
+```https://t.me/proxy?server=135.181.74.189&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0```
+
+📂 کانفیگ MTPROTO
+📍 لوکیشن: آلمان 🇩🇪
+📶 پینگ: 133ms
+
+#Proxy #MTProto
+
+🕒 انتشار: 20:58 - 1405/09/19
+💡 منبع: @beshkan
+
+```https://t.me/proxy?server=91.107.140.144&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0```
+
+📂 کانفیگ MTPROTO
+📍 لوکیشن: آلمان 🇩🇪
+📶 پینگ: 121ms
+
+#Proxy #MTProto
+
+🕒 انتشار: 20:58 - 1405/09/19
+💡 منبع: @beshkan
+
+```https://t.me/proxy?server=168.119.142.46&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0```
+
+📂 کانفیگ MTPROTO
+📍 لوکیشن: فنلاند 🇫🇮
+📶 پینگ: 142ms
+
+#Proxy #MTProto
+
+🕒 انتشار: 20:58 - 1405/09/19
+💡 منبع: @beshkan
+
+```https://t.me/proxy?server=5.222.42.109&port=47381&secret=5-_AMOZrokJO9KWrB_FeBA```
+
+📂 کانفیگ MTPROTO
+📍 لوکیشن: آمریکا 🇺🇸
+📶 پینگ: 39ms
+
+#Proxy #MTProto
+
+🕒 انتشار: 20:58 - 1405/09/19
+💡 منبع: @beshkan
+
+```https://t.me/proxy?server=165.245.171.178&port=443&secret=ee1c805a7c9bc646dba4cc4f5585e1e9307777772e636c6f7564666c6172652e636f6d```
+
+📂 کانفیگ MTPROTO
+📍 لوکیشن: آمریکا 🇺🇸
+📶 پینگ: 42ms
+
+#Proxy #MTProto
+
+🕒 انتشار: 20:58 - 1405/09/19
+💡 منبع: @beshkan
+
+```https://t.me/proxy?server=201.79.136.110&port=443&secret=eeeb8cd153b40903f81f32e663ecb082e87777772e636c6f7564666c6172652e636f6d```
+
+📂 کانفیگ MTPROTO
+📍 لوکیشن: Hong Kong 🇭🇰
+📶 پینگ: 117ms
+
+#Proxy #MTProto
+
+🕒 انتشار: 20:58 - 1405/09/19
+💡 منبع: @beshkan
+
+```https://t.me/proxy?server=194.120.230.120&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0```
+
+📂 کانفیگ SS
+📍 لوکیشن: The Netherlands 🇳🇱
+📶 پینگ: 117ms
+
+#Shadowsocks #VPN
+
+🕒 انتشار: 21:28 - 1405/09/19
+💡 منبع: @MTproxy22_v2ray
+
+```ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@193.29.139.198:8080#%F0%9F%8C%9F%20%40MTproxy22_v2ray```
+
+📂 کانفیگ SS
+📍 لوکیشن: انگلیس 🇬🇧
+📶 پینگ: 125ms
+
+#Shadowsocks #VPN
+
+🕒 انتشار: 21:28 - 1405/09/19
+💡 منبع: @MTproxy22_v2ray
+
+```ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.219:8080#%F0%9F%8C%9F%20%40MTproxy22_v2ray```
+
+📂 کانفیگ SS
+📍 لوکیشن: Italy 🇮🇹
+📶 پینگ: 128ms
+
+#Shadowsocks #VPN
+
+🕒 انتشار: 21:28 - 1405/09/19
+💡 منبع: @MTproxy22_v2ray
+
+```ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.81:19999#%F0%9F%8C%9F%20%40MTproxy22_v2ray```
+
+📂 کانفیگ SS
+📍 لوکیشن: انگلیس 🇬🇧
+📶 پینگ: 133ms
+
+#Shadowsocks #VPN
+
+🕒 انتشار: 21:28 - 1405/09/19
+💡 منبع: @MTproxy22_v2ray
+
+```ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.199:8080#%F0%9F%8C%9F%20%40MTproxy22_v2ray```
+
+📂 کانفیگ SS
+📍 لوکیشن: Italy 🇮🇹
+📶 پینگ: 130ms
+
+#Shadowsocks #VPN
+
+🕒 انتشار: 21:28 - 1405/09/19
+💡 منبع: @MTproxy22_v2ray
+
+```ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.36:19999#%F0%9F%8C%9F%20%40MTproxy22_v2ray```
+
+📂 کانفیگ SS
+📍 لوکیشن: انگلیس 🇬🇧
+📶 پینگ: 120ms
+
+#Shadowsocks #VPN
+
+🕒 انتشار: 21:28 - 1405/09/19
+💡 منبع: @MTproxy22_v2ray
+
+```ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.202:8080#%F0%9F%8C%9F%20%40MTproxy22_v2ray```
+
+📂 کانفیگ SS
+📍 لوکیشن: انگلیس 🇬🇧
+📶 پینگ: 133ms
+
+#Shadowsocks #VPN
+
+🕒 انتشار: 21:28 - 1405/09/19
+💡 منبع: @MTproxy22_v2ray
+
+```ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.48:8080#%F0%9F%8C%9F%20%40MTproxy22_v2ray```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: Iran 🇮🇷
+📶 پینگ: 220ms
+
+#VLESS #VPN
+
+🕒 انتشار: 21:34 - 1405/09/19
+💡 منبع: @free1_vpn
+
+```vless://ad34b325-9796-4b0b-a32e-bec50534b9b5@VO.XORFUNO.IR:2096?mode=stream-up&path=%2F&security=tls&encryption=none&extra=%7B%22xPaddingBytes%22%3A%22100-1000%22%2C%22xPaddingObfsMode%22%3Atrue%7D&insecure=0&host=f1.speedovv.shop&fp=chrome&type=xhttp&allowInsecure=0&sni=irsil3.wannexo.ir#%40FarazV2ray%20```
+
+📂 کانفیگ SS
+📍 لوکیشن: انگلیس 🇬🇧
+📶 پینگ: 122ms
+
+#Shadowsocks #VPN
+
+🕒 انتشار: 21:34 - 1405/09/19
+💡 منبع: @free1_vpn
+
+```ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.192:8080#%40FarazV2ray%20```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: آلمان 🇩🇪
+📶 پینگ: 130ms
+
+#VLESS #VPN
+
+🕒 انتشار: 21:34 - 1405/09/19
+💡 منبع: @free1_vpn
+
+```vless://d10ea503-b527-4b00-8636-bdf5d44845af@2.31.216.133:8080?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=direct.tkteam-shop.com#%40FarazV2ray%20```
 
 📂 کانفیگ VLESS
 📍 لوکیشن: The Netherlands 🇳🇱
-📶 پینگ: 127ms
+📶 پینگ: 128ms
 
 #VLESS #VPN
 
-🕒 انتشار: 22:57 - 1405/09/18
+🕒 انتشار: 21:34 - 1405/09/19
+💡 منبع: @free1_vpn
+
+```vless://09dd0c6e-2b84-3210-0efb-95942beee6bd@130.49.10.2:8443?mode=gun&security=reality&encryption=none&pbk=4g8R0-Acc1LjppgvUopldH0Wg3JA2tPXvYB96aJnigo&fp=firefox&type=grpc&serviceName=TunService&sni=res.cdn.office.net#%40FarazV2ray%20```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: Seychelles 🇸🇨
+📶 پینگ: 112ms
+
+#VLESS #VPN
+
+🕒 انتشار: 21:34 - 1405/09/19
+💡 منبع: @free1_vpn
+
+```vless://3b6238aa-cd74-4798-8166-c57795a80c12@196.240.6.121:443?mode=auto&security=tls&alpn=h2&encryption=none&insecure=0&fp=firefox&type=xhttp&allowInsecure=0&sni=3b6238aa.ferrin.uk#%40FarazV2ray%20```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: آلمان 🇩🇪
+📶 پینگ: 121ms
+
+#VLESS #VPN
+
+🕒 انتشار: 21:34 - 1405/09/19
+💡 منبع: @free1_vpn
+
+```vless://8cc52ca2-e621-4db2-b55e-25191e0b9814@144.31.164.131:443?security=reality&encryption=none&pbk=UPvmStz6WaDabe4y2m6tSJqhLcpYGebrAvo7UWCvnTI&headerType=none&fp=qq&type=tcp&flow=xtls-rprx-vision&sni=ger.soulboy.ru&sid=6ba7b810#%40FarazV2ray%20```
+
+📂 کانفیگ SS
+📍 لوکیشن: انگلیس 🇬🇧
+📶 پینگ: 128ms
+
+#Shadowsocks #VPN
+
+🕒 انتشار: 21:34 - 1405/09/19
+💡 منبع: @free1_vpn
+
+```ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.157:8080#%40FarazV2ray%20```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: Iran 🇮🇷
+📶 پینگ: 223ms
+
+#VLESS #VPN
+
+🕒 انتشار: 21:34 - 1405/09/19
+💡 منبع: @free1_vpn
+
+```vless://ad34b325-9796-4b0b-a32e-bec50534b9b5@YO.XORFUNO.IR:8443?mode=stream-up&path=%2F&security=tls&encryption=none&extra=%7B%22xPaddingBytes%22%3A%22100-1000%22%2C%22xPaddingObfsMode%22%3Atrue%7D&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=irsil4.wannexo.ir#%40FarazV2ray%20```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: آلمان 🇩🇪
+📶 پینگ: 116ms
+
+#VLESS #VPN
+
+🕒 انتشار: 21:34 - 1405/09/19
+💡 منبع: @free1_vpn
+
+```vless://f0c92f6b-7531-4d30-9af5-a663a4936ee9@195.62.48.51:443?security=reality&encryption=none&pbk=wfp4jyEksrozyS739zqIsNXySoqeEVtaQlVmeNeLp28&headerType=none&type=tcp&sni=dl-cdn.alpinelinux.org#%40FarazV2ray%20```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: آلمان 🇩🇪
+📶 پینگ: 122ms
+
+#VLESS #VPN
+
+🕒 انتشار: 23:02 - 1405/09/19
+💡 منبع: @bored_vpn
+
+```vless://976f82d9-0e6b-40ed-9c09-cafd06c4bc98@135.126.21.141:47443?security=reality&encryption=none&pbk=2-l612CTVIhib8m5qtGe1cFB1r9ob8K9ZONMKxy6vn8&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=tg.mech-pro.online&sid=73c41be2#%40bored_vpn```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: The Netherlands 🇳🇱
+📶 پینگ: 109ms
+
+#VLESS #VPN
+
+🕒 انتشار: 23:02 - 1405/09/19
+💡 منبع: @bored_vpn
+
+```vless://30371d35-af2a-4ed4-a7c7-d45a03a37a4d@72.57.78.170:443?mode=auto&path=%2F_next%2Fstatic%2Fchunks%2Ffca6e13b84a56e74-47a74c7d.js&security=reality&encryption=none&pbk=AzPKg6bNSyxN9wWNYPbYKtxbh6z4OxyryhNoa_U-u2Y&fp=chrome&spx=%2F&type=xhttp&sni=www.samsung.com&sid=fced7dc1d1f38b1e#%40bored_vpn```
+
+📂 کانفیگ SS
+📍 لوکیشن: Ireland 🇮🇪
+📶 پینگ: 122ms
+
+#Shadowsocks #VPN
+
+🕒 انتشار: 23:21 - 1405/09/19
+💡 منبع: @prrofile_purple
+
+```ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@34.245.1.129:443#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29```
+
+📂 کانفیگ SS
+📍 لوکیشن: سوئیس 🇨🇭
+📶 پینگ: 138ms
+
+#Shadowsocks #VPN
+
+🕒 انتشار: 23:21 - 1405/09/19
+💡 منبع: @prrofile_purple
+
+```ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.166.88.189:19999#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29```
+
+📂 کانفیگ SS
+📍 لوکیشن: سوئیس 🇨🇭
+📶 پینگ: 120ms
+
+#Shadowsocks #VPN
+
+🕒 انتشار: 23:21 - 1405/09/19
+💡 منبع: @prrofile_purple
+
+```ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.75:19999#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: Austria 🇦🇹
+📶 پینگ: 125ms
+
+#VLESS #VPN
+
+🕒 انتشار: 23:21 - 1405/09/19
+💡 منبع: @prrofile_purple
+
+```vless://697becba-665a-4d3b-9bc3-984599dd2d5c@at.alderfield.apruxdomain.xyz:8443?mode=gun&security=reality&encryption=none&pbk=ySrNl_d3ejC-PIZ8abMHjoCOKnIYDcDW0zrHSnSijlc&fp=firefox&type=grpc&serviceName=api&sni=chatgpt.com#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29```
+
+📂 کانفیگ SS
+📍 لوکیشن: انگلیس 🇬🇧
+📶 پینگ: 118ms
+
+#Shadowsocks #VPN
+
+🕒 انتشار: 23:21 - 1405/09/19
+💡 منبع: @prrofile_purple
+
+```ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.130.74.52:443#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: آلمان 🇩🇪
+📶 پینگ: 124ms
+
+#VLESS #VPN
+
+🕒 انتشار: 23:21 - 1405/09/19
+💡 منبع: @prrofile_purple
+
+```vless://9c4e1a7b-3f2d-4b8e-9a1c-6d5e4f3a2b10@xray-vless.apps.opsily.com:443?path=%2Fvless&security=tls&encryption=none&insecure=0&host=xray-vless.apps.opsily.com&type=ws&allowInsecure=0&sni=xray-vless.apps.opsily.com#%F0%9F%94%B0%20%40prrofile_purple%20%28%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%29```
+
+📂 کانفیگ SS
+📍 لوکیشن: The Netherlands 🇳🇱
+📶 پینگ: 120ms
+
+#Shadowsocks #VPN
+
+🕒 انتشار: 00:21 - 1405/09/20
+💡 منبع: @flyv2ray
+
+```ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo0YTJyZml4b3BoZGpmZmE4S1ZBNEFh@193.29.139.234:8080#%40flyv2ray```
+
+📂 کانفیگ VMess
+📍 لوکیشن: انگلیس 🇬🇧
+📶 پینگ: 114ms
+
+#VMess #VPN
+
+🕒 انتشار: 00:21 - 1405/09/20
+💡 منبع: @flyv2ray
+
+```vmess://eyJhZGQiOiI1Ny4xMjkuMTMyLjIyMyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiZ29vZ2xlLmNvbSIsImlkIjoiYTI1Y2JmMTEtMjkwOC00YTFiLWEzYTgtOWE1NzE3NzdkY2EzIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL3ZtZXNzLz9lZCNUZWxlZ3JhbS0tLVBMQU5CX05FVC0tLVBMQU5CX05FVC0tLVBMQU5CX05FVC0tLVBMQU5CX05FVCIsInBjcyI6IiIsInBvcnQiOiI4MCIsInBzIjoiQGZseXYycmF5Iiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiIiLCJ2IjoiMiIsInZjbiI6IiJ9```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: Seychelles 🇸🇨
+📶 پینگ: 120ms
+
+#VLESS #VPN
+
+🕒 انتشار: 03:21 - 1405/09/20
+💡 منبع: گروه MahsaNet
+
+```vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?mode=gun&security=tls&alpn=http/1.1&encryption=none&fp=chrome&type=grpc&sni=45.145.56.78#%E2%9A%A1%40BaleNet%20%7C%20%DA%86%D9%86%D9%84%20%DA%A9%D8%A7%D9%86%D9%81%DB%8C%DA%AF%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%E2%9A%A1%EF%B8%8F```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: روسیه 🇷🇺
+📶 پینگ: 146ms
+
+#VLESS #VPN
+
+🕒 انتشار: 03:21 - 1405/09/20
+💡 منبع: گروه MahsaNet
+
+```vless://37af0181-5598-4aad-a040-d926bcb65757@78.159.240.11:445?mode=gun&security=reality&encryption=none&pbk=VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA&fp=chrome&spx=/v/7zpgq7humsv6y&type=grpc&serviceName=grpc&sni=passport.yandex.ru#%F0%9F%A4%96%40BaleNet_robot%7C%20%D8%AA%D8%B3%D8%AA%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%20%D8%A7%D8%B2%20%D8%B1%D8%A8%D8%A7%D8%AA%F0%9F%A4%96```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: روسیه 🇷🇺
+📶 پینگ: 149ms
+
+#VLESS #VPN
+
+🕒 انتشار: 03:21 - 1405/09/20
+💡 منبع: گروه MahsaNet
+
+```vless://37af0181-5598-4aad-a040-d926bcb65757@78.159.246.83:445?mode=gun&security=reality&encryption=none&pbk=VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA&fp=chrome&type=grpc&serviceName=grpc&sni=passport.yandex.ru#%F0%9F%92%8E%DB%8C%DA%A9%D9%85%D8%A7%D9%87%D9%87%2060%20%D8%AA%D9%88%D9%85%D9%86%7C%40BaleNet_robot%F0%9F%92%8E```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: روسیه 🇷🇺
+📶 پینگ: 156ms
+
+#VLESS #VPN
+
+🕒 انتشار: 03:21 - 1405/09/20
+💡 منبع: گروه MahsaNet
+
+```vless://9900b5a6-b584-433b-80f9-6fb63cf28a1d@194.113.106.211:20115?security=tls&sni=multilocation.voskvpn.ru&alpn=h2&fp=firefox&type=grpc&serviceName=vosk-grpc#%E2%9A%A1%40BaleNet%20%7C%20%DA%86%D9%86%D9%84%20%DA%A9%D8%A7%D9%86%D9%81%DB%8C%DA%AF%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%E2%9A%A1%EF%B8%8F```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: The Netherlands 🇳🇱
+📶 پینگ: 109ms
+
+#VLESS #VPN
+
+🕒 انتشار: 03:21 - 1405/09/20
+💡 منبع: گروه MahsaNet
+
+```vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@164.37.224.246:443?security=reality&encryption=none&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&type=grpc&serviceName=204adda7e3da&sni=717252g.nl8.h1clayd.click&sid=d3bd772514c87d28#%F0%9F%A4%96%40BaleNet_robot%7C%20%D8%AA%D8%B3%D8%AA%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%20%D8%A7%D8%B2%20%D8%B1%D8%A8%D8%A7%D8%AA%F0%9F%A4%96```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: روسیه 🇷🇺
+📶 پینگ: 153ms
+
+#VLESS #VPN
+
+🕒 انتشار: 03:21 - 1405/09/20
+💡 منبع: گروه MahsaNet
+
+```vless://5b1501f6-e7a5-4a36-b9bc-ee7c883d5c84@87.242.127.127:15297?security=tls&sni=it.amplik.net&alpn=h2%2Chttp%2F1.1&fp=firefox&type=grpc&serviceName=grpc&mode=gun#%F0%9F%92%8E%DB%8C%DA%A9%D9%85%D8%A7%D9%87%D9%87%2060%20%D8%AA%D9%88%D9%85%D9%86%7C%40BaleNet_robot%F0%9F%92%8E```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: Estonia 🇪🇪
+📶 پینگ: 129ms
+
+#VLESS #VPN
+
+🕒 انتشار: 03:21 - 1405/09/20
+💡 منبع: گروه MahsaNet
+
+```vless://e8a2d53f-82e9-4f80-ba5b-9157e2e57184@95.85.245.229:8444?encryption=none&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22length%22%3A%2210-20%22%2C%22packets%22%3A%22tlshello%22%2C%22interval%22%3A%2210-20%22%7D%7D%5D%2C%22udp%22%3Anull%2C%22quicParams%22%3Anull%7D&fp=firefox&mode=gun&pbk=-LZWvYUr-ooypUACWUpguwauiXF1WgyVGHzM6rgxfHc&security=reality&serviceName=k7f3qx9api&sid=1bf4bd6267db4810&sni=ya.ru&type=grpc#%E2%9A%A1%40BaleNet%20%7C%20%DA%86%D9%86%D9%84%20%DA%A9%D8%A7%D9%86%D9%81%DB%8C%DA%AF%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%E2%9A%A1%EF%B8%8F```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: Poland 🇵🇱
+📶 پینگ: 119ms
+
+#VLESS #VPN
+
+🕒 انتشار: 03:21 - 1405/09/20
+💡 منبع: گروه MahsaNet
+
+```vless://3716f057-f2d3-4924-8998-7a5729af7304@81.90.17.116:777?encryption=none&security=reality&sni=it.nvidia.com&fp=chrome&pbk=gZOtLZfYWKRYVhsOy4Ks9-mxZRxRyQ3BTpSUOsKafyU&sid=8a0cce76&type=grpc&mode=gun&authority=&serviceName=#%F0%9F%A4%96%40BaleNet_robot%7C%20%D8%AA%D8%B3%D8%AA%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%20%D8%A7%D8%B2%20%D8%B1%D8%A8%D8%A7%D8%AA%F0%9F%A4%96```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: The Netherlands 🇳🇱
+📶 پینگ: 130ms
+
+#VLESS #VPN
+
+🕒 انتشار: 03:21 - 1405/09/20
+💡 منبع: گروه MahsaNet
+
+```vless://77fe9ae4-4f51-407e-bfe5-26ea32988f98@103.112.70.144:42812?encryption=none&fp=firefox&mode=gun&pbk=rQ9qSUUEQCECErU7IKTfEg_EQ1ZSyQUoSxiOLACaJ0E&security=reality&serviceName=9d0812dacc59&sid=d43a51d6b0196f97&sni=pl3.jetstoreapp.ru&type=grpc#%F0%9F%92%8E%DB%8C%DA%A9%D9%85%D8%A7%D9%87%D9%87%2060%20%D8%AA%D9%88%D9%85%D9%86%7C%40BaleNet_robot%F0%9F%92%8E```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: The Netherlands 🇳🇱
+📶 پینگ: 118ms
+
+#VLESS #VPN
+
+🕒 انتشار: 03:40 - 1405/09/20
+💡 منبع: گروه MahsaNet
+
+```vless://c10d882e-f5e0-4015-9987-c566e43ef8ad@nl3-vj6.wcloud.su:3019?alpn=h2&encryption=none&fp=firefox&mode=gun&security=tls&serviceName=grpc&sni=nl3-vj6.wcloud.su&type=grpc#%E2%9A%A1%40BaleNet%20%7C%20%DA%86%D9%86%D9%84%20%DA%A9%D8%A7%D9%86%D9%81%DB%8C%DA%AF%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%E2%9A%A1%EF%B8%8F```
+
+📂 کانفیگ SS
+📍 لوکیشن: فرانسه 🇫🇷
+📶 پینگ: 120ms
+
+#Shadowsocks #VPN
+
+🕒 انتشار: 03:40 - 1405/09/20
+💡 منبع: گروه MahsaNet
+
+```ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0=@13.36.234.143:443#%F0%9F%92%8E%DB%8C%DA%A9%D9%85%D8%A7%D9%87%D9%87%2060%20%D8%AA%D9%88%D9%85%D9%86%7C%40BaleNet_robot%F0%9F%92%8E```
+
+📂 کانفیگ SS
+📍 لوکیشن: انگلیس 🇬🇧
+📶 پینگ: 104ms
+
+#Shadowsocks #VPN
+
+🕒 انتشار: 03:40 - 1405/09/20
+💡 منبع: گروه MahsaNet
+
+```ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4cm1nbWhqY2w2NDR2ZG5o@54.37.240.40:8080#%E2%9A%A1%40BaleNet%20%7C%20%DA%86%D9%86%D9%84%20%DA%A9%D8%A7%D9%86%D9%81%DB%8C%DA%AF%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%E2%9A%A1%EF%B8%8F```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: The Netherlands 🇳🇱
+📶 پینگ: 129ms
+
+#VLESS #VPN
+
+🕒 انتشار: 03:40 - 1405/09/20
+💡 منبع: گروه MahsaNet
+
+```vless://77fe9ae4-4f51-407e-bfe5-26ea32988f98@103.112.70.144:32812?type=grpc&security=reality&fp=firefox&pbk=rQ9qSUUEQCECErU7IKTfEg_EQ1ZSyQUoSxiOLACaJ0E&sid=d43a51d6b0196f97&sni=pl2.jetstoreapp.ru&mode=gun&serviceName=9d0812dacc59#%F0%9F%A4%96%40BaleNet_robot%7C%20%D8%AA%D8%B3%D8%AA%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%20%D8%A7%D8%B2%20%D8%B1%D8%A8%D8%A7%D8%AA%F0%9F%A4%96```
+
+📂 کانفیگ SS
+📍 لوکیشن: Italy 🇮🇹
+📶 پینگ: 136ms
+
+#Shadowsocks #VPN
+
+🕒 انتشار: 03:40 - 1405/09/20
+💡 منبع: گروه MahsaNet
+
+```ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo4ZTRjM2lzb3Z3OHBqbmc0@57.131.21.102:8080#%F0%9F%92%8E%DB%8C%DA%A9%D9%85%D8%A7%D9%87%D9%87%2060%20%D8%AA%D9%88%D9%85%D9%86%7C%40BaleNet_robot%F0%9F%92%8E```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: Albania 🇦🇱
+📶 پینگ: 130ms
+
+#VLESS #VPN
+
+🕒 انتشار: 03:40 - 1405/09/20
+💡 منبع: گروه MahsaNet
+
+```vless://991a2857-4944-42d7-b5da-cd62e102efee@144.31.129.48:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=fi1.s812331.shop&fp=firefox&pbk=Eu9Z6KZECXrwDMXBiNritZRaAR-O62AyOEh5_w-8xHE&sid=e5853a24e1dcb789&spx=/HesarWeb#%E2%9A%A1%40BaleNet%20%7C%20%DA%86%D9%86%D9%84%20%DA%A9%D8%A7%D9%86%D9%81%DB%8C%DA%AF%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%E2%9A%A1%EF%B8%8F```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: روسیه 🇷🇺
+📶 پینگ: 162ms
+
+#VLESS #VPN
+
+🕒 انتشار: 03:40 - 1405/09/20
+💡 منبع: گروه MahsaNet
+
+```vless://ca416814-a49f-4994-8558-b0475df6b217@95.215.108.39:443?mode=gun&security=reality&encryption=none&pbk=IUDi85KWhVw-DF1KPwp__n3tpCSaGdE2qMbN-5NqyV0&fp=chrome&type=grpc&serviceName=grpc&sni=www.redhat.com&sid=aff2c9d6#%F0%9F%A4%96%40BaleNet_robot%7C%20%D8%AA%D8%B3%D8%AA%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%20%D8%A7%D8%B2%20%D8%B1%D8%A8%D8%A7%D8%AA%F0%9F%A4%96```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: فنلاند 🇫🇮
+📶 پینگ: 129ms
+
+#VLESS #VPN
+
+🕒 انتشار: 03:40 - 1405/09/20
+💡 منبع: گروه MahsaNet
+
+```vless://fab71197-5598-4a76-bbae-2fa987aee399@45.15.165.61:443?flow=xtls-rprx-vision&security=reality&sni=fi.nepulsed.org&fp=firefox&pbk=vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0&sid=2d68a3ea032368b8#%F0%9F%92%8E%DB%8C%DA%A9%D9%85%D8%A7%D9%87%D9%87%2060%20%D8%AA%D9%88%D9%85%D9%86%7C%40BaleNet_robot%F0%9F%92%8E```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: The Netherlands 🇳🇱
+📶 پینگ: 117ms
+
+#VLESS #VPN
+
+🕒 انتشار: 03:40 - 1405/09/20
+💡 منبع: گروه MahsaNet
+
+```vless://e91a08fa-f796-45e9-a55d-a9c814ccb556@185.231.204.17:443?security=reality&flow=xtls-rprx-vision&fp=randomized&pbk=RhT89A03PdRQI1KKYAOjJXB5MCELz4EK7RoSEmzTNXY&sid=9a43d4d2b2c7a253&sni=luka.roytg.com#%E2%9A%A1%40BaleNet%20%7C%20%DA%86%D9%86%D9%84%20%DA%A9%D8%A7%D9%86%D9%81%DB%8C%DA%AF%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%E2%9A%A1%EF%B8%8F```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: The Netherlands 🇳🇱
+📶 پینگ: 128ms
+
+#VLESS #VPN
+
+🕒 انتشار: 04:35 - 1405/09/20
+💡 منبع: گروه MahsaNet
+
+```vless://77fe9ae4-4f51-407e-bfe5-26ea32988f98@103.112.70.144:33812?type=grpc&security=reality&fp=firefox&pbk=rOxWgsFwWoacLYnbcetINZwHBWbsQmRNj-swMUaDY2c&sid=6fb688b3edeccf54&sni=fr.jetstoreapp.ru&mode=gun&serviceName=2cc6475aba20#%F0%9F%A4%96%40BaleNet_robot%7C%20%D8%AA%D8%B3%D8%AA%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%20%D8%A7%D8%B2%20%D8%B1%D8%A8%D8%A7%D8%AA%F0%9F%A4%96```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: آلمان 🇩🇪
+📶 پینگ: 119ms
+
+#VLESS #VPN
+
+🕒 انتشار: 04:35 - 1405/09/20
+💡 منبع: گروه MahsaNet
+
+```vless://adbd32cd-5086-413b-bb93-66b01ac33f7c@179.254.166.6:443?encryption=none&security=tls&sni=voucherportal.cleanfoodshop.org&fp=chrome&type=grpc&mode=gun&authority=&serviceName=/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/#%F0%9F%92%8E%DB%8C%DA%A9%D9%85%D8%A7%D9%87%D9%87%2060%20%D8%AA%D9%88%D9%85%D9%86%7C%40BaleNet_robot%F0%9F%92%8E```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: Türkiye 🇹🇷
+📶 پینگ: 148ms
+
+#VLESS #VPN
+
+🕒 انتشار: 04:35 - 1405/09/20
+💡 منبع: گروه MahsaNet
+
+```vless://525d0004-f81a-49bb-bfab-4fe8e1a8b1ae@tr.subscriptionservice.ir:8443?path=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&security=&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com&headerType=http&type=tcp#%E2%9A%A1%40BaleNet%20%7C%20%DA%86%D9%86%D9%84%20%DA%A9%D8%A7%D9%86%D9%81%DB%8C%DA%AF%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%E2%9A%A1%EF%B8%8F```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: روسیه 🇷🇺
+📶 پینگ: 155ms
+
+#VLESS #VPN
+
+🕒 انتشار: 04:35 - 1405/09/20
+💡 منبع: گروه MahsaNet
+
+```vless://6b45f166-225a-4b96-8d6b-a33fcabfb54f@177.1.183.158:443?security=tls&sni=fieldnotes.invisiblepath.beauty&alpn=h2&fp=firefox&type=grpc&serviceName=glush.pl.wifi.v1#%F0%9F%A4%96%40BaleNet_robot%7C%20%D8%AA%D8%B3%D8%AA%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%20%D8%A7%D8%B2%20%D8%B1%D8%A8%D8%A7%D8%AA%F0%9F%A4%96```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: The Netherlands 🇳🇱
+📶 پینگ: 120ms
+
+#VLESS #VPN
+
+🕒 انتشار: 04:35 - 1405/09/20
+💡 منبع: گروه MahsaNet
+
+```vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@9.247.54.228:443?mode=gun&security=reality&encryption=none&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&type=grpc&serviceName=204adda7e3da&sni=717252g.nl8.h1clayd.click&sid=d3bd772514c87d28#%F0%9F%92%8E%DB%8C%DA%A9%D9%85%D8%A7%D9%87%D9%87%2060%20%D8%AA%D9%88%D9%85%D9%86%7C%40BaleNet_robot%F0%9F%92%8E```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: آلمان 🇩🇪
+📶 پینگ: 8ms
+
+#VLESS #VPN
+
+🕒 انتشار: 04:35 - 1405/09/20
+💡 منبع: گروه MahsaNet
+
+```vless://4c687ae5-3a56-4269-950c-ea7306db566d@195.137.226.32:443?mode=auto&security=tls&encryption=none&insecure=0&host=nevra.netvia.ir&fp=chrome&type=xhttp&allowInsecure=0&sni=nevra.netvia.ir#%F0%9F%A4%96%40BaleNet_robot%7C%20%D8%AA%D8%B3%D8%AA%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%20%D8%A7%D8%B2%20%D8%B1%D8%A8%D8%A7%D8%AA%F0%9F%A4%96```
+
+📂 کانفیگ SS
+📍 لوکیشن: فرانسه 🇫🇷
+📶 پینگ: 125ms
+
+#Shadowsocks #VPN
+
+🕒 انتشار: 04:35 - 1405/09/20
+💡 منبع: گروه MahsaNet
+
+```ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp5U0drR2hyMnNLSFY@23.162.152.245:443#%F0%9F%92%8E%DB%8C%DA%A9%D9%85%D8%A7%D9%87%D9%87%2060%20%D8%AA%D9%88%D9%85%D9%86%7C%40BaleNet_robot%F0%9F%92%8E```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: کلودفلر ☁️
+📶 پینگ: 9ms
+
+#VLESS #VPN
+
+🕒 انتشار: 04:52 - 1405/09/20
 💡 منبع: @NamiraConfigs
 
-```vless://06285b43-b428-4512-9e49-715154406d4a@swi-mws.msemse.ru:443?security=reality&pbk=nwdK4xjPOyzJol-WvLA1IxL9hdXmOJp7W6KOXWY2yyw&fp=firefox&flow=xtls-rprx-vision&sni=swi-mws.msemse.ru&sid=eb13cdb2a5bce514#%F0%9F%87%B3%F0%9F%87%B1%20%40NamiraConfigs```
+```vless://50414e45-4c5f-5a45-5553-335211f0e5a3@104.18.120.191:2083?path=%2Fstream%2FPANEL_ZEUS%2F335211f0e5a3&security=tls&host=tsz1sse2u54s.k2zfqkeyutos.workers.dev&type=ws&fp=unsafe&sni=tsz1sse2u54s.k2zfqkeyutos.workers.dev#%40NamiraConfigs```
 
-🧡 [‏Karing 1.2.27.3008‏](https://github.com/KaringX/karing/releases/tag/v1.2.27.3008) (پیش‌انتشار)
+📂 کانفیگ VLESS
+📍 لوکیشن: کلودفلر ☁️
+📶 پینگ: 6ms
 
-نسخهٔ تازهٔ کارینگ منتشر شد؛
-یک کلاینت پراکسی رایگان و متن‌باز برای اجرای کانفیگ‌های ‏V2Ray‏ و ‏Clash‏ و ‏Sing-box‏ و...
+#VLESS #VPN
 
-✨ ویژگی‌ها:
-• سازگار با کانفیگ‌های ‏Clash‏، ‏V2Ray‏، ‏Sing-box‏، ‏Shadowsocks‏ و لینک ساب
-• پشتیبانی کامل از کانفیگ ‏Clash‏ و هستهٔ ‏sing-box‏ داخلی
-• قانون‌های مسیریابی و انتخاب خودکار بهترین نود
-• تنظیم و حفاظت از پراکسی سیستم
-• پشتیبان‌گیری و همگام‌سازی بین دستگاه‌ها
-تغییرات این نسخه:
-• بهبود ترجمه‌ها
-• رفع مشکلی در ویندوز که باعث می‌شد پراکسی سیستم هنگام بستن برنامه یا خروج کاربر پاک نشود.
-🔗 لینک‌ها:
-• [صفحهٔ انتشار در گیت‌هاب](https://github.com/KaringX/karing/releases/tag/v1.2.27.3008)
-• [سایت رسمی کارینگ](https://karing.app/)
-• [صفحهٔ دانلود رسمی](https://karing.app/en/download)
-• [آموزش کامل کارینگ (انگلیسی)](https://telegra.ph/Karing-07-15)
-• [نسخه پایدار 1.2.26.2934](https://github.com/KaringX/karing/releases/tag/v1.2.26.2934)
+🕒 انتشار: 05:02 - 1405/09/20
+💡 منبع: @NamiraConfigs
 
-📥 دانلود:
+```vless://50414e45-4c5f-5a45-5553-7e7818beb9aa@188.114.98.0:443?security=tls&type=ws&host=razk50e1uvss.amirhoseyn-meshki.workers.dev&path=%2Fstream%2FPANEL_ZEUS%2F7e7818beb9aafp%3Dunsafe&sni=razk50e1uvss.amirhoseyn-meshki.workers.dev&alpn=http%2F1.1&fp=unsafe&cs=TLS_AES_256_GCM_SHA384%3ATLS_CHACHA20_POLY1305_SHA256%3ATLS_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_RSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%22tlshello%22%2C%20%22lengths%22%3A%20%5B%220%22%2C%20%22104%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%220%22%5D%2C%20%22maxSplit%22%3A%20%220%22%7D%7D%2C%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%221-1%22%2C%20%22lengths%22%3A%20%5B%22114%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%221%22%5D%2C%20%22maxSplit%22%3A%20%2211%22%7D%7D%5D%7D#%40NamiraConfigs```
 
-📱 اندروید (حداقل اندروید ۸):
-• [‏arm64-v8a‏ (گوشی‌های جدید)](https://github.com/KaringX/karing/releases/download/v1.2.27.3008/karing_1.2.27.3008_android_arm64-v8a.apk) — 58.7 مگابایت
-• [‏armeabi-v7a‏ (گوشی‌های قدیمی‌تر و TV)](https://github.com/KaringX/karing/releases/download/v1.2.27.3008/karing_1.2.27.3008_android_armeabi-v7a.apk) — 59.1 مگابایت
-• [یونیورسال (همه گوشی‌ها)](https://github.com/KaringX/karing/releases/download/v1.2.27.3008/karing_1.2.27.3008_android_arm.apk) — 103.1 مگابایت
-اگه نمیدونی کدوم به گوشیت می‌خوره، نسخهٔ یونیورسال رو بگیر.
+📂 کانفیگ VLESS
+📍 لوکیشن: Seychelles 🇸🇨
+📶 پینگ: 115ms
 
-🍏 آیفون، آیپد و اپل‌تی‌وی (‏iOS‏ ۱۵ به بالا): از [اپ‌استور](https://apps.apple.com/us/app/karing/id6472431552)
-• [نسخهٔ آزمایشی آیفون (‏TestFlight‏)](https://testflight.apple.com/join/RLU59OsJ)
+#VLESS #VPN
 
-💻 ویندوز (۱۰ به بالا، ۶۴ بیتی):
-• [نصب‌کننده (‏exe‏)](https://github.com/KaringX/karing/releases/download/v1.2.27.3008/karing_1.2.27.3008_windows_x64.exe) — 50.0 مگابایت
-• [نسخهٔ قابل‌حمل (‏zip‏)](https://github.com/KaringX/karing/releases/download/v1.2.27.3008/karing_1.2.27.3008_windows_x64.zip) — 72.0 مگابایت
+🕒 انتشار: 05:12 - 1405/09/20
+💡 منبع: @NamiraConfigs
 
-🍎 مک (۱۲ به بالا):
-• [‏dmg‏](https://github.com/KaringX/karing/releases/download/v1.2.27.3008/karing_1.2.27.3008_macos_universal.dmg) — 115.7 مگابایت
-• [‏pkg‏](https://github.com/KaringX/karing/releases/download/v1.2.27.3008/karing_1.2.27.3008_macos_universal.pkg) — 118.7 مگابایت
+```vless://20be5387-ac14-45ea-a9d5-9ceb89eb64da@196.240.6.120:443?mode=auto&security=tls&fp=firefox&type=xhttp&sni=20be5387.ferrin.uk#%F0%9F%87%B3%F0%9F%87%B1%20%40NamiraConfigs```
 
-🐧 لینوکس (۶۴ بیتی):
-• [‏deb‏](https://github.com/KaringX/karing/releases/download/v1.2.27.3008/karing_1.2.27.3008_linux_amd64.deb) — 48.6 مگابایت
-• [‏rpm‏](https://github.com/KaringX/karing/releases/download/v1.2.27.3008/karing_1.2.27.3008_linux_amd64.rpm) — 60.0 مگابایت
+📂 کانفیگ VLESS
+📍 لوکیشن: فنلاند 🇫🇮
+📶 پینگ: 131ms
 
-[آموزش استفاده از لینک ساب](https://t.me/ShadowProxy66/16922)
-[لینک‌های ساب چنل برای استفاده](https://t.me/ShadowProxy66/17536)
-[تعدادی لینک ساب از منابع دیگر](https://t.me/ShadowProxy66/16177)
-#Karing #VPN
-🫆@ShadowProxy66
+#VLESS #VPN
 
-📶 ۲۲۲ کانفیگ V2ray تست شده با نت همراه اول🔵
-🔁بقیه اپراتورها خودشون تست کنند
-🪧(فایل رو باز کنید محتویات رو کپی کنید و در هر کلاینتی که مدنظر دارید پیست کنید تست پینگ بگیرید تایموت‌هارو حذف کنید و مابقی رو مرتب‌سازی کنید و به بهترین پینگ متصل شید اگه وصل نشد کلاینتهای دیگه تست کنید)
-🔅@ShadowProxy66
+🕒 انتشار: 05:21 - 1405/09/20
+💡 منبع: @NamiraConfigs
 
-vless://0504538a-5bae-48f0-961c-122408c91595@zibanabz.jonsonvip.ir:3939?security=reality&encryption=none&pbk=dnnN66V_xqEbGoG5P8E_Zqk3TaZt2lM4SI9N7Ana7FA&headerType=none&fp=chrome&spx=%2F16504cba99195d6&type=tcp&flow=xtls-rprx-vision&sni=ai.android&sid=d9a2600fdecd7be2#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AE%F0%9F%87%AA
-vmess://eyJhZGQiOiJ2bGVzc2UuZnNvbndvbi50ZWNoIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ2bGVzc2UuZnNvbndvbi50ZWNoIiwiaWQiOiIxMTAwYjYzMi1kODJmLTQ0MjctYWU2Yi02MDhjYmViNDhkNDYiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvdm1lc3MiLCJwY3MiOiIiLCJwb3J0IjoiNDQzIiwicHMiOiJDaGFubmVsIGlkOiBAU2hhZG93UHJveHk2NiDwn4ep8J+HqiIsInNjeSI6ImF1dG8iLCJzbmkiOiJ2bGVzc2UuZnNvbndvbi50ZWNoIiwidGxzIjoidGxzIiwidHlwZSI6IiIsInYiOiIyIiwidmNuIjoiIn0=
-vmess://eyJhZGQiOiIxNzIuMTA0LjI0MC4xMzAiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiY2hyb21lIiwiaG9zdCI6InZsZXNzZS5mc29ud29uLnRlY2giLCJpZCI6IjExMDBiNjMyLWQ4MmYtNDQyNy1hZTZiLTYwOGNiZWI0OGQ0NiIsImluc2VjdXJlIjoiMCIsIm5ldCI6IndzIiwicGF0aCI6Ii92bWVzcyIsInBjcyI6IiIsInBvcnQiOiI4MDgwIiwicHMiOiJDaGFubmVsIGlkOiBAU2hhZG93UHJveHk2NiDwn4ep8J+HqiIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp4TXJxNldVYnFGVzBjWXB4clg0dlNYSFNtVjZQdXJSVg@mojigr.fusetea.ir:1202#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A9%F0%9F%87%AA
-vmess://eyJhZGQiOiI0Ni4xMDUuMjIyLjE1NSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6IkNoYW5uZWwgaWQ6IEBTaGFkb3dQcm94eTY2IPCfh6vwn4e3Iiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6IiIsInYiOiIyIiwidmNuIjoiIn0=
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.164.175.81:19999#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AE%F0%9F%87%B9
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.75:19999#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A8%F0%9F%87%AD
-vless://54b7761a-113d-4f4c-8552-95cf3e314f15@195.216.168.239:9543?security=reality&encryption=none&pbk=M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc&host=storage.yandexcloud.net&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=storage.yandexcloud.net&sid=123abcdf#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A9%F0%9F%87%AA
-vless://f7b5d933-d966-46f2-bf16-7824eeb41dfc@193.233.127.196:8445?security=reality&encryption=none&pbk=mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=nl03.oasisv.su&sid=e632bdae512b4ccc#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%B3%F0%9F%87%B1
-vmess://eyJhZGQiOiI0Ni4xMDUuMjIyLjE1NyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6IkNoYW5uZWwgaWQ6IEBTaGFkb3dQcm94eTY2IPCfh6vwn4e3Iiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6IiIsInYiOiIyIiwidmNuIjoiIn0=
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.211.8.225:443#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A9%F0%9F%87%AA
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.209.117.187:443#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A9%F0%9F%87%AA
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@leviko-de0601.shopingggg.ir:443#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A9%F0%9F%87%AA
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@198.244.202.215:19999#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AC%F0%9F%87%A7
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.104:19999#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A8%F0%9F%87%AD
-vless://22ddd10f-c3c9-5f31-a315-1b8928b4a38c@77.83.247.149:443?security=reality&encryption=none&pbk=RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA&headerType=none&fp=chrome&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=1b430b2d#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AB%F0%9F%87%AE
-vmess://eyJhZGQiOiI5MS4xMzQuMzUuNzIiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJDaGFubmVsIGlkOiBAU2hhZG93UHJveHk2NiDwn4er8J+HtyIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiIiLCJ2IjoiMiIsInZjbiI6IiJ9
-vmess://eyJhZGQiOiJnZWZvcmNlLXJ0eC5zaW1wcm9vbmxpbmUuYml6LnRyIiwiYWlkIjoiMCIsImFscG4iOiJoMixodHRwLzEuMSIsImZwIjoiIiwiaG9zdCI6InNjaG9sYXIuZ29vZ2xlLmNvbSIsImlkIjoiMzYyMmZhMzQtMjQ2OC00MzM1LWJlNjYtNWJlZmMyMGRkZWUwIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoieGh0dHAiLCJwYXRoIjoiLz9lZFx1MDAzZDI1NjAiLCJwY3MiOiIiLCJwb3J0IjoiMjg1IiwicHMiOiJDaGFubmVsIGlkOiBAU2hhZG93UHJveHk2NiDwn4ep8J+HqiIsInNjeSI6ImF1dG8iLCJzbmkiOiJhc3VzLXJvZ3N0cml4LnNpbXByb29ubGluZS5iaXoudHIiLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiYXV0byIsInYiOiIyIiwidmNuIjoiIn0=
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.211.56.24:443#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A9%F0%9F%87%AA
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@47.91.78.232:443#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A9%F0%9F%87%AA
-vless://63c5f8b3-3d3d-46a9-ae1f-58635cdaf891@185.121.179.122:443?security=reality&encryption=none&pbk=wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=de.stream-node6.com&sid=98753667b2406829#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A9%F0%9F%87%AA
-ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.178:443#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AC%F0%9F%87%A7
-vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?mode=gun&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=edge&type=grpc&allowInsecure=0&sni=45.145.56.78#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A9%F0%9F%87%AA
-vless://afaa13a7-f578-4d29-9396-caf1cc7fe49b@45.61.138.145:443?security=tls&encryption=none&insecure=0&fp=chrome&type=grpc&serviceName=assets0949de8b9829&allowInsecure=0&sni=lond-1.turbo-tunnel.com#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AC%F0%9F%87%A7
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@47.91.75.127:443#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A9%F0%9F%87%AA
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@47.254.128.109:443#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A9%F0%9F%87%AA
-vmess://eyJhZGQiOiI1Ny4xMjkuMTMyLjIyMyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiZ29vZ2xlLmNvbSIsImlkIjoiYTI1Y2JmMTEtMjkwOC00YTFiLWEzYTgtOWE1NzE3NzdkY2EzIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL3ZtZXNzLz9lZCNUZWxlZ3JhbS0tLVBMQU5CX05FVC0tLVBMQU5CX05FVC0tLVBMQU5CX05FVC0tLVBMQU5CX05FVCIsInBjcyI6IiIsInBvcnQiOiI4MCIsInBzIjoiQ2hhbm5lbCBpZDogQFNoYWRvd1Byb3h5NjYg8J+HrPCfh6ciLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Ii0tLSIsInYiOiIyIiwidmNuIjoiIn0=
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.211.14.247:443#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A9%F0%9F%87%AA
-vless://4c687ae5-3a56-4269-950c-ea7306db566d@miva.netvia.ir:443?mode=auto&path=%2F&security=tls&alpn=h3%2Ch2%2Chttp%2F1.1&encryption=none&insecure=0&host=nevra.netvia.ir&fp=chrome&type=xhttp&allowInsecure=0&sni=nevra.netvia.ir#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A9%F0%9F%87%AA
-vless://ce8faf30-b1d6-4a53-95a0-8520dc609db3@85.208.69.43:33055?mode=auto&path=%2F&security=reality&encryption=none&pbk=1rvxGeCvBMccFM2LKGJ4SqezdkMxS4ZZagHR1MGdCgo&type=xhttp&sni=yandex.ru&sid=77#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A8%F0%9F%87%AD
-vless://23330bd9-62f9-0001-b0a2-41c7951bb51b@178.254.168.56:443?security=reality&encryption=none&pbk=6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=brointelengence.com&sid=1c3e8241a8743df9#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%B3%F0%9F%87%B1
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.209.100.119:443#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A9%F0%9F%87%AA
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.211.51.108:443#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A9%F0%9F%87%AA
-vless://31bb50c4-06cf-43f0-a599-71cc3e76dc10@31.77.131.6:443?path=%2Fe7b3f2a1&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=nl6.mmgse.dynv6.net&fp=firefox&type=ws&allowInsecure=0&sni=nl6.mmgse.dynv6.net#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%B3%F0%9F%87%B1
-vless://cfcdda94-92be-4366-a42a-864cb7cd40bb@ml1.qazrel.ir:2083?security=reality&encryption=mlkem768x25519plus.native.0rtt.kv7AcRgPNeZwX1BjWRHuDepoERVu6l95xEuVK4wPNQs&pbk=9opA4KwCnwrkHx6GZayvLtm6LtMuLwY_B-NvsMU0cxY&host=ml1.abrsabz.ir&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=speed.cloudflare.com&sid=c43fdefc0bba1997#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AE%F0%9F%87%B7
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp4a0dnWWNjVEo4bmd3TkFn@40.112.65.152:443#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AE%F0%9F%87%AA
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTppUlFtSWtzd0ZvNU1mMUljcURIZUwzZ3lCMFpZTDQ5Zg@82.152.132.211:8044#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%B7%F0%9F%87%B4
-vless://9c26c094-b48e-4be7-9c91-f960daace09a@144.31.171.12:443?mode=gun&security=tls&encryption=none&insecure=0&fp=chrome&type=grpc&allowInsecure=0&sni=pl2.omgcloud.ru#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%B5%F0%9F%87%B1
-vless://e923b311-f4be-4e82-88d7-b8c973309e91@mojif.fusetea.ir:1080?mode=packet-up&security=reality&encryption=none&pbk=u3EnhSlPtnsjoA4OQwRa8Pk5mQCnBXHYWSP1bfdjYm8&fp=chrome&type=xhttp&sni=www.aparat.com&sid=a17c76d6a2f35aaf#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AE%F0%9F%87%B7
-vless://784c9548-434a-4412-979f-08f73f2c61c4@185.156.72.173:32631?security=reality&encryption=mlkem768x25519plus.native.0rtt.zdVkYPbFGhWBw9DUHn15qeVEyWS285XRAHQBTkMyzEE&pbk=HqaQdD7buKSTfjnVRkurgqFEeP-C8q7HlXk5iMpanyY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=play.google.com&sid=77da2204487a7e19#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AB%F0%9F%87%B7
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.220.90.125:443#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A9%F0%9F%87%AA
-vless://397ed0a1-5afd-472b-b3d8-3112146bceef@upload.plumstatic.com:443?path=%2Fws&security=tls&encryption=none&insecure=0&type=ws&allowInsecure=0&sni=upload.plumstatic.com#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%BA%F0%9F%87%B8
-vless://1a038ff5-2d9e-4d19-9076-18af3c70d672@48.103.203.71:8445?mode=gun&security=reality&encryption=none&pbk=V-BZWAlTakICVLt6AyVFmFyipXV0mKaUQHsZkiBDJEY&fp=firefox&type=grpc&serviceName=k7f3qx9api&sni=ya.ru&sid=a1b2c3d4e5f6a7b8#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%B5%F0%9F%87%B1
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.211.38.49:443#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A9%F0%9F%87%AA
-vless://d2b5e20a-302f-4abb-9075-9c9e8c25c765@trtn.fusetea.ir:4545?mode=auto&path=%2F&security=reality&encryption=none&pbk=NzBAI3nli7Fb9FwociYTkMlpSF9uWaB2IbtI5glHMDM&fp=chrome&type=xhttp&sni=www.aparat.com&sid=1d1307693a8f18f9#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%B9%F0%9F%87%B7
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpTV0JKMmVPQ3JMSmtBQUE@136.176.66.193:443#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A9%F0%9F%87%AA
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@47.254.171.1:443#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A9%F0%9F%87%AA
-vless://cf333cda-0935-5b11-3b59-2617f7f59afd@demsnp.welnax.ir:2087?path=%2F945746c7d0&security=tls&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=demsnp.welnax.ir#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A8%F0%9F%87%A6
-vless://c8cd6460-ca0d-4d73-875b-abf6e7cf436e@mild-wolf.nyc.boxd.sh:443?path=%2Fapi&security=tls&alpn=h2&encryption=none&insecure=0&host=mild-wolf.nyc.boxd.sh&fp=chrome&type=ws&allowInsecure=0&sni=mild-wolf.nyc.boxd.sh#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%BA%F0%9F%87%B8
-vless://2db97b2a-8ce7-484c-99b2-51d96e563937@95.182.80.144:8443?security=reality&encryption=none&pbk=yIpL6HUCUCvLQFSqgDwVGKW6V-w5DnRqItA8nwd3VCI&headerType=none&fp=chrome&type=tcp&sni=www.speedtest.net&sid=52c46bf7fdd3b5be#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%B1%F0%9F%87%BB
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.107.226.140:19999#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%BA%F0%9F%87%B8
-vmess://eyJhZGQiOiIxNjkuMTk3LjE0MS4xNTkiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6ImF2Z29iZWF0Lm9yZyIsImlkIjoiZWU3MTYyMzgtMDgwOC00ZGI1LWE2YmUtMTQ1ZGFiNDc1MTE0IiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL2xpbmt2d3MiLCJwY3MiOiIiLCJwb3J0IjoiNDQzIiwicHMiOiJDaGFubmVsIGlkOiBAU2hhZG93UHJveHk2NiDwn4e68J+HuCIsInNjeSI6ImF1dG8iLCJzbmkiOiJhdmdvYmVhdC5vcmciLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=
-vless://b81b4d1b-7f20-48f1-82dc-d24bef898cab@161.97.160.224:443?security=reality&encryption=none&pbk=33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=passport.yandex.ru&sid=e6#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AB%F0%9F%87%B7
-vmess://eyJhZGQiOiI1MS44My4yMjUuMTIzIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6ImNkNGZmY2MwLWMxY2MtNGZmZS04NDNkLTIwMmFiYzMzMmRiZSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiODQ0MyIsInBzIjoiQ2hhbm5lbCBpZDogQFNoYWRvd1Byb3h5NjYg8J+HtfCfh7EiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6IiIsInYiOiIyIiwidmNuIjoiIn0=
-vless://bc912911-ebd1-4df7-85aa-8173ff03637c@82.148.230.250:443?security=reality&encryption=none&pbk=sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=34d522eb873ccc55#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%BA%F0%9F%87%B8
-vless://1b4b11d5-4c2d-4533-9a55-636757cdee94@195.211.98.43:443?security=reality&encryption=none&pbk=xPnpkXu5qfwIArlHKvJsqKJnGdGbJK1tT2GzWMyLohA&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=9c56fddf237e8eaf#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%BA%F0%9F%87%B8
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.215.132.9:19999#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%BA%F0%9F%87%B8
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.40.57.135:19999#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%BA%F0%9F%87%B8
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.40.57.133:19999#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%BA%F0%9F%87%B8
-vless://43BCAE0A-10A6-4003-8615-BD510F4215BA@fr-free.fastestrelay.com:443?path=%2F700gvl-us-free&security=tls&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=fr-free.fastestrelay.com#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%B3%F0%9F%87%B1
-vmess://eyJhZGQiOiIxNjIuMjUxLjYyLjMxIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoiQ2hhbm5lbCBpZDogQFNoYWRvd1Byb3h5NjYg8J+HuvCfh7giLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiIiwidiI6IjIiLCJ2Y24iOiIifQ==
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.198:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=edge&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AA%F0%9F%87%AA
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@34.251.50.14:443#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AE%F0%9F%87%AA
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.106.74:19999#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%B8%F0%9F%87%AC
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.15.46:5555#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AF%F0%9F%87%B5
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%B8%F0%9F%87%AC
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.107.74:19999#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%B8%F0%9F%87%AC
-ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.40.243:5555#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AF%F0%9F%87%B5
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.4.146:5555#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AF%F0%9F%87%B5
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.106.73:19999#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%B8%F0%9F%87%AC
-vmess://eyJhZGQiOiIxNDkuODguMTA3LjUxIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicGNzIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6IkNoYW5uZWwgaWQ6IEBTaGFkb3dQcm94eTY2IPCfh7jwn4esIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.18.170:5555#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AF%F0%9F%87%B5
-ss://YWVzLTI1Ni1nY206MTIzNDU2@47.91.15.111:5555#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AF%F0%9F%87%B5
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.174.60:5555#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AF%F0%9F%87%B5
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.132.94:5555#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AF%F0%9F%87%B5
-ss://YWVzLTI1Ni1nY206MTIzNDU2@47.91.16.50:5555#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AF%F0%9F%87%B5
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.128.146:5555#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AF%F0%9F%87%B5
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpOY0FYYzBVWkk2eVFKRTFwOFFtT3Y4@57.129.113.16:8388#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A9%F0%9F%87%AA
-vless://d65cc14c-f53f-4fe2-b262-97856601319c@45.144.112.55:443?security=reality&encryption=none&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com&sid=c39cc7310a#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%BA%F0%9F%87%B8
-vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@196.240.5.25:443?path=%2Flv&security=tls&alpn=h2&encryption=none&insecure=0&fp=firefox&type=xhttp&allowInsecure=0&sni=96c7d0b7.ferrin.uk#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%B7%F0%9F%87%BA
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.16.98:5555#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AF%F0%9F%87%B5
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.211.129.80:5555#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AF%F0%9F%87%B5
-vless://11a2709f-a1aa-4b97-9212-4d5cb0c83e53@38.207.178.28:20086?security=reality&encryption=none&pbk=fSVnXtIce23KOtqQjDuwRkNCM3mvWlva7bPNMfODv04&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.paypal.com#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AD%F0%9F%87%B0
-ss://YWVzLTI1Ni1nY206dFFFQUE3Ny1reDBjaXFoLTNsdV9wSWxE@51.83.225.123:1080#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%B5%F0%9F%87%B1
-vless://a8ddc7d3-dd39-3273-61df-a7d74d9a4e2b@demsn.welnax.ir:2087?mode=auto&path=%2F945746c7d0&security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&extra=%7B%22xPaddingBytes%22%3A%22100-1000%22%7D&insecure=0&host=demsn.welnax.ir&fp=chrome&type=xhttp&allowInsecure=0&sni=demsn.welnax.ir#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AA%F0%9F%87%B8
-ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206eHNKMVA2U1RHS2ZJTVFlRVl4Vjduei84OS80VUFSSXVsR0s4Z3BKNU9uVT06MGl2NGo3RWRQeTgwRVBETlRIMXBoSEVyN25GR0EzQ2l1dzJkaTErRlVSdz0@credit.last-man-app.tokenized.name:21655#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%B8%F0%9F%87%AA
-vless://02760a90-7bd9-428f-8232-e2f470a776e5@83.141.79.213:443?mode=packet-up&path=%2Fxmpp-websocket%2F&security=reality&encryption=none&pbk=mTQ8wOdfbwu2HaCzdKs2gKjFo1OE8o8vaturCrOpI1c&host=jitsi.cfdatasync.ru&fp=chrome&type=xhttp&sni=jitsi.cfdatasync.ru&sid=84049cca0dcba66b#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%B7%F0%9F%87%BA
-vmess://eyJhZGQiOiIxMDQuMjEuMC4xIiwiYWlkIjoiMCIsImFscG4iOiJodHRwLzEuMSIsImZwIjoiY2hyb21lIiwiaG9zdCI6InYycmF5MS5kb3phcHAueHl6IiwiaWQiOiI2MDQ0MTU0OC1iNjhlLTQzYjItODE5MS1lM2I4ODRiZTRiM2MiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvbE1uc1pVTjQvIiwicGNzIjoiIiwicG9ydCI6Ijg0NDMiLCJwcyI6IkNoYW5uZWwgaWQ6IEBTaGFkb3dQcm94eTY2IPCfh7rwn4e4Iiwic2N5IjoiYXV0byIsInNuaSI6InYycmF5MS5kb3phcHAueHl6IiwidGxzIjoidGxzIiwidHlwZSI6IiIsInYiOiIyIiwidmNuIjoiIn0=
-ss://YWVzLTI1Ni1nY206Rm9PaUdsa0FBOXlQRUdQ@15.204.246.132:7307#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%BA%F0%9F%87%B8
-vmess://eyJhZGQiOiIxMDQuMTguMzIuNDciLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiNjA0NDE1NDgtYjY4ZS00M2IyLTgxOTEtZTNiODg0YmU0YjNjIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL2xNbnNaVU40LyIsInBjcyI6IiIsInBvcnQiOiI4NDQzIiwicHMiOiJDaGFubmVsIGlkOiBAU2hhZG93UHJveHk2NiDwn4e68J+HuCIsInNjeSI6ImF1dG8iLCJzbmkiOiJ2MnJheTEuZG96YXBwLnh5eiIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@leviko-it0888.shopingggg.ir:19999#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AE%F0%9F%87%B9
-vmess://eyJhZGQiOiIxMDMuMTQuMjcuMjA3IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicGNzIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6IkNoYW5uZWwgaWQ6IEBTaGFkb3dQcm94eTY2IPCfh6fwn4e3Iiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9
-vmess://eyJhZGQiOiIxMDQuMjEuOTEuNTMiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6InYycmF5MS5kb3phcHAueHl6IiwiaWQiOiI2MDQ0MTU0OC1iNjhlLTQzYjItODE5MS1lM2I4ODRiZTRiM2MiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvbE1uc1pVTjQvIiwicGNzIjoiIiwicG9ydCI6Ijg0NDMiLCJwcyI6IkNoYW5uZWwgaWQ6IEBTaGFkb3dQcm94eTY2IPCfh7rwn4e4Iiwic2N5IjoiYXV0byIsInNuaSI6InYycmF5MS5kb3phcHAueHl6IiwidGxzIjoidGxzIiwidHlwZSI6IiIsInYiOiIyIiwidmNuIjoiIn0=
-vmess://eyJhZGQiOiIxNzIuNjcuMTY3Ljc4IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ2MnJheTEuZG96YXBwLnh5eiIsImlkIjoiNjA0NDE1NDgtYjY4ZS00M2IyLTgxOTEtZTNiODg0YmU0YjNjIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL2xNbnNaVU40LyIsInBjcyI6IiIsInBvcnQiOiI4NDQzIiwicHMiOiJDaGFubmVsIGlkOiBAU2hhZG93UHJveHk2NiDwn4e68J+HuCIsInNjeSI6ImF1dG8iLCJzbmkiOiJ2MnJheTEuZG96YXBwLnh5eiIsInRscyI6InRscyIsInR5cGUiOiIiLCJ2IjoiMiIsInZjbiI6IiJ9
-vmess://eyJhZGQiOiIxNTguNTEuMTIzLjM0IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJhdmdvYmVhdC5vcmciLCJpZCI6ImVlNzE2MjM4LTA4MDgtNGRiNS1hNmJlLTE0NWRhYjQ3NTExNCIsImluc2VjdXJlIjoiMCIsIm5ldCI6IndzIiwicGF0aCI6Ii9saW5rdndzIiwicGNzIjoiIiwicG9ydCI6IjQ0MyIsInBzIjoiQ2hhbm5lbCBpZDogQFNoYWRvd1Byb3h5NjYg8J+HqPCfh6YiLCJzY3kiOiJhdXRvIiwic25pIjoiYXZnb2JlYXQub3JnIiwidGxzIjoidGxzIiwidHlwZSI6IiIsInYiOiIyIiwidmNuIjoiIn0=
-ss://YWVzLTI1Ni1nY206cEtFVzhKUEJ5VFZUTHRN@15.204.247.206:4444#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%BA%F0%9F%87%B8
-vmess://eyJhZGQiOiIxNzIuNjQuMTQ3LjIzOSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoidjJyYXkxLmRvemFwcC54eXoiLCJpZCI6IjYwNDQxNTQ4LWI2OGUtNDNiMi04MTkxLWUzYjg4NGJlNGIzYyIsImluc2VjdXJlIjoiMCIsIm5ldCI6IndzIiwicGF0aCI6Ii9sTW5zWlVONC8iLCJwY3MiOiIiLCJwb3J0IjoiODQ0MyIsInBzIjoiQ2hhbm5lbCBpZDogQFNoYWRvd1Byb3h5NjYg8J+HuvCfh7giLCJzY3kiOiJhdXRvIiwic25pIjoidjJyYXkxLmRvemFwcC54eXoiLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=
-ss://YWVzLTI1Ni1nY206TmVrb0NsYXVkZUtvcmVhbjIwMjYh@203.236.144.48:8388#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%B0%F0%9F%87%B7
-vmess://eyJhZGQiOiIxODguMTE0Ljk5LjEzNyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoidjJyYXkxLmRvemFwcC54eXoiLCJpZCI6IjYwNDQxNTQ4LWI2OGUtNDNiMi04MTkxLWUzYjg4NGJlNGIzYyIsImluc2VjdXJlIjoiMCIsIm5ldCI6IndzIiwicGF0aCI6Ii9sTW5zWlVONC8iLCJwY3MiOiIiLCJwb3J0IjoiODQ0MyIsInBzIjoiQ2hhbm5lbCBpZDogQFNoYWRvd1Byb3h5NjYg8J+HuvCfh7giLCJzY3kiOiJhdXRvIiwic25pIjoidjJyYXkxLmRvemFwcC54eXoiLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiIiwidiI6IjIiLCJ2Y24iOiIifQ==
-vless://dda82e57-02c8-4d0b-9c6c-c2945e5509e5@kr.kefenhuimin.com:9001?security=reality&encryption=none&pbk=Ep_RxUq0kSY2xhXtVRHJNQPgl3V_T4UGhTzOYXVPQEk&headerType=none&fp=chrome&type=tcp&sni=www.apple.com&sid=458ff70ea97eeac2#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%B0%F0%9F%87%B7
-vmess://eyJhZGQiOiJuZXdzLnpvb20udXMiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6Im1hdHJpeC5waG9uaWNzaW5kaWEubW9iaSIsImlkIjoiYmQ2N2ZjZDItZWMzNC00MGE2LWFhYzYtNjc3MzFmMmQ3MDExIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiLyIsInBjcyI6IiIsInBvcnQiOiI4NDQzIiwicHMiOiJDaGFubmVsIGlkOiBAU2hhZG93UHJveHk2NiDwn4e68J+HuCIsInNjeSI6ImF1dG8iLCJzbmkiOiJtYXRyaXgucGhvbmljc2luZGlhLm1vYmkiLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiIiwidiI6IjIiLCJ2Y24iOiIifQ==
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.220.83.202:443#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A9%F0%9F%87%AA
-vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@193.3.189.14:443?security=reality&encryption=none&pbk=WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY&headerType=none&type=tcp&sni=ea3933t.fi1.h1clayd.click&sid=8bb8b79f1b956c75#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AA%F0%9F%87%AA
-vmess://eyJhZGQiOiIxNzguMTA1LjE4MC4xNDIiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiYjk5ZTIxZWEtZGVmNi00NjQ1LWFlNWItYTMwNGY5MDZmMzJiIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiI0NDQzIiwicHMiOiJDaGFubmVsIGlkOiBAU2hhZG93UHJveHk2NiDwn4ep8J+HqiIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpuY0lrdWJtb0RHc2xBQQ@208.69.78.133:443#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A8%F0%9F%87%AD
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.99.189.142:19999#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AB%F0%9F%87%B7
-vless://b9bfa54d-bc44-4592-a6d6-89a9665d286f@104.164.82.74:443?security=reality&encryption=none&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=mother-earth.fyi#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AC%F0%9F%87%A7
-vmess://eyJhZGQiOiIxNjIuMTkuODIuNTciLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJDaGFubmVsIGlkOiBAU2hhZG93UHJveHk2NiDwn4er8J+HtyIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiIiLCJ2IjoiMiIsInZjbiI6IiJ9
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.145.145:2083?path=%2F&security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=edge&type=ws&allowInsecure=0&sni=site.check-looks.space#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%BA%F0%9F%87%B8
-vmess://eyJhZGQiOiI2Mi42MC4yMTcuMTc5IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjI3ODQ4NzM5LTdlNjItNDEzOC05ZmQzLTkzOGE2Mzk2NGI2YiIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiODg4OSIsInBzIjoiQ2hhbm5lbCBpZDogQFNoYWRvd1Byb3h5NjYg8J+HqfCfh6oiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6IiIsInYiOiIyIiwidmNuIjoiIn0=
-vless://2b884bbc-5674-4360-a782-62189b5ec314@130.78.23.12:443?security=reality&encryption=none&pbk=bg_o5_i-5MSy-t3CB3iyqIeI8Uqyy_wTP2kheJCXngg&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=de3.global-cdn.org&sid=f7d0420b8ab26060#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A9%F0%9F%87%AA
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.209.81.101:443#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A9%F0%9F%87%AA
-vless://4777d90d-265b-4927-a0d1-63f36ed1421c@94.241.172.107:443?mode=packet-up&pcs=67fa1e374feaeb232157317d6ace682475cb1a826e0cf8657151a254681aed62&path=%2Fassets%2Fnl02%2F&security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=94.241.172.107#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%B3%F0%9F%87%B1
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@47.245.167.223:443#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A9%F0%9F%87%AA
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.11.25:5555#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AF%F0%9F%87%B5
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@47.245.133.61:443#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A9%F0%9F%87%AA
-vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@durov.sky-vault.top:8443?security=reality&encryption=none&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=durov.sky-vault.top&sid=3cbc3d737fb9c4af#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A9%F0%9F%87%AA
-vless://e2f3ddd0-10f1-421f-b684-4c943986da65@45.86.61.133:443?security=reality&encryption=none&pbk=GwjzHvbNB5Wn6Jj7E3WSc5pc32bjeJCvv9yf0ibDnRs&headerType=none&fp=qq&type=tcp&flow=xtls-rprx-vision&sni=deepl.com&sid=15affa0af66dfc79#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%B3%F0%9F%87%B1
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@47.254.143.251:443#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A9%F0%9F%87%AA
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.211.56.132:443#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A9%F0%9F%87%AA
-vmess://eyJhZGQiOiJ2bGVzc2UuZnNvbndvbi50ZWNoIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ2bGVzc2UuZnNvbndvbi50ZWNoIiwiaWQiOiIxMTAwYjYzMi1kODJmLTQ0MjctYWU2Yi02MDhjYmViNDhkNDYiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvdm1lc3MiLCJwY3MiOiIiLCJwb3J0IjoiODA4MCIsInBzIjoiQ2hhbm5lbCBpZDogQFNoYWRvd1Byb3h5NjYg8J+HqfCfh6oiLCJzY3kiOiJhdXRvIiwic25pIjoidmxlc3NlLmZzb253b24udGVjaCIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==
-vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@196.196.148.85:443?security=reality&encryption=none&pbk=l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs&headerType=none&fp=firefox&type=tcp&sni=5d0319t.nl7.h1clayd.click&sid=361d0dd59c70516f#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AA%F0%9F%87%AA
-vless://43875cea-4940-4e9c-8362-b3858171968f@185.103.164.69:8443?security=reality&encryption=none&pbk=M3x6rOCRV1qFgISa8a5Y6mozNUqya0Spy83yQGfStkY&type=grpc&sni=ch3.skskks.top&sid=81628ceb#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A8%F0%9F%87%AD
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpmdWNrZnVja3hqcGdmdw@ipv4.ap-northeast-1.aws.proxy.moslb.com:8087#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AF%F0%9F%87%B5
-vmess://eyJhZGQiOiIxMDQuMjcuMC4xIiwiYWlkIjoiMCIsImFscG4iOiJodHRwLzEuMSIsImZwIjoiY2hyb21lIiwiaG9zdCI6InYycmF5MS5kb3phcHAueHl6IiwiaWQiOiI2MDQ0MTU0OC1iNjhlLTQzYjItODE5MS1lM2I4ODRiZTRiM2MiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvbE1uc1pVTjQvIiwicGNzIjoiIiwicG9ydCI6Ijg0NDMiLCJwcyI6IkNoYW5uZWwgaWQ6IEBTaGFkb3dQcm94eTY2IPCfh7rwn4e4Iiwic2N5IjoiYXV0byIsInNuaSI6InYycmF5MS5kb3phcHAueHl6IiwidGxzIjoidGxzIiwidHlwZSI6ImF1dG8iLCJ2IjoiMiIsInZjbiI6IiJ9
-vless://FCEAD694-2E27-4EEB-8836-9D4ACF3E028B@104.21.80.241:443?path=%2Fws&security=tls&encryption=none&insecure=0&host=ws.liuzedong.ltd&type=ws&allowInsecure=0&sni=ws.liuzedong.ltd#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%BA%F0%9F%87%B8
-ss://YWVzLTI1Ni1nY206a0RXdlhZWm9UQmNHa0M0@51.79.49.116:8882#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A8%F0%9F%87%A6
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.211.50.195:443#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A9%F0%9F%87%AA
-vmess://eyJhZGQiOiIxNTQuNDcuMTkuMjI1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIvP1RFTEVHUkFNLS1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi0tVEVMRUdSQU0iLCJwY3MiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoiQ2hhbm5lbCBpZDogQFNoYWRvd1Byb3h5NjYg8J+HpvCfh7kiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.211.56.98:443#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A9%F0%9F%87%AA
-ss://YWVzLTI1Ni1nY206ZzVNZUQ2RnQzQ1dsSklk@51.222.155.32:5003#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A8%F0%9F%87%A6
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.209.72.224:443#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A9%F0%9F%87%AA
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpRQ1hEeHVEbFRUTUQ3anRnSFVqSW9q@193.29.139.212:8080#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%B3%F0%9F%87%B1
-vless://e41cbdee-c936-4004-bff2-cfe71b5e3255@2.56.125.121:2066?security=reality&encryption=none&pbk=1L354xE6TuVUBF92bNUJ2pNLfAV9dFXym41Pcebu3GI&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=google.com&sid=1b2a3f#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%B5%F0%9F%87%B1
-vless://8344360f-0349-4784-a19f-33fd92e89389@172.67.192.112:443?mode=gun&security=tls&encryption=none&insecure=0&fp=chrome&type=grpc&serviceName=v3-direct&allowInsecure=0&sni=sync.2ml.bid#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%BA%F0%9F%87%B8
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@47.254.148.169:443#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A9%F0%9F%87%AA
-vless://e627a516-1933-4eb0-aab9-8bc5083ddc7c@142.249.63.51:443?security=reality&encryption=none&pbk=0D-2QEVYRsETU6kMLm5O89Y01P8hiXqCaaOGxvzyeD4&host=www.apple.com&headerType=none&fp=safari&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=75f8e8aa8cebf3d9#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%B8%F0%9F%87%AC
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@47.254.183.65:443#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A9%F0%9F%87%AA
-vless://743064d5-f1d6-4c04-bc2d-280eb047a750@144.31.171.20:443?mode=gun&security=tls&encryption=none&insecure=0&fp=chrome&type=grpc&allowInsecure=0&sni=pl2.omgcloud.ru#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%B5%F0%9F%87%B1
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@162.251.62.31:19999#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%BA%F0%9F%87%B8
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.166.88.127:19999#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A8%F0%9F%87%AD
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.166.88.189:19999#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A8%F0%9F%87%AD
-vless://4201786b-d99b-4147-a5f0-20d47acddb81@132.243.163.125:443?security=reality&encryption=none&pbk=MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=4935e4t.de25.h1clayd.click&sid=6976d670818644cc#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AB%F0%9F%87%AE
-ss://YWVzLTI1Ni1nY206ZmFCQW9ENTRrODdVSkc3@15.204.247.124:2375#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%BA%F0%9F%87%B8
-vless://30371d35-af2a-4ed4-a7c7-d45a03a37a4d@72.57.78.170:443?mode=auto&path=%2F_next%2Fstatic%2Fchunks%2Ffca6e13b84a56e74-47a74c7d.js&security=reality&encryption=none&pbk=AzPKg6bNSyxN9wWNYPbYKtxbh6z4OxyryhNoa_U-u2Y&type=xhttp&sni=www.samsung.com&sid=fced7dc1d1f38b1e#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%B3%F0%9F%87%B1
-ss://YWVzLTI1Ni1nY206cXBvd2lfdmlwX3R1bm5lbF8yMDI2X3NlY3VyZQ@211.233.33.228:8388#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%B0%F0%9F%87%B7
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.209.110.244:443#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A9%F0%9F%87%AA
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@35.180.210.22:443#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AB%F0%9F%87%B7
-vless://e23dc6f2-6042-4e52-ad4d-0ee11fc92dec@3.169.84.61:443?mode=packet-up&path=%2Fcf&security=tls&alpn=h3%2C%20http%2F1.1%2C%20h2&encryption=none&fm=%7B%22tcp%22%3A%5B%7B%22settings%22%3A%7B%22delay%22%3A%220-1%22%2C%22length%22%3A%223-3%22%2C%22packets%22%3A%22tlshello%22%7D%2C%22type%22%3A%22fragment%22%7D%5D%7D&insecure=0&host=d12e8whhdr6uuh.cloudfront.net&fp=chrome&type=xhttp&allowInsecure=0&sni=d12e8whhdr6uuh.cloudfront.net#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%B9%F0%9F%87%B7
-vless://c297349a-02e0-435e-99e9-d6364cba6afd@tr.subscriptionservice.ir:8443?security=&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com&headerType=http&type=tcp#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%B9%F0%9F%87%B7
-vless://fa906181-5d9b-4ff6-8a81-e6148ce4ece7@5.180.27.134:443?security=reality&encryption=none&pbk=qljbddkyGqBkkOnPdvgw4s6HX_iyEUB2qesNM1qiFg0&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=kz.koteika3528.dev&sid=36f3c7#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%B0%F0%9F%87%BF
-vless://7e5e965f-8268-4ec2-87a6-4387152e11c3@31.57.108.24:1001?security=reality&encryption=none&pbk=HJyqV1zGKZdejNpPvIy_3C3fB7OcVbynjk76p6tuNwg&headerType=none&type=tcp&sni=app.stiga.com&sid=e7f0663d899bb67f#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AB%F0%9F%87%B7
-vless://57715fc4-f787-4e90-9eb2-53fa515fbf37@207.65.189.9:443?security=tls&encryption=none&insecure=0&host=spsudu.pages.dev&fp=chrome&type=ws&allowInsecure=0&sni=spsudu.pages.dev#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AF%F0%9F%87%B5
-vless://235a314a-d480-520e-fcd2-9820cc7b57b9@demsnp.welnax.ir:2087?mode=auto&path=%2F945746c7d0&security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&extra=%7B%22xPaddingBytes%22%3A%22100-1000%22%7D&insecure=0&host=demsnp.welnax.ir&fp=chrome&type=xhttp&allowInsecure=0&sni=demsnp.welnax.ir#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AC%F0%9F%87%A7
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.17.86:6666#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AF%F0%9F%87%B5
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.17.189:5555#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AF%F0%9F%87%B5
-vless://95580a09-cce7-4b62-af74-a514083ba9e4@31.77.144.255:8444?mode=stream-one&path=%2Fxh&security=reality&encryption=none&pbk=jgf0wWpgkEJZzu9wu45Ms33SNZpibtx507rpvzfz3mQ&type=xhttp&sni=www.amd.com&sid=635a76c25a4b1820#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%B8%F0%9F%87%AA
-vmess://eyJhZGQiOiIxMDQuMTcuNzcuNzciLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiNjA0NDE1NDgtYjY4ZS00M2IyLTgxOTEtZTNiODg0YmU0YjNjIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL2xNbnNaVU40LyIsInBjcyI6IiIsInBvcnQiOiI4NDQzIiwicHMiOiJDaGFubmVsIGlkOiBAU2hhZG93UHJveHk2NiDwn4e68J+HuCIsInNjeSI6ImF1dG8iLCJzbmkiOiJ2MnJheTEuZG96YXBwLnh5eiIsInRscyI6InRscyIsInR5cGUiOiJ3cyIsInYiOiIyIiwidmNuIjoiIn0=
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.19.169:5555#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AF%F0%9F%87%B5
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo0YTJyZml4b3BoZGpmZmE4S1ZBNEFh@193.29.139.234:8080#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%B3%F0%9F%87%B1
-vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@170.114.52.2:443?path=%2F&security=tls&encryption=none&insecure=0&host=matrix.phonicsindia.mobi&fp=chrome&type=ws&allowInsecure=0&sni=matrix.phonicsindia.mobi#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%BA%F0%9F%87%B8
-vless://0ef50eb6-5115-4809-8092-ae42e254aa83@216.167.119.75:40410?security=reality&encryption=none&pbk=wjtEpjV0phpqGgcRiq6B4ReVdJfCxaVW-SHCQVBi4mw&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=explore.amd.com&sid=d24288ca#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%BA%F0%9F%87%B8
-vless://06285b43-b428-4512-9e49-715154406d4a@fi-outgress.cdn.msemse.ru:443?security=reality&encryption=none&pbk=9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=fi-outgress.cdn.msemse.ru&sid=56cf3d9448b626bf#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AB%F0%9F%87%AE
-vmess://eyJhZGQiOiIxNjkuMTk3LjE0MS4xNTkiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6ImF2Z29iZWF0Lm9yZyIsImlkIjoiZWU3MTYyMzgtMDgwOC00ZGI1LWE2YmUtMTQ1ZGFiNDc1MTE0IiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL2xpbmt2d3MiLCJwY3MiOiIiLCJwb3J0IjoiNDQzIiwicHMiOiJDaGFubmVsIGlkOiBAU2hhZG93UHJveHk2NiDwn4e68J+HuCIsInNjeSI6ImF1dG8iLCJzbmkiOiJhdmdvYmVhdC5vcmciLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiLS0tIiwidiI6IjIiLCJ2Y24iOiIifQ==
-vless://cf333cda-0935-5b11-3b59-2617f7f59afd@172.67.207.3:2087?path=%2F945746c7d0&security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&host=demsnp.welnax.ir&fp=chrome&type=xhttp&allowInsecure=0&sni=demsnp.welnax.ir#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%BA%F0%9F%87%B8
-vless://e23dc6f2-6042-4e52-ad4d-0ee11fc92dec@3.169.84.61:443?path=%2Fcf&security=tls&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=d12e8whhdr6uuh.cloudfront.net#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%B9%F0%9F%87%B7
-vless://397ed0a1-5afd-472b-b3d8-3112146bceef@res.plumstatic.com:443?path=%2Fws&security=tls&encryption=none&insecure=0&type=ws&allowInsecure=0&sni=res.plumstatic.com#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%BA%F0%9F%87%B8
-vless://235a314a-d480-520e-fcd2-9820cc7b57b9@demsnp.welnax.ir:2087?path=%2F945746c7d0&security=tls&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=demsnp.welnax.ir#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%BA%F0%9F%87%B8
-vless://e23dc6f2-6042-4e52-ad4d-0ee11fc92dec@3.169.84.61:443?mode=packet-up&path=%2Fcf&security=tls&encryption=none&insecure=0&host=d12e8whhdr6uuh.cloudfront.net&fp=chrome&type=xhttp&allowInsecure=0&sni=d12e8whhdr6uuh.cloudfront.net#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%B9%F0%9F%87%B7
-vmess://eyJhZGQiOiIyMTYuMTA2LjE4Ny4xMzciLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6ImF2Z29iZWF0Lm9yZyIsImlkIjoiZWU3MTYyMzgtMDgwOC00ZGI1LWE2YmUtMTQ1ZGFiNDc1MTE0IiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL2xpbmt2d3MiLCJwY3MiOiIiLCJwb3J0IjoiNDQzIiwicHMiOiJDaGFubmVsIGlkOiBAU2hhZG93UHJveHk2NiDwn4ep8J+HqiIsInNjeSI6ImF1dG8iLCJzbmkiOiJhdmdvYmVhdC5vcmciLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=
-vless://cf333cda-0935-5b11-3b59-2617f7f59afd@104.21.50.146:2087?path=%2F945746c7d0&security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&host=demsnp.welnax.ir&fp=chrome&type=xhttp&allowInsecure=0&sni=demsnp.welnax.ir#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%BA%F0%9F%87%B8
-vless://397ed0a1-5afd-472b-b3d8-3112146bceef@res.plumstatic.com:443?path=%2Fws&security=tls&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=res.plumstatic.com#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%BA%F0%9F%87%B8
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@172.64.150.13:2083?path=%2F&security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=safari&type=ws&allowInsecure=0&sni=site.check-looks.space#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%BA%F0%9F%87%B8
-vless://cf333cda-0935-5b11-3b59-2617f7f59afd@demsnp.welnax.ir:2087?mode=auto&path=%2F945746c7d0&security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&extra=%7B%22xPaddingBytes%22%3A%22100-1000%22%7D&insecure=0&host=demsnp.welnax.ir&fp=chrome&type=xhttp&allowInsecure=0&sni=demsnp.welnax.ir#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%BA%F0%9F%87%B8
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.145.43:2083?path=%2F&security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=firefox&type=ws&allowInsecure=0&sni=site.check-looks.space#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%BA%F0%9F%87%B8
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@104.17.145.145:2083?path=%2F&security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=firefox&type=ws&allowInsecure=0&sni=site.check-looks.space#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%BA%F0%9F%87%B8
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@172.67.74.177:2083?security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%BA%F0%9F%87%B8
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?path=%2F&security=tls&encryption=none&insecure=0&host=site.check-looks.space&fp=chrome&type=ws&allowInsecure=0&sni=site.check-looks.space#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%BA%F0%9F%87%B8
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTptZmhxMWtkc3V5eTU1aW5x@51.77.144.182:8080#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AB%F0%9F%87%B7
-vless://afaa13a7-f578-4d29-9396-caf1cc7fe49b@45.61.138.145:443?mode=gun&security=tls&alpn=h2&encryption=none&insecure=0&fp=chrome&type=grpc&serviceName=assets0949de8b9829&allowInsecure=0&sni=lond-1.turbo-tunnel.com#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AC%F0%9F%87%A7
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.209.115.219:443#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A9%F0%9F%87%AA
-vless://65821d20-b22d-49a4-9d64-878986861204@2cgn5kmj.easyiran.org:8443?path=%2F&security=tls&alpn=h2%2Chttp%2F1.1%2Ch3&encryption=none&insecure=0&host=2cgn5kmj.easyiran.org&fp=chrome&type=ws&allowInsecure=0&sni=2cgn5kmj.easyiran.org#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A9%F0%9F%87%AA
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.211.38.164:443#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A9%F0%9F%87%AA
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.209.118.36:443#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A9%F0%9F%87%AA
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@47.91.91.123:443#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A9%F0%9F%87%AA
-vless://9c26c094-b48e-4be7-9c91-f960daace09a@144.31.171.12:443?security=tls&encryption=none&insecure=0&fp=chrome&spx=%2F%3FTELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&type=grpc&allowInsecure=0&sni=pl2.omgcloud.ru#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%B5%F0%9F%87%B1
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.209.65.34:443#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A9%F0%9F%87%AA
-vless://fbe22815-0718-4eae-816f-e91c67d15b54@191.217.215.228:2096?path=%2Fcdn%2Fv3%2Flive&security=tls&encryption=none&insecure=0&host=st3b6e5.rumedia-cdn.com&fp=firefox&type=ws&allowInsecure=0&sni=st3b6e5.rumedia-cdn.com#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A9%F0%9F%87%AA
-vless://62713f49-9138-410b-b249-7a53c843c5d2@5.23.53.44:443?path=%2F&security=tls&encryption=none&insecure=0&host=baza221.wba-pn.ru&fp=firefox&type=ws&allowInsecure=0&sni=baza221.wba-pn.ru#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%B7%F0%9F%87%BA
-vless://9c26c094-b48e-4be7-9c91-f960daace09a@144.31.171.12:443?security=tls&encryption=none&insecure=0&fp=chrome&spx=%2F%3F&type=grpc&allowInsecure=0&sni=pl2.omgcloud.ru#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%B5%F0%9F%87%B1
-vless://c8cd6460-ca0d-4d73-875b-abf6e7cf436e@mild-wolf.nyc.boxd.sh:443?path=%2Fapi&security=tls&encryption=none&insecure=0&host=mild-wolf.nyc.boxd.sh&type=ws&allowInsecure=0&sni=mild-wolf.nyc.boxd.sh#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%BA%F0%9F%87%B8
-vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@46.62.152.237:8009?security=tls&encryption=none&insecure=0&headerType=none&fp=edge&type=tcp&allowInsecure=0&sni=hy.cksurge.ir#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AB%F0%9F%87%AE
-vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@static.237.152.62.46.clients.your-server.de:8009?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=hy.cksurge.ir#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AB%F0%9F%87%AE
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpncHczY2hiaTFicXVjZTBz@54.39.96.233:8080#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A8%F0%9F%87%A6
-vless://c23c9520-ae93-4380-8328-921fd7bedc5f@leviko-de0840.shopingggg.ir:443?security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=edge&type=grpc&allowInsecure=0&sni=45.145.56.78#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A9%F0%9F%87%AA
-ss://YWVzLTI1Ni1nY206a0RXdlhZWm9UQmNHa0M0@15.204.233.41:8882#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%BA%F0%9F%87%B8
-ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@200.102.179.179:8388#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%BA%F0%9F%87%B8
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@15.237.216.112:443#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AB%F0%9F%87%B7
-vless://2424febb-43cb-488d-bdd1-401e923c8e48@3h-kazakhstan1.09vpn.com:8443?path=%2Fvless%2F&security=tls&encryption=none&insecure=0&type=ws&allowInsecure=0#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%B0%F0%9F%87%BF
-vless://326145ce-3a76-410d-9c40-6b1e0efcc3e8@104.18.12.178:443?path=%2F&security=tls&encryption=none&insecure=0&type=ws&allowInsecure=0&sni=kfz.enzonic.dev#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%BA%F0%9F%87%B8
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTozdHJoYXd4eXRleDZnajkz@57.129.138.142:8080#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AC%F0%9F%87%A7
-ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.41.139:5555#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AF%F0%9F%87%B5
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpuY0lrdWJtb0RHc2xBQQ@leviko-ch0902.shopingggg.ir:443#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A8%F0%9F%87%AD
-vless://3fa19440-0e1f-468d-ba4b-fcc5f08d4573@tt.hysenvedio.top:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=tt.hysenvedio.top#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%BA%F0%9F%87%B8
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.236.2:5555#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AF%F0%9F%87%B5
-ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.49.154:5555#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AF%F0%9F%87%B5
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@47.254.143.169:443#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A9%F0%9F%87%AA
-vless://ee1075f8-9e83-45d5-969d-8fd7c122d4af@oracle.585456.xyz:443?path=%2Foracle-ws&security=tls&encryption=none&insecure=0&host=oracle.585456.xyz&fp=chrome&type=ws&allowInsecure=0&sni=oracle.585456.xyz#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%BA%F0%9F%87%B8
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@47.254.170.95:443#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A9%F0%9F%87%AA
-trojan://f808e7f9-ec34-43df-8ef1-e6945a0cd61a@188.114.97.0:2096?path=%2Ffiles%2Freadme%2Fproxyip%3D188.166.27.250%3Fed%3D2560&security=tls&alpn=http%2F1.1&insecure=0&host=x-ui.proton13851377.workers.dev&fp=firefox&type=ws&allowInsecure=0&sni=x-ui.proton13851377.workers.dev#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%BA%F0%9F%87%B8
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.209.65.214:443#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A9%F0%9F%87%AA
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.209.80.17:443#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A9%F0%9F%87%AA
-vless://743064d5-f1d6-4c04-bc2d-280eb047a750@144.31.171.20:443?security=tls&encryption=none&insecure=0&fp=chrome&type=grpc&allowInsecure=0&sni=pl2.omgcloud.ru#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%B5%F0%9F%87%B1
-ss://YWVzLTI1Ni1nY206WTZSOXBBdHZ4eHptR0M@51.222.200.165:5000#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A8%F0%9F%87%A6
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp5U0drR2hyMnNLSFY@23.162.152.245:443#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AB%F0%9F%87%B7
-vless://ae63fc82-33cf-4e57-abf1-431067ee54ff@179.254.166.8:443?mode=gun&security=tls&encryption=none&insecure=0&fp=firefox&type=grpc&serviceName=%2Fgrpc.reflection.v1alpha.ServerReflection%2FServerReflectionInfo%2F&allowInsecure=0&sni=rankbackoff.cleanfoodshop.org#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A9%F0%9F%87%AA
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@47.245.160.112:443#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%A9%F0%9F%87%AA
-vless://4c922a45-0f84-449e-8bc9-99d9e2b7cf06@196.240.4.22:443?path=%2F&security=tls&alpn=h2&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=4c922a45.ferrin.uk#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%B7%F0%9F%87%BA
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.1.127:5555#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AF%F0%9F%87%B5
-vless://04716e85-9051-f320-8d18-a6e4396b80ac@xray-fqer2v7f-workspace-v5kuc1.cloady.io:443?path=%2Fffeb22b7540ede98&security=tls&encryption=none&insecure=0&host=xray-fqer2v7f-workspace-v5kuc1.cloady.io&fp=chrome&type=ws&allowInsecure=0&sni=xray-fqer2v7f-workspace-v5kuc1.cloady.io#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%BA%F0%9F%87%B8
-vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@46.62.152.237:8009?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=hy.cksurge.ir#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%AB%F0%9F%87%AE
-vless://c10d882e-f5e0-4015-9987-c566e43ef8ad@nl3-g6k.wcloud.su:3019?mode=gun&security=tls&alpn=h2&encryption=none&insecure=0&fp=firefox&type=grpc&serviceName=grpc&allowInsecure=0&sni=nl3-g6k.wcloud.su#Channel%20id%3A%20%40ShadowProxy66%20%F0%9F%87%B3%F0%9F%87%B1
+```vless://5cc1ab60-c507-4dc8-ab31-83b5c2ee5a92@144.31.119.0:443?flow=xtls-rprx-vision&fp=firefox&pbk=cJxVAXEwGJq2WGMgSYzVXxBtHO6iPvl9fAfTP2869Sg&security=reality&sid=29455a3a790acbd0&sni=3mcfn.67resserv67.info#%F0%9F%87%AB%F0%9F%87%AE%20%40NamiraConfigs```
 
-**📲 PattNG 2.4.5-P81‏
-🖥 PattN 8.0.3-P48‏**
+📂 کانفیگ VLESS
+📍 لوکیشن: کلودفلر ☁️
+📶 پینگ: 9ms
 
-کلاینت‌های ‏v2ray‏ بر پایه‌ی ‏v2rayNG‏ و ‏v2rayN‏ بهینه شده برای اینترنت ایران
+#VLESS #VPN
 
-**📱 ‏PattNG‏ (اندروید):**
-• بهبود رابط تلویزیون (‏Android TV‏): لیست و ویرایشگر اشتراک‌ها و فایل‌های ‏asset‏
-• رفع مشکل ‏DNS‏ در حالت روت و اضافه شدن ‏IPv6‏ به‌عنوان جایگزین
-• به‌روزرسانی قوانین ایران (‏Iran-v2ray-rules‏) از فورک ‏FDeghy‏
-• رفع مشکل راه‌اندازی هسته در حالت روت
-**💻 ‏PattN‏ (دسکتاپ):**
-• کامل شدن ترجمهٔ فارسی و رفع مشکل فونت
-• رفع مشکل ‏DNS‏ برای آدرس‌های ‏IPv6‏ بدون پورت
-• در ویندوز، موقع کپی دستورهای پروکسی، دستورهای ‏PowerShell‏ هم اضافه می‌شه
-• در مک، اعلام دسترسی به شبکهٔ محلی اضافه شد
-• مسیریابی ‏catch-all‏ به خروجی نهایی تغییر کرد
-**📥 اندروید:**
-📍[لینک گیتهاب](https://github.com/patterniha/PattNG/releases/tag/2.4.5-P81):
-[‏arm64‏ (بیشتر گوشی‌ها)](https://github.com/patterniha/PattNG/releases/download/2.4.5-P81/PattNG_2.4.5-P81_arm64-v8a.apk) | [‏armv7‏ (قدیمی)](https://github.com/patterniha/PattNG/releases/download/2.4.5-P81/PattNG_2.4.5-P81_armeabi-v7a.apk) | [یونیورسال](https://github.com/patterniha/PattNG/releases/download/2.4.5-P81/PattNG_2.4.5-P81_universal.apk) | [‏x86_64‏](https://github.com/patterniha/PattNG/releases/download/2.4.5-P81/PattNG_2.4.5-P81_x86_64.apk) | [‏x86‏](https://github.com/patterniha/PattNG/releases/download/2.4.5-P81/PattNG_2.4.5-P81_x86.apk)
+🕒 انتشار: 05:30 - 1405/09/20
+💡 منبع: @Frog_V2ray
 
-📍[لینک گیتهاب دسکتاپ](https://github.com/patterniha/PattN/releases/tag/8.0.3-P48):
-**📥 ویندوز:**
-[۶۴ بیتی](https://github.com/patterniha/PattN/releases/download/8.0.3-P48/PattN-windows-64.zip) | [۳۲ بیتی](https://github.com/patterniha/PattN/releases/download/8.0.3-P48/PattN-windows-86.zip) | [‏ARM‏](https://github.com/patterniha/PattN/releases/download/8.0.3-P48/PattN-windows-arm64.zip)
+```vless://9921b176-e013-4b66-adc3-a6bc33c3ab7d@188.114.98.0:443?encryption=none&security=tls&type=ws&host=cdn-edge-334a28-gw.build-svc-987d46.workers.dev&path=%2F8a3c663fe6311479%3Fed%3D2560&sni=cdn-edge-334a28-gw.build-svc-987d46.workers.dev&alpn=http%2F1.1&fp=unsafe&cs=TLS_AES_256_GCM_SHA384%3ATLS_CHACHA20_POLY1305_SHA256%3ATLS_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_RSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%22tlshello%22%2C%20%22lengths%22%3A%20%5B%220%22%2C%20%22104%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%220%22%5D%2C%20%22maxSplit%22%3A%20%220%22%7D%7D%2C%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%221-1%22%2C%20%22lengths%22%3A%20%5B%22114%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%221%22%5D%2C%20%22maxSplit%22%3A%20%2211%22%7D%7D%5D%7D&packetEncoding=xudp#F%26F%20CF%E4%B8%AD%E8%BD%AC_1209178287%20%7C%2079f53d%20%7C%20%40Frog_V2ray```
 
-**📥 مک:**
-[‏M1‏ به بعد](https://github.com/patterniha/PattN/releases/download/8.0.3-P48/PattN-macos-arm64-aot.zip) | [اینتل](https://github.com/patterniha/PattN/releases/download/8.0.3-P48/PattN-macos-64-aot.zip)
+📂 کانفیگ VLESS
+📍 لوکیشن: Seychelles 🇸🇨
+📶 پینگ: 7ms
 
-**📥 لینوکس:**
-[‏deb‏](https://github.com/patterniha/PattN/releases/download/8.0.3-P48/PattN-linux-64.deb) | [‏rpm‏](https://github.com/patterniha/PattN/releases/download/8.0.3-P48/PattN-linux-rhel-64.rpm) | [‏Arch‏](https://github.com/patterniha/PattN/releases/download/8.0.3-P48/PattN-linux-arch-64.pkg.tar.zst) | [‏deb ARM‏](https://github.com/patterniha/PattN/releases/download/8.0.3-P48/PattN-linux-arm64.deb)
+#VLESS #VPN
 
-🔺 [آموزش ‏fragment+fingerprint‏](https://t.me/ShadowProxy66/16625)
-🔻 [آموزش استفاده از کانفیگ ‏Aether‏](https://t.me/ShadowProxy66/17093)
-🔺 [آموزش استفاده از کانفیگ ‏MASQUE‏](https://t.me/ShadowProxy66/17750)
-🔻 [کانفیگهای سرورلس](https://t.me/ShadowProxy66/16284)
-🔺 [لینک ساب اختصاصی](https://t.me/ShadowProxy66/16719)
-🔻 [پیدا کردن ایپی تمیز](https://t.me/ShadowProxy66/16779?single)
-🔺 [آموزش زنجیره](https://t.me/ShadowProxy66/17141)
-🔻 [آموزش اتصال وارپ+سایفون](https://t.me/ShadowProxy66/17240)
-🫆@ShadowProxy66
+🕒 انتشار: 05:31 - 1405/09/20
+💡 منبع: @NamiraConfigs
+
+```vless://50414e45-4c5f-5a45-5553-335211f0e5a3@154.198.173.58:2083?path=%2Fstream%2FPANEL_ZEUS%2F335211f0e5a3&security=tls&host=tsz1sse2u54s.k2zfqkeyutos.workers.dev&type=ws&fp=unsafe&sni=tsz1sse2u54s.k2zfqkeyutos.workers.dev#%40NamiraConfigs```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: آلمان 🇩🇪
+📶 پینگ: 128ms
+
+#VLESS #VPN
+
+🕒 انتشار: 05:31 - 1405/09/20
+💡 منبع: گروه MahsaNet
+
+```vless://ae63fc82-33cf-4e57-abf1-431067ee54ff@179.254.166.8:443?sni=rankbackoff.cleanfoodshop.org&type=grpc&serviceName=/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/&fp=chrome&security=tls#%E2%9A%A1%40BaleNet%20%7C%20%DA%86%D9%86%D9%84%20%DA%A9%D8%A7%D9%86%D9%81%DB%8C%DA%AF%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%E2%9A%A1%EF%B8%8F```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: Poland 🇵🇱
+📶 پینگ: 119ms
+
+#VLESS #VPN
+
+🕒 انتشار: 05:31 - 1405/09/20
+💡 منبع: گروه MahsaNet
+
+```vless://743064d5-f1d6-4c04-bc2d-280eb047a750@144.31.171.20:443?encryption=none&fp=firefox&security=tls&sni=pl2.omgcloud.ru&type=grpc#%F0%9F%A4%96%40BaleNet_robot%7C%20%D8%AA%D8%B3%D8%AA%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%20%D8%A7%D8%B2%20%D8%B1%D8%A8%D8%A7%D8%AA%F0%9F%A4%96```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: روسیه 🇷🇺
+📶 پینگ: 160ms
+
+#VLESS #VPN
+
+🕒 انتشار: 05:31 - 1405/09/20
+💡 منبع: گروه MahsaNet
+
+```vless://3412b395-1f52-4762-bc52-95d6feef80b0@91.224.86.230:443?flow=xtls-rprx-vision&security=reality&sni=brru.catneuro.su&fp=firefox&pbk=gHgaNAyoNAFQZwJak021k3JtZBduzHOH8MdMUNzlLxI&sid=23fe9e1e312e4a1e&encryption=none&type=tcp#%F0%9F%92%8E%DB%8C%DA%A9%D9%85%D8%A7%D9%87%D9%87%2060%20%D8%AA%D9%88%D9%85%D9%86%7C%40BaleNet_robot%F0%9F%92%8E```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: Poland 🇵🇱
+📶 پینگ: 129ms
+
+#VLESS #VPN
+
+🕒 انتشار: 05:31 - 1405/09/20
+💡 منبع: گروه MahsaNet
+
+```vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@144.31.4.91:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=pl2.nfnpx.online&pbk=LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4&sid=c47eebaddf019503&type=tcp&headerType=none#%E2%9A%A1%40BaleNet%20%7C%20%DA%86%D9%86%D9%84%20%DA%A9%D8%A7%D9%86%D9%81%DB%8C%DA%AF%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%E2%9A%A1%EF%B8%8F```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: Türkiye 🇹🇷
+📶 پینگ: 126ms
+
+#VLESS #VPN
+
+🕒 انتشار: 05:31 - 1405/09/20
+💡 منبع: گروه MahsaNet
+
+```vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@144.31.130.96:443?security=reality&encryption=none&pbk=dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=tr1.nfnpx.online&sid=76fcb5564b425e62#%F0%9F%A4%96%40BaleNet_robot%7C%20%D8%AA%D8%B3%D8%AA%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%20%D8%A7%D8%B2%20%D8%B1%D8%A8%D8%A7%D8%AA%F0%9F%A4%96```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: The Netherlands 🇳🇱
+📶 پینگ: 119ms
+
+#VLESS #VPN
+
+🕒 انتشار: 05:31 - 1405/09/20
+💡 منبع: گروه MahsaNet
+
+```vless://30371d35-af2a-4ed4-a7c7-d45a03a37a4d@72.57.78.170:443?mode=auto&path=/_next/static/chunks/fca6e13b84a56e74-47a74c7d.js?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&security=reality&encryption=none&pbk=AzPKg6bNSyxN9wWNYPbYKtxbh6z4OxyryhNoa_U-u2Y&type=xhttp&sni=www.samsung.com&sid=fced7dc1d1f38b1e#%F0%9F%92%8E%DB%8C%DA%A9%D9%85%D8%A7%D9%87%D9%87%2060%20%D8%AA%D9%88%D9%85%D9%86%7C%40BaleNet_robot%F0%9F%92%8E```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: آلمان 🇩🇪
+📶 پینگ: 113ms
+
+#VLESS #VPN
+
+🕒 انتشار: 05:31 - 1405/09/20
+💡 منبع: گروه MahsaNet
+
+```vless://9015f0bc-2053-4ca1-9b9b-a018b97b32d2@144.31.125.60:443?security=reality&encryption=none&pbk=SVgtyuD9khylgHuB0treGekxVSHPOS-wPZTNHUf6zj8&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.intel.com&sid=85c86a9863#%E2%9A%A1%40BaleNet%20%7C%20%DA%86%D9%86%D9%84%20%DA%A9%D8%A7%D9%86%D9%81%DB%8C%DA%AF%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%E2%9A%A1%EF%B8%8F```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: فنلاند 🇫🇮
+📶 پینگ: 130ms
+
+#VLESS #VPN
+
+🕒 انتشار: 05:31 - 1405/09/20
+💡 منبع: گروه MahsaNet
+
+```vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.253:8010?mode=auto&path=/xh&security=tls&encryption=none&insecure=0&host=fi2.detectivegame.world&fp=chrome&type=xhttp&allowInsecure=0&sni=fi2.detectivegame.world#%F0%9F%A4%96%40BaleNet_robot%7C%20%D8%AA%D8%B3%D8%AA%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%20%D8%A7%D8%B2%20%D8%B1%D8%A8%D8%A7%D8%AA%F0%9F%A4%96```
+
+📂 کانفیگ VLESS
+📍 لوکیشن: آلمان 🇩🇪
+📶 پینگ: 118ms
+
+#VLESS #VPN
+
+🕒 انتشار: 05:31 - 1405/09/20
+💡 منبع: گروه MahsaNet
+
+```vless://f1c6eeff-87a7-461c-945a-107f533554c5@94.249.186.247:6789?flow=xtls-rprx-vision&security=reality&sni=orvexe.app&fp=firefox&pbk=45XSrBkQt7S1y2XaD51M3dmF4MjBfIrg5vF-56EeeEw#%F0%9F%92%8E%DB%8C%DA%A9%D9%85%D8%A7%D9%87%D9%87%2060%20%D8%AA%D9%88%D9%85%D9%86%7C%40BaleNet_robot%F0%9F%92%8E```
+
+1.[PROXY](tg://proxy?server=eyiran35.suser.ir&port=2020&secret=00000000000000000000000000000000) 2.[PROXY](tg://proxy?server=194.60.228.94&port=8880&secret=79e344818749bd7ac519130220c25d09) 3.[PROXY](tg://proxy?server=pdj5.masi.ir.he6fhd.ru&port=8443&secret=dd104462821249bd7ac519130220c25d09)
+4.[PROXY](tg://proxy?server=116.202.246.219&port=8443&secret=dd104462821249bd7ac519130220c25d09) 5.[PROXY](tg://proxy?server=178.104.52.9&port=443&secret=dd104462821249bd7ac519130220c25d09) 6.[PROXY](tg://proxy?server=87.248.149.223&port=8880&secret=dd104462821249bd7ac519130220c25d09)
+7.[PROXY](tg://proxy?server=85.133.200.239&port=443&secret=dd1603010200010001fc030386e24c3add) 8.[PROXY](tg://proxy?server=194.60.228.126&port=8880&secret=79e344818749bd7ac519130220c25d09) 9.[PROXY](tg://proxy?server=85.133.194.11&port=2020&secret=00000000000000000000000000000000)
+10.[PROXY](tg://proxy?server=tariff.zangbezanbem.ir&port=8080&secret=104462821249bd7ac519130220c25d09)11.[PROXY](tg://proxy?server=jdbghg6.ir.meli-n13.info&port=8443&secret=104462821249bd7ac519130220c25d09)12.[PROXY](tg://proxy?server=167.233.34.63&port=443&secret=dd104462821249bd7ac519130220c25d09)
+13.[PROXY](tg://proxy?server=88.99.211.3&port=8443&secret=104462821249bd7ac519130220c25d09)14.[PROXY](tg://proxy?server=91.107.160.196&port=443&secret=dd79e7010200010007f0030386e24c3add)15.[PROXY](tg://proxy?server=212.108.98.203&port=443&secret=1603010200010001fc030386e24c3add)
+16.[PROXY](tg://proxy?server=yek.ionox.co.uk&port=8880&secret=79e344818749bd7ac519130220c25d09)17.[PROXY](tg://proxy?server=87.248.144.154&port=8880&secret=dd79e344818749bd7ac519130220c25d09)18.[PROXY](tg://proxy?server=7djd.ir.meli-n13.info&port=8443&secret=104462821249bd7ac519130220c25d09)
+19.[PROXY](tg://proxy?server=new.nikkhah.co.uk&port=2096&secret=79e344818749bd7ac519130220c25d09)20.[PROXY](tg://proxy?server=176.65.135.69&port=443&secret=dd79e7010200010007f0030386e24c3add)21.[PROXY](tg://proxy?server=87.248.144.215&port=8880&secret=dd1603010200010001fc030386e24c3add)
+22.[PROXY](tg://proxy?server=api.esantion.info&port=443&secret=00000000000000000000000000000000)23.[PROXY](tg://proxy?server=85.133.200.161&port=8880&secret=104462821249bd7ac519130220c25d09)24.[PROXY](tg://proxy?server=87.248.144.151&port=8880&secret=dd1603010200010001fc030386e24c3add)
+25.[PROXY](tg://proxy?server=85.133.219.13&port=8443&secret=104462821249bd7ac519130220c25d09)26.[PROXY](tg://proxy?server=jhndoes.co.uk&port=8443&secret=79e344818749bd7ac519130220c25d09)27.[PROXY](tg://proxy?server=66.206.25.194&port=443&secret=ddc2100744c7c9f87ce4c23e061499cd04)
+28.[PROXY](tg://proxy?server=194.60.228.101&port=2096&secret=79e344818749bd7ac519130220c25d09)29.[PROXY](tg://proxy?server=91.234.147.19&port=443&secret=00000000000000000000000000000000)30.[PROXY](tg://proxy?server=85.133.200.152&port=2096&secret=79e344818749bd7ac519130220c25d09)
+31.[PROXY](tg://proxy?server=87.248.144.81&port=2083&secret=79e344818749bd7ac519130220c25d09)32.[PROXY](tg://proxy?server=proxy-daemi-s1.esantion.info&port=443&secret=00000000000000000000000000000000)33.[PROXY](tg://proxy?server=85.133.200.154&port=2053&secret=79e344818749bd7ac519130220c25d09)
+34.[PROXY](tg://proxy?server=webo.ir.rotinwest.com&port=8770&secret=10400103324995b07c030386e886e7f1)35.[PROXY](tg://proxy?server=87.248.149.90&port=2096&secret=79e344818749bd7ac519130220c25d09)36.[PROXY](tg://proxy?server=1.ja.mmd.yayayajd.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09)
+37.[PROXY](tg://proxy?server=run.golgoli2.co.uk&port=2053&secret=79e344818749bd7ac519130220c25d09)38.[PROXY](tg://proxy?server=aradan.pushinero.info&port=443&secret=ec742282124f04d318551341ead76457)39.[PROXY](tg://proxy?server=87.248.144.213&port=8880&secret=dd79e344818749bd7ac519130220c25d09)
+40.[PROXY](tg://proxy?server=212.108.98.201&port=443&secret=1603010200010001fc030386e24c3add)41.[PROXY](tg://proxy?server=194.120.230.120&port=443&secret=dd79e7010200010007f0030386e24c3add)42.[PROXY](tg://proxy?server=JOKER.goooalir.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09)
+43.[PROXY](tg://proxy?server=cr777.goooalir.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09)44.[PROXY](tg://proxy?server=194.60.228.59&port=2096&secret=79e344818749bd7ac519130220c25d09)45.[PROXY](tg://proxy?server=api.google.com.shansibezanim-co.cfd&port=443&secret=1690010222018701fc030386e36c4bdd)
+46.[PROXY](tg://proxy?server=188.40.68.169&port=8443&secret=dd104462821249bd7ac519130220c25d09)47.[PROXY](tg://proxy?server=116.203.5.179&port=8443&secret=79e344818749bd7ac519130220c25d09)48.[PROXY](tg://proxy?server=dns.speed-benz.co.uk&port=8443&secret=79e344818749bd7ac519130220c25d09)
+49.[PROXY](tg://proxy?server=72.56.94.135&port=9443&secret=58737358dee675be48618b79ece66f8c)50.[PROXY](https://t.me/ShadowProxy66)51.[PROXY](tg://proxy?server=hapoo.nanaz.co.uk&port=8443&secret=104462821249bd7ac519130220c25d09)
+52.[PROXY](tg://proxy?server=91.107.152.115&port=8443&secret=dd104462821249bd7ac519130220c25d09)53.[PROXY](tg://proxy?server=good.cipservice.co.uk&port=2083&secret=79e344818749bd7ac519130220c25d09)54.[PROXY](tg://proxy?server=ving.mozitop.co.uk&port=8443&secret=79e344818749bd7ac519130220c25d09)
+55.[PROXY](tg://proxy?server=app.softplodabc.co.uk&port=2096&secret=79e344818749bd7ac519130220c25d09)56.[PROXY](tg://proxy?server=91.107.155.20&port=8443&secret=dd104462821249bd7ac519130220c25d09)57.[PROXY](tg://proxy?server=tg.tokervpn.ru&port=443&secret=ab02774b212bf41c19f8f00ab895e2db)
+58.[PROXY](tg://proxy?server=85.133.219.21&port=8443&secret=104462821249bd7ac519130220c25d09)59.[PROXY](tg://proxy?server=194.60.228.68&port=8880&secret=79e344818749bd7ac519130220c25d09)60.[PROXY](tg://proxy?server=bastani.mikhay.co.uk&port=8443&secret=104462821249bd7ac519130220c25d09)
