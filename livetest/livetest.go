@@ -33,8 +33,13 @@ const exitIPURL = "https://cloudflare.com/cdn-cgi/trace"
 type Options struct {
 	// ProbeURL is fetched through each proxy. Default DefaultProbeURL.
 	ProbeURL string
-	// Timeout bounds each individual config test. Default 5s.
+	// Timeout bounds the probe fetch of each config test. Default 5s.
+	// The exit-IP trace gets its own budget (TraceTimeout) so a slow
+	// handshake cannot starve it and leave the exit unlabelled.
 	Timeout time.Duration
+	// TraceTimeout bounds each exit-IP trace attempt after a passing
+	// probe. Default: same as Timeout.
+	TraceTimeout time.Duration
 	// Concurrency is the worker-pool size for TestAll. Default 50.
 	Concurrency int
 	// ExitIP, when true, fetches the exit IP after a passing probe.
@@ -50,6 +55,9 @@ func (o *Options) applyDefaults() {
 	}
 	if o.Timeout <= 0 {
 		o.Timeout = 5 * time.Second
+	}
+	if o.TraceTimeout <= 0 {
+		o.TraceTimeout = o.Timeout
 	}
 	if o.Concurrency <= 0 {
 		o.Concurrency = 50
@@ -67,7 +75,10 @@ type Result struct {
 	Latency    time.Duration
 	StatusCode int
 	ExitIP     string
-	Err        string
+	// ExitWarp is true when the trace through the proxy reports
+	// WARP egress: the exit is Cloudflare anycast, not a country.
+	ExitWarp bool
+	Err      string
 }
 
 // startInstance builds and starts an in-memory xray-core instance whose
@@ -130,14 +141,20 @@ func getThrough(ctx context.Context, client *http.Client, url string) (int, []by
 	return resp.StatusCode, body, nil
 }
 
-func parseTraceIP(body []byte) string {
+// parseTrace reads the exit IP and WARP state from a
+// cloudflare.com/cdn-cgi/trace body ("ip=...", "warp=on|off|plus").
+func parseTrace(body []byte) (ip string, warp bool) {
 	sc := bufio.NewScanner(bytes.NewReader(body))
 	for sc.Scan() {
-		if v, ok := strings.CutPrefix(sc.Text(), "ip="); ok {
-			return strings.TrimSpace(v)
+		line := sc.Text()
+		if v, ok := strings.CutPrefix(line, "ip="); ok {
+			ip = strings.TrimSpace(v)
+		}
+		if v, ok := strings.CutPrefix(line, "warp="); ok {
+			warp = strings.TrimSpace(v) != "off" && strings.TrimSpace(v) != ""
 		}
 	}
-	return ""
+	return ip, warp
 }
 
 // TestOne live-tests a single link, with one retry: a config that
@@ -150,6 +167,14 @@ func TestOne(ctx context.Context, link string, opts Options) Result {
 	res := testOne(ctx, link, opts)
 	if res.OK {
 		return res
+	}
+	// A short randomized pause before the retry: an instant second
+	// hammering is exactly what trips rate limits on shared panels
+	// and free Workers, and a config dropped here may never return.
+	select {
+	case <-ctx.Done():
+		return res
+	case <-time.After(time.Duration(250+rand.Intn(750)) * time.Millisecond):
 	}
 	if retry := testOne(ctx, link, opts); retry.OK {
 		return retry
@@ -186,11 +211,11 @@ func testOne(ctx context.Context, link string, opts Options) (res Result) {
 	}
 	defer inst.Close()
 
-	ctx, cancel := context.WithTimeout(ctx, opts.Timeout)
+	probeCtx, cancel := context.WithTimeout(ctx, opts.Timeout)
 	defer cancel()
 	client := httpClientThrough(inst)
 
-	code, _, err := getThrough(ctx, client, opts.ProbeURL)
+	code, _, err := getThrough(probeCtx, client, opts.ProbeURL)
 	res.StatusCode = code
 	if err != nil {
 		res.Err = "probe: " + err.Error()
@@ -203,8 +228,17 @@ func testOne(ctx context.Context, link string, opts Options) (res Result) {
 	res.OK = true
 
 	if opts.ExitIP {
-		if _, body, err := getThrough(ctx, client, opts.TraceURL); err == nil {
-			res.ExitIP = parseTraceIP(body)
+		// The trace runs on its own budget, not the probe's
+		// remainder, and gets one retry: an unobserved exit used to
+		// keep the entry-side country guess, which is how CDN
+		// configs ended up flagged with random countries.
+		for attempt := 0; attempt < 2 && res.ExitIP == ""; attempt++ {
+			traceCtx, traceCancel := context.WithTimeout(ctx, opts.TraceTimeout)
+			_, body, err := getThrough(traceCtx, client, opts.TraceURL)
+			traceCancel()
+			if err == nil {
+				res.ExitIP, res.ExitWarp = parseTrace(body)
+			}
 		}
 	}
 	return res
@@ -248,7 +282,12 @@ func TestAll(ctx context.Context, links []string, opts Options) []Result {
 			}
 		}()
 	}
-	for i := range links {
+	// Test in shuffled order: the input arrives grouped by source,
+	// so neighbouring configs often share one panel or Worker, and
+	// testing them side by side hammers that one server into rate
+	// limiting its own configs. Results stay in input order.
+	order := rand.Perm(len(links))
+	for _, i := range order {
 		jobs <- i
 	}
 	close(jobs)

@@ -115,29 +115,90 @@ func RewriteRemark(link, label string) string {
 	return clean + "#" + label
 }
 
-// exitPlace returns the remark's place label for an exit IP: the CDN
-// name ("☁️ Cloudflare") when the exit is CDN anycast egress — its
-// geolocation is whatever edge served the test, not a real place —
-// and the country label otherwise. ok is false when neither applies.
-func exitPlace(exitIP string, g *GeoLabeler) (string, bool) {
+// linkHosts returns every host a link names: its address host plus
+// the SNI/Host parameters that can front an edge proxy behind a
+// clean entry IP. VMess fields are read from the JSON payload.
+func linkHosts(link string) []string {
+	if strings.HasPrefix(strings.ToLower(link), "vmess://") {
+		payload := link[len("vmess://"):]
+		if i := strings.IndexAny(payload, "#?"); i >= 0 {
+			payload = payload[:i]
+		}
+		decoded, err := b64DecodeLoose(payload)
+		if err != nil {
+			return nil
+		}
+		var v map[string]any
+		if json.Unmarshal(decoded, &v) != nil {
+			return nil
+		}
+		var hosts []string
+		for _, key := range []string{"add", "host", "sni"} {
+			if s, ok := v[key].(string); ok && s != "" {
+				hosts = append(hosts, s)
+			}
+		}
+		return hosts
+	}
+	u, err := url.Parse(link)
+	if err != nil {
+		return nil
+	}
+	hosts := []string{u.Hostname()}
+	q := u.Query()
+	for _, key := range []string{"sni", "host", "peer"} {
+		if s := q.Get(key); s != "" {
+			hosts = append(hosts, s)
+		}
+	}
+	return hosts
+}
+
+// exitPlace returns the remark's place label. Cloud wins over
+// country whenever the exit is anycast: the proxy executes on a CDN
+// edge (workers.dev and kin, see EdgeProxyName), the trace through
+// it reports WARP egress, or the exit IP itself sits in a CDN's
+// egress ranges. In all three the geolocation is whatever edge
+// served the test, not a real place. Otherwise the country of the
+// observed exit IP stands. ok is false when nothing is proven: no
+// exit IP, an exit IP with no country, or no labeler.
+func exitPlace(link, exitIP string, warp bool, g *GeoLabeler) (string, bool) {
+	if name, isEdge := EdgeProxyName(link); isEdge {
+		return "☁️ " + name, true
+	}
+	if warp {
+		return "☁️ Cloudflare", true
+	}
 	if name, isCDN := CDNName(exitIP); isCDN {
 		return "☁️ " + name, true
 	}
 	return g.CountryLabel(exitIP)
 }
 
-// LabelWithExitIP rewrites a link's remark to
-// "<flag> <Country> | <PROTOCOL> | <traits>", where the country is
-// resolved from the exit IP observed through the proxy and traits
-// describe the transport and encryption (see TraitTag). An exit IP
-// in a CDN's egress ranges is labelled with the CDN instead
-// ("☁️ <CDN> | ..."), because a CDN exit has no fixed country. On
-// any failure — missing or unknown exit IP, no labeler, no scheme —
-// the link is returned unchanged, so a config is never mislabelled.
+// LabelWithExitIP is LabelWithExit without WARP evidence.
 func LabelWithExitIP(link, exitIP string, g *GeoLabeler) string {
-	place, ok := exitPlace(exitIP, g)
+	return LabelWithExit(link, exitIP, false, g)
+}
+
+// LabelWithExit rewrites a link's remark to
+// "<place> | <PROTOCOL> | <traits>", where place is the country of
+// the exit IP observed through the proxy, or "☁️ <CDN>" when the
+// exit is anycast (edge-executed proxy, WARP egress, or a CDN
+// egress IP, see exitPlace), because such an exit has no fixed
+// country. When the exit could not be observed at all the place is
+// "🏴 Dynamic": the entry-side label the link arrived with guesses
+// a country from the server address, which for a fronted config is
+// an anycast edge, so keeping it would publish a fiction. The one
+// degraded exception is a nil labeler (geo database missing): with
+// no way to judge countries at all, a link with no cloud proof is
+// returned unchanged and the caller warns.
+func LabelWithExit(link, exitIP string, warp bool, g *GeoLabeler) string {
+	place, ok := exitPlace(link, exitIP, warp, g)
 	if !ok {
-		return link
+		if g == nil {
+			return link
+		}
+		place = "🏴 Dynamic"
 	}
 	i := strings.Index(link, "://")
 	if i <= 0 {

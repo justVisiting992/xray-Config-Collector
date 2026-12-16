@@ -110,13 +110,23 @@ func run() error {
 	// latency signal (see ShuffleResults).
 	livetest.ShuffleResults(passed)
 	passedLinks := make([]string, 0, len(passed))
+	cloud, dynamic := 0, 0
 	for _, r := range passed {
-		link := r.Link
-		if labeler != nil {
-			link = livetest.LabelWithExitIP(link, r.ExitIP, labeler)
+		link := livetest.LabelWithExit(r.Link, r.ExitIP, r.ExitWarp, labeler)
+		// Report how the places landed, so a labelling regression
+		// (cloud exits flagged as countries, or a flood of
+		// unobserved exits) is visible in the run log.
+		_, isEdge := livetest.EdgeProxyName(r.Link)
+		_, isCDN := livetest.CDNName(r.ExitIP)
+		if isEdge || r.ExitWarp || isCDN {
+			cloud++
+		} else if r.ExitIP == "" {
+			dynamic++
 		}
 		passedLinks = append(passedLinks, link)
 	}
+	fmt.Printf("places: %d cloud (anycast exit), %d dynamic (exit unobserved), %d country\n",
+		cloud, dynamic, len(passed)-cloud-dynamic)
 	// Configs that ended up with the exact same remark are numbered
 	// (01, 02, ...) so every published entry is distinguishable.
 	passedLinks = livetest.NumberDuplicateRemarks(passedLinks)

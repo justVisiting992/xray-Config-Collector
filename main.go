@@ -9,11 +9,13 @@ import (
 	"flag"
 	"fmt"
 	"io"
+	"math/rand"
 	"net"
 	"net/http"
 	"net/url"
 	"os"
 	"regexp"
+	"slices"
 	"sort"
 	"strconv"
 	"strings"
@@ -778,7 +780,12 @@ func fastPingTest(configs []string, protocol string) []string {
 	var wg sync.WaitGroup
 	var mu sync.Mutex
 	raw := []string{}
-	sem := make(chan struct{}, 100)
+	// 50 parallel dials, shuffled: configs arrive grouped by source,
+	// and 100 simultaneous dials at one panel's servers read as a
+	// burst that gets working configs refused or rate limited.
+	sem := make(chan struct{}, 50)
+	configs = append([]string(nil), configs...)
+	rand.Shuffle(len(configs), func(i, j int) { configs[i], configs[j] = configs[j], configs[i] })
 
 	for _, cfg := range configs {
 		wg.Add(1)
@@ -903,6 +910,22 @@ func labelWithGeo(config string, index int) string {
 	geoCacheMu.Unlock()
 
 	lowerHost := strings.ToLower(host)
+
+	// Edge-executed proxies (Workers/Pages/Deno) exit from anycast
+	// egress; the entry IP geolocating to some country must not
+	// override the cloud label, or the config is published flagged
+	// with whichever country the edge happened to sit in. The live
+	// tester applies the same rule by exit observation.
+	for suffix, name := range map[string]string{
+		"workers.dev": "Cloudflare", "pages.dev": "Cloudflare", "deno.dev": "Deno",
+	} {
+		if lowerHost == suffix || strings.HasSuffix(lowerHost, "."+suffix) {
+			geoCacheMu.Lock()
+			geoCache[host] = "☁️ " + name
+			geoCacheMu.Unlock()
+			return buildLabel(config, "☁️", name, index)
+		}
+	}
 
 	domainHints := map[string]string{
 		".de.": "Germany", ".fr.": "France", ".nl.": "Netherlands", ".ru.": "Russia",
@@ -1181,10 +1204,20 @@ func getConfigFingerprint(config string) string {
 		scheme = "hysteria2"
 	}
 
-	host := strings.ToLower(u.Hostname())
+	host := strings.TrimSuffix(strings.ToLower(u.Hostname()), ".")
 	user := ""
 	if u.User != nil {
 		user = u.User.String()
+	}
+	if scheme == "ss" && u.User != nil {
+		// Canonicalize the credential: base64(method:password),
+		// padded or not, and the plain method:password form are the
+		// same proxy and must dedupe into one.
+		if pw, hasPw := u.User.Password(); hasPw {
+			user = u.User.Username() + ":" + pw
+		} else if dec, err := sharelink.DecodeBase64Loose(u.User.Username()); err == nil && strings.Contains(string(dec), ":") {
+			user = string(dec)
+		}
 	}
 
 	q := u.Query()
@@ -1196,9 +1229,25 @@ func getConfigFingerprint(config string) string {
 
 	var queryBuilder strings.Builder
 	for _, k := range keys {
-		vals := q[k]
+		lk := strings.ToLower(k)
+		// fp (TLS fingerprint) is a client hello costume, not a
+		// different proxy: variants differing only by fp are one
+		// exit wearing different hats, and publishing all of them
+		// inflates the pool and wastes candidate slots downstream.
+		if lk == "fp" {
+			continue
+		}
+		vals := append([]string(nil), q[k]...)
 		sort.Strings(vals)
-		queryBuilder.WriteString(k + "=" + strings.Join(vals, ",") + "&")
+		vals = slices.Compact(vals)
+		joined := strings.Join(vals, ",")
+		if joined == "" {
+			continue // an empty parameter is an absent parameter
+		}
+		if lk == "type" || lk == "security" || lk == "flow" {
+			joined = strings.ToLower(joined)
+		}
+		queryBuilder.WriteString(lk + "=" + joined + "&")
 	}
 
 	return fmt.Sprintf("%s|%s|%s|%s|%s|%s", scheme, user, host, u.Port(), u.Path, queryBuilder.String())

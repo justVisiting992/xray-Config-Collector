@@ -49,6 +49,11 @@ if [[ ! -x "$BIN" ]]; then
     exit 1
 fi
 
+# Testing shape: 64 configs in parallel, 10s probe budget each (the
+# exit trace gets its own budget inside the tester). The old shape,
+# 200 parallel inside one shared 6s budget, hammered shared panels
+# and free Workers into rate limiting and made the alive count swing
+# by thousands between runs on measurement noise alone.
 PROTO_LISTS=(vless_iran.txt vmess_iran.txt trojan_iran.txt ss_iran.txt hy2_iran.txt)
 MIXED_LIST=mixed_iran.txt
 CHUNK_SIZE=1000
@@ -83,7 +88,7 @@ process_chunk() {
     n="$(count_lines "$chunk")"
     out="$chunk.out"
     rm -f "$out"
-    if "$BIN" -files "$chunk" -geo-db Country.mmdb -concurrency 200 -timeout 6s -out "$out"; then
+    if "$BIN" -files "$chunk" -geo-db Country.mmdb -concurrency 64 -timeout 10s -out "$out"; then
         if [[ -f "$out" ]]; then
             cat "$out" >> "$merged"
             rm -f "$out"
@@ -115,13 +120,21 @@ test_one_list() {
     local before
     before="$(count_lines "$f")"
     if [[ "$before" -le "$CHUNK_SIZE" ]]; then
-        "$BIN" -files "$f" -geo-db Country.mmdb -concurrency 200 -timeout 6s -out "$tmp"
+        "$BIN" -files "$f" -geo-db Country.mmdb -concurrency 64 -timeout 10s -out "$tmp"
         return $?
     fi
     echo "info: $f has $before configs; testing in chunks of $CHUNK_SIZE"
     local d
     d="$(mktemp -d)"
-    split -l "$CHUNK_SIZE" "$f" "$d/chunk-"
+    # Shuffle before chunking: the list arrives grouped by source, so
+    # an unshuffled chunk can be one panel's configs tested side by
+    # side. Spread across chunks, no single server takes the burst.
+    if command -v shuf >/dev/null 2>&1; then
+        shuf "$f" > "$d/shuffled"
+    else
+        cp "$f" "$d/shuffled"
+    fi
+    split -l "$CHUNK_SIZE" "$d/shuffled" "$d/chunk-"
     : > "$tmp"
     local c
     for c in "$d"/chunk-*; do

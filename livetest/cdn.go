@@ -102,3 +102,34 @@ func CDNName(ipStr string) (string, bool) {
 	}
 	return "", false
 }
+
+// edgeProxySuffixes are host suffixes where the proxy itself executes
+// on a CDN edge (Cloudflare Workers/Pages functions, Deno Deploy):
+// traffic exits from that network's anycast egress, so the exit
+// country changes with whichever edge serves a connection and a
+// country flag is fiction. CDN *fronting* suffixes (fastly.net,
+// cloudfront.net, akamai.net, b-cdn.net, trycloudflare.com) are
+// deliberately absent: there the CDN only carries the connection to
+// an origin server, and the exit IP observed through the proxy is
+// that origin's real, fixed country.
+var edgeProxySuffixes = []struct{ suffix, name string }{
+	{"workers.dev", "Cloudflare"},
+	{"pages.dev", "Cloudflare"},
+	{"deno.dev", "Deno"},
+}
+
+// EdgeProxyName returns the edge network a link's proxy executes on,
+// judged from its address host and its SNI/Host parameters (a clean
+// entry IP fronting a worker still exits from the edge). ok is false
+// for ordinary servers and CDN-fronted origins.
+func EdgeProxyName(link string) (string, bool) {
+	for _, host := range linkHosts(link) {
+		host = strings.TrimSuffix(strings.ToLower(strings.TrimSpace(host)), ".")
+		for _, e := range edgeProxySuffixes {
+			if host == e.suffix || strings.HasSuffix(host, "."+e.suffix) {
+				return e.name, true
+			}
+		}
+	}
+	return "", false
+}

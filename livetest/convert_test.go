@@ -50,6 +50,10 @@ func TestConvertErrors(t *testing.T) {
 		"ss://",
 		"ss://bm9jb2xvbg",
 		"vmess://!!!not-base64!!!",
+		// Decoy222 dialMode and SS plugin change how the proxy is
+		// dialed; the tester must refuse, not test a different proxy.
+		"vless://dc7d45c9-c942-41e3-b880-9a7fd5b64e2f@127.0.0.1:443?security=tls&dialMode=decoy",
+		"ss://YWVzLTI1Ni1nY206cGFzc3dvcmQ@127.0.0.1:8388?plugin=v2ray-plugin%3Btls",
 	} {
 		if _, err := Convert(link); err == nil {
 			t.Errorf("Convert(%q): expected error, got nil", link)

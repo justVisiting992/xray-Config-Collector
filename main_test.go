@@ -77,3 +77,40 @@ func TestParsePythonCheckpoints(t *testing.T) {
 		t.Fatalf("empty input parsed wrong: %v", got)
 	}
 }
+
+func TestFingerprintVariantDedupe(t *testing.T) {
+	base := "vless://11111111-2222-3333-4444-555555555555@example.com:443?encryption=none&security=tls&type=ws&host=cdn.example.com&path=%2Fray"
+	variants := []string{
+		base + "&fp=chrome",
+		base + "&fp=safari&path=%2Fray",
+		"vless://11111111-2222-3333-4444-555555555555@EXAMPLE.com.:443?type=WS&security=TLS&encryption=none&host=cdn.example.com&path=%2Fray&sni=",
+	}
+	fp := getConfigFingerprint(base)
+	for _, v := range variants {
+		if got := getConfigFingerprint(v); got != fp {
+			t.Errorf("variant fingerprint %q != base %q (%s)", got, fp, v)
+		}
+	}
+	// A different path is a different proxy and must not dedupe.
+	other := "vless://11111111-2222-3333-4444-555555555555@example.com:443?encryption=none&security=tls&type=ws&host=cdn.example.com&path=%2Fother"
+	if getConfigFingerprint(other) == fp {
+		t.Error("different path deduped into base")
+	}
+	// SS credential forms: base64 padded, base64 unpadded and plain
+	// method:password are one proxy.
+	ssB64 := "ss://YWVzLTI1Ni1nY206cGFzc3dvcmQ=@example.com:8388"
+	ssRaw := "ss://YWVzLTI1Ni1nY206cGFzc3dvcmQ@example.com:8388"
+	ssPlain := "ss://aes-256-gcm:password@example.com:8388"
+	if getConfigFingerprint(ssB64) != getConfigFingerprint(ssRaw) ||
+		getConfigFingerprint(ssB64) != getConfigFingerprint(ssPlain) {
+		t.Errorf("SS forms differ: %q %q %q",
+			getConfigFingerprint(ssB64), getConfigFingerprint(ssRaw), getConfigFingerprint(ssPlain))
+	}
+}
+
+func TestLabelWithGeoEdgeHostStaysCloud(t *testing.T) {
+	got := labelWithGeo("vless://u@abc.workers.dev:443?security=tls&type=ws", 1)
+	if !strings.Contains(got, "#☁️ Cloudflare") {
+		t.Errorf("workers.dev label = %q; want cloud", got)
+	}
+}

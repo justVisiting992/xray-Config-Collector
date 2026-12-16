@@ -23,6 +23,18 @@ func Convert(link string) (map[string]any, error) {
 	if link == "" {
 		return nil, fmt.Errorf("empty link")
 	}
+	// Decoy222 SNI-spoofing links carry a dialMode parameter this
+	// converter does not implement (and WayOut's builder rejects).
+	// Ignoring it would test a different proxy than the link
+	// describes and publish a config that is dead weight for real
+	// clients, so refuse it plainly.
+	if u, err := url.Parse(link); err == nil {
+		for key := range u.Query() {
+			if strings.EqualFold(key, "dialMode") {
+				return nil, fmt.Errorf("dialMode (Decoy222) links are not supported")
+			}
+		}
+	}
 	switch proto := ProtocolOf(link); proto {
 	case "vless":
 		return convertVLESS(link)
@@ -536,7 +548,14 @@ func convertSS(link string) (map[string]any, error) {
 		rest = rest[:i]
 	}
 	if i := strings.Index(rest, "?"); i >= 0 {
-		rest = rest[:i] // plugin options are not supported; base proxy still converts
+		// A plugin (v2ray-plugin and kin) changes how the proxy is
+		// dialed; ignoring it would test the bare server instead of
+		// the described proxy and publish a config that does not
+		// work as written. Refuse it plainly.
+		if q, err := url.ParseQuery(rest[i+1:]); err == nil && q.Get("plugin") != "" {
+			return nil, fmt.Errorf("ss: plugin links are not supported")
+		}
+		rest = rest[:i]
 	}
 	rest = strings.TrimSuffix(rest, "/")
 

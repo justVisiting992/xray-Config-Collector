@@ -99,11 +99,14 @@ func TestLabelWithExitIP(t *testing.T) {
 		t.Errorf("LabelWithExitIP(vless, 8.8.8.8) =\n%q\nwant\n%q", got, want)
 	}
 
-	// Unknown or private exit IPs must leave the original remark
-	// untouched — never guess a country.
+	// An unobserved or unlocatable exit is labelled Dynamic, never
+	// a guessed country: the entry-side label it arrived with
+	// geolocates the server address, which for a fronted config is
+	// an anycast edge.
 	for _, ip := range []string{"", "192.168.1.1", "garbage"} {
-		if got := LabelWithExitIP(link, ip, g); got != link {
-			t.Errorf("LabelWithExitIP(vless, %q) changed the link:\n%q", ip, got)
+		got := LabelWithExitIP(link, ip, g)
+		if r := remarkOf(got); r != "🏴 Dynamic | VLESS | WS • TLS" {
+			t.Errorf("LabelWithExitIP(vless, %q) remark = %q; want Dynamic", ip, r)
 		}
 	}
 	// A nil labeler must also leave the link unchanged.

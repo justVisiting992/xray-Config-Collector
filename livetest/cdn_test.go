@@ -39,3 +39,46 @@ func TestLabelWithExitIPCDN(t *testing.T) {
 		t.Errorf("non-CDN exit without labeler changed the link: %q", got)
 	}
 }
+
+func TestEdgeProxyName(t *testing.T) {
+	edge := map[string]string{
+		"vless://u@abc.workers.dev:443?security=tls&type=ws":                "Cloudflare",
+		"vless://u@203.0.113.7:443?security=tls&type=ws&sni=x.pages.dev":    "Cloudflare",
+		"trojan://pw@my.deno.dev:443?security=tls":                          "Deno",
+		"vless://u@203.0.113.7:443?security=tls&host=y.workers.dev&type=ws": "Cloudflare",
+	}
+	for link, want := range edge {
+		if got, ok := EdgeProxyName(link); !ok || got != want {
+			t.Errorf("EdgeProxyName(%q) = %q, %v; want %q, true", link, got, ok, want)
+		}
+	}
+	// CDN fronting is not edge execution: the origin behind it has a
+	// real fixed exit country and must keep it.
+	for _, link := range []string{
+		"vless://u@199.232.78.159:443?security=tls&type=ws&host=x.global.ssl.fastly.net",
+		"vless://u@abc.trycloudflare.com:443?security=tls&type=ws",
+		"vless://u@d123.cloudfront.net:443?security=tls&type=ws",
+		"vless://u@workers.dev.example.com:443?security=tls",
+		"vless://u@example.com:443?security=tls",
+	} {
+		if got, ok := EdgeProxyName(link); ok {
+			t.Errorf("EdgeProxyName(%q) = %q, true; want no match", link, got)
+		}
+	}
+}
+
+func TestLabelWithExitCloudWins(t *testing.T) {
+	// A workers.dev config whose trace happened to land in Germany
+	// is still Cloudflare, never Germany.
+	link := "vless://u@abc.workers.dev:443?security=tls&type=ws#old"
+	got := LabelWithExit(link, "8.8.8.8", false, nil)
+	if r := remarkOf(got); r != "☁️ Cloudflare | VLESS | WS • TLS" {
+		t.Errorf("workers remark = %q; want cloud", r)
+	}
+	// WARP egress through an ordinary-looking host is Cloudflare too.
+	link = "vless://u@example.com:443?security=tls&type=ws#old"
+	got = LabelWithExit(link, "8.8.8.8", true, nil)
+	if r := remarkOf(got); r != "☁️ Cloudflare | VLESS | WS • TLS" {
+		t.Errorf("warp remark = %q; want cloud", r)
+	}
+}
