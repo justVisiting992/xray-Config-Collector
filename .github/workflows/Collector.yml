@@ -50,7 +50,26 @@ jobs:
           go mod download || echo "Nothing to download"
 
       - name: Download GeoIP Database
-        run: wget -O Country.mmdb https://github.com/P3TERX/GeoLite.mmdb/raw/download/GeoLite2-Country.mmdb
+        # Country.mmdb is committed in this repo, so a failed
+        # refresh must never kill the run: download to a temp
+        # file with retries, replace only a plausible database,
+        # and keep the committed copy when every attempt fails.
+        # The old single wget overwrote the committed copy first
+        # and one server error (exit code 8) failed the whole
+        # run before the Go processor ever started.
+        run: |
+          for attempt in 1 2 3 4 5; do
+            if wget -q -O Country.mmdb.new https://raw.githubusercontent.com/P3TERX/GeoLite.mmdb/download/GeoLite2-Country.mmdb \
+               && [ "$(stat -c%s Country.mmdb.new)" -gt 1000000 ]; then
+              mv Country.mmdb.new Country.mmdb
+              echo "GeoIP database refreshed (attempt $attempt)"
+              exit 0
+            fi
+            echo "GeoIP download attempt $attempt failed; retrying"
+            sleep 10
+          done
+          rm -f Country.mmdb.new
+          echo "::warning::GeoIP refresh failed after 5 attempts; keeping the committed Country.mmdb"
 
       - name: Run Go Processor
         env:
