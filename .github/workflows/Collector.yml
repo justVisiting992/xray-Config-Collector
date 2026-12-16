@@ -2,8 +2,14 @@ name: Xray Config Collector
 
 on:
   schedule:
-    - cron: '0 */12 * * *'
+    - cron: '23 */12 * * *'
   workflow_dispatch:
+
+# One collector run at a time: a slow run and the next scheduled
+# run must never harvest, test and push over each other.
+concurrency:
+  group: collector
+  cancel-in-progress: false
 
 jobs:
   build:
