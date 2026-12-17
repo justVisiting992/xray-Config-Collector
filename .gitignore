@@ -1,0 +1,18 @@
+# Python bytecode: generated locally and in CI, never committed.
+__pycache__/
+*.py[cod]
+
+# GeoIP refresh temp file: replaced into Country.mmdb only when the
+# download looks like a real database.
+Country.mmdb.new
+
+# Local Go build and test artifacts. The published lists, report.md,
+# clash files, telegram_dump.txt and telegram_checkpoint.txt are
+# committed on purpose and must stay tracked.
+*.test
+coverage.out
+/livetest-bin
+/main-bin
+/converter-bin
+
+.DS_Store
