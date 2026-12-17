@@ -1,0 +1,97 @@
+name: Collector Tests
+
+# Code checks only. This workflow never harvests, live-tests configs
+# or publishes lists; collection stays in Collector.yml.
+on:
+  push:
+    paths:
+      - '**.go'
+      - 'go.mod'
+      - 'go.sum'
+      - 'livetest/go.mod'
+      - 'livetest/go.sum'
+      - '.github/collector-ci.env'
+      - '.github/workflows/tests.yml'
+  pull_request:
+    paths:
+      - '**.go'
+      - 'go.mod'
+      - 'go.sum'
+      - 'livetest/go.mod'
+      - 'livetest/go.sum'
+      - '.github/collector-ci.env'
+      - '.github/workflows/tests.yml'
+  workflow_dispatch:
+
+concurrency:
+  group: collector-tests-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Load CI Config
+        run: grep -E '^[A-Z_]+=' .github/collector-ci.env >> "$GITHUB_ENV"
+
+      - name: Set up Go
+        uses: actions/setup-go@v5
+        with:
+          go-version: ${{ env.GO_VERSION }}
+          cache: false
+
+      - name: Root Module Vet and Tests
+        run: |
+          go vet ./...
+          go test ./...
+
+      - name: Named-File Builds
+        # The collection workflow runs these exact named files, so
+        # prove both still build that way. Never split package main
+        # logic into a sibling file: named-file runs would miss it.
+        run: |
+          go build -o /tmp/collector-main main.go
+          go build -o /tmp/collector-converter converter.go
+
+      - name: Livetest Module Vet and Tests
+        working-directory: livetest
+        run: |
+          go vet ./...
+          go test ./...
+
+  tidy:
+    name: Go Mod Tidy Drift Check
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Load CI Config
+        run: grep -E '^[A-Z_]+=' .github/collector-ci.env >> "$GITHUB_ENV"
+
+      - name: Set up Go
+        uses: actions/setup-go@v5
+        with:
+          go-version: ${{ env.GO_VERSION }}
+          cache: false
+
+      - name: Fail on Tidy Drift
+        # Collection runs no longer tidy, so drift can never be
+        # silently committed with published lists. It fails here,
+        # where a human fixes go.mod and go.sum in a code commit.
+        run: |
+          go mod tidy
+          (cd livetest && go mod tidy)
+          if ! git diff --exit-code -- go.mod go.sum livetest/go.mod livetest/go.sum; then
+            echo "::error::go.mod or go.sum is not tidy. Run go mod tidy in the root and livetest modules and commit the result."
+            exit 1
+          fi
+          echo "Both modules are tidy."
