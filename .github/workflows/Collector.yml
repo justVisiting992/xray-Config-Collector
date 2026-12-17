@@ -11,56 +11,76 @@ concurrency:
   group: collector
   cancel-in-progress: false
 
+# Least privilege by default. The build job adds contents write for
+# publishing; the alert job alone gets issues write.
+permissions:
+  contents: read
+
 jobs:
   build:
     runs-on: ubuntu-latest
+    # Observed full run is about 2h10m. 300 minutes is safely above
+    # that, below the 360 minute GitHub job ceiling, and still ends
+    # well before the next 12 hour slot.
+    timeout-minutes: 300
+    permissions:
+      contents: write
+    outputs:
+      telegram_outcome: ${{ steps.telegram.outcome }}
     steps:
       - name: Checkout Code
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
 
+      - name: Load CI Config
+        # Changeable values live in .github/collector-ci.env so the
+        # workflow YAML stays stable.
+        run: grep -E '^[A-Z_]+=' .github/collector-ci.env >> "$GITHUB_ENV"
+
       - name: Set up Python
         uses: actions/setup-python@v4
         with:
-          python-version: '3.x'
+          python-version: ${{ env.PYTHON_VERSION }}
 
       - name: Install Python Dependencies
         run: pip install telethon requests
 
       - name: Run Python Collector
+        id: telegram
         env:
           TELEGRAM_API_ID: ${{ secrets.TELEGRAM_API_ID }}
           TELEGRAM_API_HASH: ${{ secrets.TELEGRAM_API_HASH }}
           TELEGRAM_SESSION_STRING: ${{ secrets.TELEGRAM_SESSION_STRING }}
           GIST_ID: ${{ secrets.GIST_ID }}
           GIST_TOKEN: ${{ secrets.GIST_TOKEN }}
+        # Subscription publishing must continue when Telegram fails,
+        # but the failure is no longer silent: the outcome feeds the
+        # degraded report stamp below and the alert job.
         continue-on-error: true
         run: python collector.py
 
       - name: Set up Go
         uses: actions/setup-go@v5
         with:
-          go-version: '1.27.4'
+          go-version: ${{ env.GO_VERSION }}
           cache: false
 
-      - name: Initialize Go Dependencies
-        run: |
-          go mod tidy || echo "No mod file yet"
-          go mod download || echo "Nothing to download"
+      - name: Download Go Dependencies
+        # No go mod tidy here: tidy drift must never be silently
+        # committed by a collection run. The tests workflow checks
+        # tidy drift and fails visibly there instead.
+        run: go mod download
 
       - name: Download GeoIP Database
         # Country.mmdb is committed in this repo, so a failed
         # refresh must never kill the run: download to a temp
         # file with retries, replace only a plausible database,
         # and keep the committed copy when every attempt fails.
-        # The old single wget overwrote the committed copy first
-        # and one server error (exit code 8) failed the whole
-        # run before the Go processor ever started.
         run: |
           for attempt in 1 2 3 4 5; do
-            if wget -q -O Country.mmdb.new https://raw.githubusercontent.com/P3TERX/GeoLite.mmdb/download/GeoLite2-Country.mmdb \
-               && [ "$(stat -c%s Country.mmdb.new)" -gt 1000000 ]; then
+            if wget -q -O Country.mmdb.new "$GEOIP_URL" \
+               && [ "$(stat -c%s Country.mmdb.new)" -gt "$GEOIP_MIN_BYTES" ]; then
               mv Country.mmdb.new Country.mmdb
               echo "GeoIP database refreshed (attempt $attempt)"
               exit 0
@@ -75,32 +95,81 @@ jobs:
         env:
           GIST_ID: ${{ secrets.GIST_ID }}
           GIST_TOKEN: ${{ secrets.GIST_TOKEN }}
-        # main.go generates the raw text file (e.g., mixed_iran.txt)
+        # main.go generates the raw text files (e.g. mixed_iran.txt)
+        # and report.md, stamped at harvest time.
         run: go run main.go
 
       - name: Live Test and Relabel by Exit IP
         run: |
-          curl -sL https://go.dev/dl/go1.27.4.linux-amd64.tar.gz -o /tmp/go.tgz
+          curl -sL "https://go.dev/dl/go${GO_VERSION}.linux-amd64.tar.gz" -o /tmp/go.tgz
           tar -C /tmp -xzf /tmp/go.tgz
           /tmp/go/bin/go build -C livetest -o /tmp/livetest-bin ./cmd/livetest
           bash livetest/filter-lists.sh /tmp/livetest-bin
 
-      # --- CUSTOM CONVERTER ---
       - name: Convert Links to Clash YAML
-        # Ensure converter.go uses the same filename main.go generated
         run: go run converter.go
+
+      - name: Stamp Report and Run Metadata
+        env:
+          TELEGRAM_OUTCOME: ${{ steps.telegram.outcome }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          SOURCE_SHA: ${{ github.sha }}
+        # The report time from main.go is harvest time, long before
+        # publishing. Stamp the real publish moment here, label both
+        # honestly, and mark the run degraded when the Telegram
+        # harvest failed instead of claiming Operational. Config
+        # list files get no stamp lines: consumers parse every line
+        # as a config. Freshness metadata goes in run-metadata.json.
+        run: |
+          python3 - <<'PYEOF'
+          import json, os, re
+          from datetime import datetime, timezone
+          from zoneinfo import ZoneInfo
+          now_utc = datetime.now(timezone.utc)
+          now_tehran = now_utc.astimezone(ZoneInfo("Asia/Tehran"))
+          telegram = os.environ.get("TELEGRAM_OUTCOME", "unknown")
+          published = now_utc.strftime("%Y-%m-%d %H:%M:%S UTC")
+          published_tehran = now_tehran.strftime("%Y-%m-%d %H:%M:%S Asia/Tehran")
+          with open("report.md", encoding="utf-8") as f:
+              report = f.read()
+          report = report.replace("### 🕒 Last Update",
+              "### 🕒 Last Update\n"
+              "- **Published:** `" + published + "` (`" + published_tehran + "`)\n"
+              "- **Harvest generated:** the Tehran and International lines below", 1)
+          if telegram != "success":
+              report = report.replace("- **Status:** ` Operational ` ✅",
+                  "- **Status:** ` Degraded: Telegram harvest failed, subscription sources only ` ⚠️", 1)
+              report = report.replace("### ⚡ Global Statistics",
+                  "> ⚠️ **Degraded run:** the Python Telegram collector failed in this run, "
+                  "so Telegram channels contributed nothing new. Subscription sources still "
+                  "published. See the alert issue and the workflow run log.\n\n"
+                  "### ⚡ Global Statistics", 1)
+          with open("report.md", "w", encoding="utf-8") as f:
+              f.write(report)
+          metadata = {
+              "published_at_utc": now_utc.strftime("%Y-%m-%dT%H:%M:%SZ"),
+              "published_at_tehran": published_tehran,
+              "telegram_harvest": telegram,
+              "degraded": telegram != "success",
+              "workflow_run": os.environ.get("RUN_URL", ""),
+              "source_sha": os.environ.get("SOURCE_SHA", ""),
+          }
+          with open("run-metadata.json", "w", encoding="utf-8") as f:
+              json.dump(metadata, f, indent=2)
+              f.write("\n")
+          print("Stamped report.md and run-metadata.json; telegram:", telegram)
+          PYEOF
 
       - name: Commit and Push
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
-          # Commit this run's output first, then rebase that commit
-          # onto whatever main is now and push, retrying the whole
-          # fetch/rebase/push cycle a few times. The old sequence
-          # (stash, an unguarded git pull --rebase, stash pop, one
-          # unguarded git push) failed the entire run whenever a
-          # single git command hiccuped.
-          git add .
+          # Commit exactly this run's generated outputs, listed in
+          # .github/collector-ci.env, then rebase that commit onto
+          # whatever main is now and push, retrying the whole
+          # fetch/rebase/push cycle a few times.
+          # shellcheck disable=SC2086
+          git add -- $GENERATED_FILES
           git commit -m "Update configs $(date +'%Y-%m-%d %H:%M')" || exit 0
           for attempt in 1 2 3 4 5; do
             if ! git fetch origin main; then
@@ -111,8 +180,10 @@ jobs:
             if ! git rebase origin/main; then
               # Conflicting hunks are regenerated files on both
               # sides; this run's fresh versions win.
-              git checkout --theirs -- . || true
-              git add .
+              # shellcheck disable=SC2086
+              git checkout --theirs -- $GENERATED_FILES || true
+              # shellcheck disable=SC2086
+              git add -- $GENERATED_FILES
               GIT_EDITOR=true git rebase --continue || git rebase --abort || true
             fi
             if git push origin HEAD:main; then
@@ -123,3 +194,28 @@ jobs:
           done
           echo "Could not push after 5 attempts"
           exit 1
+
+  alert:
+    name: Alert on Telegram Harvest Failure
+    needs: build
+    if: always() && needs.build.outputs.telegram_outcome == 'failure'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      issues: write
+    steps:
+      - name: Create or Update Alert Issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          title="Collector degraded: Telegram harvest failed"
+          body="The Python Telegram collector failed in this run, so Telegram channels contributed nothing new. Subscription sources still published and report.md is marked degraded. Run: $RUN_URL"
+          existing=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open \
+            --search "in:title $title" --json number,title \
+            --jq ".[] | select(.title == \"$title\") | .number" | head -n 1)
+          if [ -n "$existing" ]; then
+            gh issue comment "$existing" --repo "$GITHUB_REPOSITORY" --body "$body"
+          else
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --body "$body"
+          fi
