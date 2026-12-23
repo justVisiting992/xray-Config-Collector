@@ -20,7 +20,15 @@ GIST_TOKEN = os.environ.get('GIST_TOKEN')
 # are separate from channels.csv (scraped from public web previews
 # by the Go collector): these channels are read with full message
 # access so file attachments can be downloaded and mined.
-CHANNELS = ['persianvpnhub', 'ShadowProxy66']
+CHANNELS = ['persianvpnhub', 'ShadowProxy66', 'beshkan']
+# Fresh-start seed for a channel added long after it began posting:
+# without it the first run would start at message 0 and spend weeks
+# of 500-message windows replaying years of dead configs before
+# reaching fresh posts. The seed applies only while the Gist holds
+# no higher checkpoint for the channel, so it never moves a real
+# checkpoint backwards. beshkan was at message 17440 on 2026-12-23;
+# seeding just before that keeps the newest daily config posts.
+SEED_CHECKPOINTS = {'beshkan': 17434}
 OUTPUT_FILE = 'telegram_dump.txt'
 CHECKPOINT_FILE = 'telegram_checkpoint.txt'
 # Attachments larger than this are skipped: config files are small,
@@ -143,6 +151,9 @@ async def main():
 
     # 1. Load Checkpoints
     checkpoints = get_checkpoints()
+    for channel, seed in SEED_CHECKPOINTS.items():
+        if checkpoints.get(channel, 0) < seed:
+            checkpoints[channel] = seed
 
     all_texts = []
     # Every channel's final checkpoint value for the sidecar file,
