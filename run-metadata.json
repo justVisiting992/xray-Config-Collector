@@ -1,8 +1,8 @@
 {
-  "published_at_utc": "2026-12-26T19:55:14Z",
-  "published_at_tehran": "2026-12-26 23:25:14 Asia/Tehran",
+  "published_at_utc": "2026-12-27T08:07:08Z",
+  "published_at_tehran": "2026-12-27 11:37:08 Asia/Tehran",
   "telegram_harvest": "success",
   "degraded": false,
-  "workflow_run": "https://github.com/justVisiting992/xray-Config-Collector/actions/runs/51984510817",
-  "source_sha": "95fa40bf1eb6278075174f3ce6dde37105a4f964"
+  "workflow_run": "https://github.com/justVisiting992/xray-Config-Collector/actions/runs/52065737351",
+  "source_sha": "ba027f8f73cd1a4dc801f3c3deb083f9a9203bc3"
 }
