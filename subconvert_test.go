@@ -131,3 +131,79 @@ func TestStructuredLeavesPlainListsAlone(t *testing.T) {
 		t.Error("plain list altered by decodeSubscriptionBody")
 	}
 }
+
+func TestXrayJSONArray(t *testing.T) {
+	body := []byte(`[
+		{"remarks":"NL Reality","outbounds":[
+			{"protocol":"vless","tag":"proxy","settings":{"vnext":[{"address":"195.63.143.129","port":8446,"users":[{"id":"5d98ff1a-d576-46d3-9504-b158d94bcce9","flow":"xtls-rprx-vision","encryption":"none"}]}]},
+			 "streamSettings":{"network":"tcp","security":"reality","realitySettings":{"serverName":"www.kpn.com","fingerprint":"safari","publicKey":"UzS81axpyoGU0UUzsWPMBi1cdAxo5hyfLkqB9wy9HkI","shortId":"ec685991deb623f7"}}},
+			{"protocol":"freedom","tag":"direct"},
+			{"protocol":"blackhole","tag":"block"}
+		]},
+		{"remarks":"WS VMess","outbounds":[
+			{"protocol":"vmess","settings":{"vnext":[{"address":"vm.example.com","port":443,"users":[{"id":"11111111-2222-3333-4444-555555555555","alterId":0,"security":"auto"}]}]},
+			 "streamSettings":{"network":"ws","security":"tls","tlsSettings":{"serverName":"vm.example.com"},"wsSettings":{"path":"/ray","headers":{"Host":"cdn.example.com"}}}}
+		]},
+		{"remarks":"TJ","outbounds":[
+			{"protocol":"trojan","settings":{"servers":[{"address":"5.6.7.8","port":443,"password":"pw"}]},
+			 "streamSettings":{"network":"tcp","security":"tls","tlsSettings":{"serverName":"s.example.com","allowInsecure":true}}}
+		]},
+		{"remarks":"SS","outbounds":[
+			{"protocol":"shadowsocks","settings":{"servers":[{"address":"9.9.9.9","port":8388,"method":"aes-256-gcm","password":"pw"}]}}
+		]},
+		{"remarks":"HY2","outbounds":[
+			{"protocol":"hysteria","settings":{"version":2,"address":"h.example.com","port":443},
+			 "streamSettings":{"network":"hysteria","security":"tls","tlsSettings":{"serverName":"h.example.com"},"hysteriaSettings":{"auth":"pw123"}}}
+		]},
+		{"remarks":"HTTP skip","outbounds":[
+			{"protocol":"http","settings":{"address":"proxy.example.com","port":443,"user":"u","pass":"p"},
+			 "streamSettings":{"security":"tls","tlsSettings":{"serverName":"proxy.example.com"}}},
+			{"protocol":"dns","tag":"dns-out"}
+		]},
+		"malformed element",
+		{"remarks":"broken outbound","outbounds":[{"protocol":"vless","settings":"nope"}]}
+	]`)
+	uris := structuredSubscriptionURIs(body)
+	if len(uris) != 5 {
+		t.Fatalf("got %d URIs, want 5 (http/freedom/blackhole/dns/malformed skipped): %v", len(uris), uris)
+	}
+	for _, want := range []string{"security=reality", "pbk=UzS81axpyoGU0UUzsWPMBi1cdAxo5hyfLkqB9wy9HkI", "sid=ec685991deb623f7", "sni=www.kpn.com", "fp=safari", "flow=xtls-rprx-vision"} {
+		if !strings.Contains(uris[0], want) {
+			t.Errorf("vless URI missing %q: %s", want, uris[0])
+		}
+	}
+	raw, err := base64.StdEncoding.DecodeString(strings.TrimPrefix(uris[1], "vmess://"))
+	if err != nil {
+		t.Fatalf("vmess URI does not decode: %v", err)
+	}
+	var v map[string]interface{}
+	if err := json.Unmarshal(raw, &v); err != nil {
+		t.Fatalf("vmess JSON: %v", err)
+	}
+	if v["add"] != "vm.example.com" || v["net"] != "ws" || v["path"] != "/ray" || v["host"] != "cdn.example.com" || v["tls"] != "tls" {
+		t.Errorf("vmess fields wrong: %v", v)
+	}
+	if !strings.Contains(uris[2], "sni=s.example.com") || !strings.Contains(uris[2], "allowInsecure=1") {
+		t.Errorf("trojan URI wrong: %s", uris[2])
+	}
+	if !strings.HasPrefix(uris[3], "ss://") || !strings.Contains(uris[3], "@9.9.9.9:8388") {
+		t.Errorf("ss URI wrong: %s", uris[3])
+	}
+	if !strings.Contains(uris[4], "hysteria2://pw123@h.example.com:443") || !strings.Contains(uris[4], "sni=h.example.com") {
+		t.Errorf("hy2 URI wrong: %s", uris[4])
+	}
+	// Extraction path: the ss regex also matches the ss:// tail
+	// inside vless:// and vmess:// URIs, a known artifact the
+	// pipeline drops with isValidShadowsocks. Genuine SS count is 1.
+	extracted, _ := extractConfigsFromText(decodeSubscriptionBody(body))
+	validSS := 0
+	for _, cfg := range extracted["SS"] {
+		if isValidShadowsocks(cfg) {
+			validSS++
+		}
+	}
+	if validSS != 1 || len(extracted["VLess"]) != 1 || len(extracted["VMess"]) != 1 ||
+		len(extracted["Trojan"]) != 1 || len(extracted["Hy2"]) != 1 {
+		t.Errorf("extracted genuine counts wrong: %v", extracted)
+	}
+}

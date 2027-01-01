@@ -1445,9 +1445,10 @@ func isKnownSSMethod(method string) bool {
 	return sharelink.KnownSSMethod(method)
 }
 
-// This file teaches the subscription fetcher the two structured
+// This file teaches the subscription fetcher the structured
 // formats some sources serve instead of URI lists: Clash YAML
-// (a full config or a bare proxies: document) and sing-box JSON.
+// (a full config or a bare proxies: document), sing-box JSON and
+// Xray JSON config arrays.
 // Each proxy entry is converted back into the share URI the rest of
 // the pipeline already understands, so dedupe, validation, live
 // testing, labelling and reporting behave exactly as they do for
@@ -1490,6 +1491,11 @@ type proxyEntry struct {
 // multi-megabyte) URI lists every other source serves.
 func structuredSubscriptionURIs(body []byte) []string {
 	trimmed := strings.TrimSpace(string(body))
+	if strings.HasPrefix(trimmed, "[") && strings.Contains(trimmed, `"outbounds"`) {
+		if uris := xrayArrayURIs([]byte(trimmed)); len(uris) > 0 {
+			return uris
+		}
+	}
 	if strings.HasPrefix(trimmed, "{") && strings.Contains(trimmed, `"outbounds"`) {
 		if uris := singboxURIs([]byte(trimmed)); len(uris) > 0 {
 			return uris
@@ -1499,6 +1505,208 @@ func structuredSubscriptionURIs(body []byte) []string {
 		if uris := clashYAMLURIs([]byte(trimmed)); len(uris) > 0 {
 			return uris
 		}
+	}
+	return nil
+}
+
+// --- Xray JSON array ---
+
+// Some sources serve a JSON array of full Xray client configs, one
+// object per server, each with remarks and outbounds. Only outbounds
+// in the Collector's protocol set (vless, vmess, trojan,
+// shadowsocks, hysteria2) become share URIs; freedom, blackhole,
+// dns, http and socks outbounds are skipped, because the pipeline
+// has no list, tester or converter road for them. A malformed array
+// element is skipped alone, never failing the whole source.
+
+type xrayOutbound struct {
+	Protocol string          `json:"protocol"`
+	Tag      string          `json:"tag"`
+	Settings json.RawMessage `json:"settings"`
+	Stream   *xrayStream     `json:"streamSettings"`
+}
+
+type xrayStream struct {
+	Network  string `json:"network"`
+	Security string `json:"security"`
+	TLS      *struct {
+		ServerName    string `json:"serverName"`
+		Fingerprint   string `json:"fingerprint"`
+		AllowInsecure bool   `json:"allowInsecure"`
+	} `json:"tlsSettings"`
+	Reality *struct {
+		ServerName  string `json:"serverName"`
+		Fingerprint string `json:"fingerprint"`
+		PublicKey   string `json:"publicKey"`
+		ShortId     string `json:"shortId"`
+	} `json:"realitySettings"`
+	WS *struct {
+		Path    string            `json:"path"`
+		Headers map[string]string `json:"headers"`
+	} `json:"wsSettings"`
+	GRPC *struct {
+		ServiceName string `json:"serviceName"`
+	} `json:"grpcSettings"`
+	XHTTP *struct {
+		Path string `json:"path"`
+		Host string `json:"host"`
+	} `json:"xhttpSettings"`
+	HTTPUpgrade *struct {
+		Path    string            `json:"path"`
+		Host    string            `json:"host"`
+		Headers map[string]string `json:"headers"`
+	} `json:"httpupgradeSettings"`
+	Hysteria *struct {
+		Auth string `json:"auth"`
+	} `json:"hysteriaSettings"`
+}
+
+func xrayArrayURIs(body []byte) []string {
+	var elements []json.RawMessage
+	if err := json.Unmarshal(body, &elements); err != nil {
+		return nil
+	}
+	var uris []string
+	for _, element := range elements {
+		var cfg struct {
+			Remarks   string         `json:"remarks"`
+			Outbounds []xrayOutbound `json:"outbounds"`
+		}
+		if err := json.Unmarshal(element, &cfg); err != nil {
+			continue
+		}
+		for _, o := range cfg.Outbounds {
+			name := sanitizeRemark(firstNonEmpty(cfg.Remarks, o.Tag))
+			for _, e := range xrayOutboundEntries(name, o) {
+				if uri := entryURI(e); uri != "" {
+					uris = append(uris, uri)
+				}
+			}
+		}
+	}
+	return uris
+}
+
+// xrayOutboundEntries expands one outbound into proxy entries, one
+// per server and user combination its settings carry.
+func xrayOutboundEntries(name string, o xrayOutbound) []proxyEntry {
+	base := proxyEntry{Name: name, Network: "tcp"}
+	if o.Stream != nil {
+		base.Network = mapNetwork(o.Stream.Network)
+		switch strings.ToLower(strings.TrimSpace(o.Stream.Security)) {
+		case "tls":
+			base.TLS = true
+		case "reality":
+			base.Reality = true
+		}
+		if o.Stream.TLS != nil {
+			base.ServerName = o.Stream.TLS.ServerName
+			base.Fingerprint = o.Stream.TLS.Fingerprint
+			base.SkipCertVerify = o.Stream.TLS.AllowInsecure
+		}
+		if o.Stream.Reality != nil {
+			base.Reality = true
+			base.ServerName = firstNonEmpty(o.Stream.Reality.ServerName, base.ServerName)
+			base.Fingerprint = firstNonEmpty(o.Stream.Reality.Fingerprint, base.Fingerprint)
+			base.PublicKey = o.Stream.Reality.PublicKey
+			base.ShortId = o.Stream.Reality.ShortId
+		}
+		if o.Stream.WS != nil {
+			base.Path = o.Stream.WS.Path
+			base.Host = headerHost(o.Stream.WS.Headers)
+		}
+		if o.Stream.GRPC != nil {
+			base.ServiceName = o.Stream.GRPC.ServiceName
+		}
+		if o.Stream.XHTTP != nil {
+			base.Path = o.Stream.XHTTP.Path
+			base.Host = o.Stream.XHTTP.Host
+		}
+		if o.Stream.HTTPUpgrade != nil {
+			base.Path = o.Stream.HTTPUpgrade.Path
+			base.Host = firstNonEmpty(o.Stream.HTTPUpgrade.Host, headerHost(o.Stream.HTTPUpgrade.Headers))
+		}
+	}
+
+	protocol := strings.ToLower(strings.TrimSpace(o.Protocol))
+	switch protocol {
+	case "vless", "vmess":
+		var settings struct {
+			Vnext []struct {
+				Address string `json:"address"`
+				Port    int    `json:"port"`
+				Users   []struct {
+					ID       string `json:"id"`
+					Flow     string `json:"flow"`
+					AlterId  int    `json:"alterId"`
+					Security string `json:"security"`
+				} `json:"users"`
+			} `json:"vnext"`
+		}
+		if err := json.Unmarshal(o.Settings, &settings); err != nil {
+			return nil
+		}
+		var entries []proxyEntry
+		for _, server := range settings.Vnext {
+			for _, user := range server.Users {
+				e := base
+				e.Type = protocol
+				e.Server = strings.TrimSpace(server.Address)
+				e.Port = server.Port
+				e.UUID = user.ID
+				e.Flow = user.Flow
+				e.AlterId = user.AlterId
+				e.Cipher = user.Security
+				entries = append(entries, e)
+			}
+		}
+		return entries
+	case "trojan", "shadowsocks":
+		var settings struct {
+			Servers []struct {
+				Address  string `json:"address"`
+				Port     int    `json:"port"`
+				Password string `json:"password"`
+				Method   string `json:"method"`
+			} `json:"servers"`
+		}
+		if err := json.Unmarshal(o.Settings, &settings); err != nil {
+			return nil
+		}
+		var entries []proxyEntry
+		for _, server := range settings.Servers {
+			e := base
+			e.Type = protocol
+			if protocol == "shadowsocks" {
+				e.Type = "ss"
+			}
+			e.Server = strings.TrimSpace(server.Address)
+			e.Port = server.Port
+			e.Password = server.Password
+			e.Cipher = server.Method
+			entries = append(entries, e)
+		}
+		return entries
+	case "hysteria", "hysteria2":
+		var settings struct {
+			Version int    `json:"version"`
+			Address string `json:"address"`
+			Port    int    `json:"port"`
+		}
+		if err := json.Unmarshal(o.Settings, &settings); err != nil {
+			return nil
+		}
+		if protocol == "hysteria" && settings.Version != 2 {
+			return nil
+		}
+		e := base
+		e.Type = "hysteria2"
+		e.Server = strings.TrimSpace(settings.Address)
+		e.Port = settings.Port
+		if o.Stream != nil && o.Stream.Hysteria != nil {
+			e.Password = o.Stream.Hysteria.Auth
+		}
+		return []proxyEntry{e}
 	}
 	return nil
 }
